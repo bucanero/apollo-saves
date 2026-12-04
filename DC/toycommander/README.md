@@ -16,6 +16,6 @@ permalink: DC/toycommander/
 | ![Toy Commander](icon0.png) | [v50553.zip](v50553.zip){: .btn .btn-purple } | `TOY_COMM.DB.` | Everything unlocked.  Best times in all levels. |
 | ![Toy Commander](icon0.png) | [v54006.zip](v54006.zip){: .btn .btn-purple } | `TOY_COMM.JAC` | 100% COMPLETE + MULTIPLAYER & SECRETS OPTIONS |
 | ![Toy Commander](icon0.png) | [v37886.zip](v37886.zip){: .btn .btn-purple } | `TOY_COMM.RAM` | Everything beaten and all rooms open |
-| ![Toy Commander](icon0.png) | [v29600.zip](v29600.zip){: .btn .btn-purple } | `TOY_COMM.JAC` | all is done.have fun in multiplayers!!! |
+| ![Toy Commander](icon0.png) | [v29600.zip](v29600.zip){: .btn .btn-purple } | `TOY_COMM.JAC` | all is done. have fun in multiplayers!!! |
 | ![Toy Commander](icon0.png) | [v33538.zip](v33538.zip){: .btn .btn-purple } | `TOY_COMM.STE` | all levels complete |
 | ![Toy Commander](icon0.png) | [00000621.zip](00000621.zip){: .btn .btn-purple } | `TOY_COMM.JAC` | Completely Beaten |

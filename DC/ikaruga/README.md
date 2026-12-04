@@ -10,4 +10,4 @@ permalink: DC/ikaruga/
 
 | Icon | Filename | VMU File | Description |
 |------|----------|----------|-------------|
-| ![Ikaruga](icon0.png) | [IKARUGA.zip](IKARUGA.zip){: .btn .btn-purple } | `IKARUGA_DATA` | Credit MAX,All Mode Unlocked! |
+| ![Ikaruga](icon0.png) | [IKARUGA.zip](IKARUGA.zip){: .btn .btn-purple } | `IKARUGA_DATA` | Credit MAX, All Mode Unlocked! |

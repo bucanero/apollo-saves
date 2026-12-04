@@ -10,10 +10,10 @@ permalink: DC/bsting/
 
 | Icon | Filename | VMU File | Description |
 |------|----------|----------|-------------|
-| ![Blue Stinger](icon0.png) | [v52713.zip](v52713.zip){: .btn .btn-purple } | `BLUESTIN.000` | At Final Battle Eleit with bazookalots of ammo! |
-| ![Blue Stinger](icon0.png) | [v20263.zip](v20263.zip){: .btn .btn-purple } | `BLUESTIN.001` | Lazer, Ray, Crossbow, Acid, Napalm guns with loads of cash. Almost near the Dino-Site. Equippedwith iron fists for short range and plasma gun for high-range weapon.  Cash status: $9.000.000 and going down.  Also 150 lifehooks bought by me. |
-| ![Blue Stinger](icon0.png) | [v45198.zip](v45198.zip){: .btn .btn-purple } | `BLUESTIN.000` | Handgun & crossbow hasinfinite ammo! Also includes$9.999.999 or less! Game savedfrom inside the market. |
-| ![Blue Stinger](icon0.png) | [v22896.zip](v22896.zip){: .btn .btn-purple } | `BLUESTIN.001` | Game savedinside Brain Area with loadsof cash, over $9.000.000! Withall weapons acquired. |
+| ![Blue Stinger](icon0.png) | [v52713.zip](v52713.zip){: .btn .btn-purple } | `BLUESTIN.000` | At Final Battle Eleit with bazooka lots of ammo! |
+| ![Blue Stinger](icon0.png) | [v20263.zip](v20263.zip){: .btn .btn-purple } | `BLUESTIN.001` | Lazer, Ray, Crossbow, Acid, Napalm guns with loads of cash. Almost near the Dino-Site. Equipped with iron fists for short range and plasma gun for high-range weapon.  Cash status: $9.000.000 and going down.  Also 150 lifehooks bought by me. |
+| ![Blue Stinger](icon0.png) | [v45198.zip](v45198.zip){: .btn .btn-purple } | `BLUESTIN.000` | Handgun & crossbow has infinite ammo! Also includes $9.999.999 or less! Game saved from inside the market. |
+| ![Blue Stinger](icon0.png) | [v22896.zip](v22896.zip){: .btn .btn-purple } | `BLUESTIN.001` | Game saved inside Brain Area with loads of cash, over $9.000.000! With all weapons acquired. |
 | ![Blue Stinger](icon0.png) | [v99300.zip](v99300.zip){: .btn .btn-purple } | `BLUESTIN.000` | Cured , mad mode , missing key card for room inside clone-room . If you find it please let me know! Thank youu |
 | ![Blue Stinger](icon0.png) | [v92834.zip](v92834.zip){: .btn .btn-purple } | `BLUESTIN.001` | Infinite everything final battle. Gameshark enhanced. |
 | ![Blue Stinger](icon0.png) | [v98744.zip](v98744.zip){: .btn .btn-purple } | `BLUESTIN.000` | Almost transformed, mad mode, at experiment laboratory. |

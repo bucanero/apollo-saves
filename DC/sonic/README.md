@@ -10,8 +10,8 @@ permalink: DC/sonic/
 
 | Icon | Filename | VMU File | Description |
 |------|----------|----------|-------------|
-| ![Sonic Adventure](icon0.png) | [v99640.zip](v99640.zip){: .btn .btn-purple } | `SONICADV_INT` | File 1 & 2 every character beaten. (File 1)  RARE! green hammer Amy!!!check it out... |
-| ![Sonic Adventure](icon0.png) | [v79872.zip](v79872.zip){: .btn .btn-purple } | `SONICADV_INT` | All characters! Every story beaten! 5 weird but cool looking chaoes.The black one is in love with amy anddisrespect sonic. |
+| ![Sonic Adventure](icon0.png) | [v99640.zip](v99640.zip){: .btn .btn-purple } | `SONICADV_INT` | File 1 & 2 every character beaten. (File 1)  RARE! green hammer Amy!!! check it out... |
+| ![Sonic Adventure](icon0.png) | [v79872.zip](v79872.zip){: .btn .btn-purple } | `SONICADV_INT` | All characters! Every story beaten! 5 weird but cool looking chaoes. The black one is in love with amy and disrespect sonic. |
 | ![Sonic Adventure](icon0.png) | [v34162.zip](v34162.zip){: .btn .btn-purple } | `SONICADV_INT` | Perfect Save! All Powerups, for all characters. All 130 Emblems too! |
 | ![Sonic Adventure](icon0.png) | [v27701.zip](v27701.zip){: .btn .btn-purple } | `SONICADV_INT` | Ultimate save a hoard of chaos cho and all characters with 130 emblems. |
 | ![Sonic Adventure](icon0.png) | [v26844.zip](v26844.zip){: .btn .btn-purple } | `SONICADV_INT` | Random voice files (Sonic, Tails, Knuckles, Amy, E-102,and Big) at the options and character select screen. |

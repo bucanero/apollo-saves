@@ -1,6 +1,6 @@
 v65822.zip=(WSBB2K1__DAT) Rosters up to date as of 10/10/00.  I made a few mistakes on my last file, but this one should be as up to date as I can possibly get it.
 v10156.zip=(WSBB2K1__DAT) Updated rosters as of 9/26.  I have tried to create the most up to date rosters for every team, but I may have missed a few transactions.  Also, I have created a large number of players not in the game, like Jeff D'Amico and Pat Burrell.
-v45014.zip=(WSBB2K1__DAT) Rosters updated as of 6/5/00 3:17 amAlso includes a great season with theIndians.I'm in the mid of June with only 2 loses and its on all-star with thehandicaps OFF!
+v45014.zip=(WSBB2K1__DAT) Rosters updated as of 6/5/00 3:17 am Also includes a great season with the Indians. I'm in the mid of June with only 2 loses and its on all-star with the handicaps OFF!
 v77383.zip=(WSBB2K1__DAT) Infinite player points
 v12541.zip=(WSBB2K1__DAT) My sweet season
 v54876.zip=(WSBB2K1__DAT) 1997 Marlins, Infinite Create Points, and Hall of Famers (note: Arm & Fielding attributes are "reversed" on created players due to Sega's programming error).

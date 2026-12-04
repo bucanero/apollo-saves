@@ -11,7 +11,7 @@ permalink: DC/segarally/
 | Icon | Filename | VMU File | Description |
 |------|----------|----------|-------------|
 | ![Sega Rally Championship 2](icon0.png) | [v20673.zip](v20673.zip){: .btn .btn-purple } | `SGRALLY2I0VD` | Todas As Pistas E Carros Nada para Fazer e So Jogar |
-| ![Sega Rally Championship 2](icon0.png) | [v26643.zip](v26643.zip){: .btn .btn-purple } | `SGRALLY2I0VD` | All seasons in first place, all cars, all tracks and all records broken.BRASIL PENTA!!! |
+| ![Sega Rally Championship 2](icon0.png) | [v26643.zip](v26643.zip){: .btn .btn-purple } | `SGRALLY2I0VD` | All seasons in first place, all cars, all tracks and all records broken. BRASIL PENTA!!! |
 | ![Sega Rally Championship 2](icon0.png) | [v56291.zip](v56291.zip){: .btn .btn-purple } | `SGRALLY2I0VD` | Lo Mejor de SEGA RALLY 2!!!! VAMOS ARGENTINA!!!! |
 | ![Sega Rally Championship 2](icon0.png) | [v16813.zip](v16813.zip){: .btn .btn-purple } | `SGRALLY2I0VD` | todas las pista, autos y lo ke mas hallas esperado de SEGA RALLY 2 |
 | ![Sega Rally Championship 2](icon0.png) | [v47765.zip](v47765.zip){: .btn .btn-purple } | `SG_RALLY20VD` | So tem 3 telas meia boca e aindano nivel facil !!!!!!!!!Cohad 2 Itaquera sao paulo Brasil!!!!!!!!! |

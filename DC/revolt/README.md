@@ -14,6 +14,6 @@ permalink: DC/revolt/
 | ![Re-Volt](icon0.png) | [v71563.zip](v71563.zip){: .btn .btn-purple } | `REVOLTDC.SAV` | all track ,carnage, ufo mystery and all other secretcars |
 | ![Re-Volt](icon0.png) | [v32546.zip](v32546.zip){: .btn .btn-purple } | `REVOLTDC.SAV` | All cars, tracks, hidden game, and some VIP track times. |
 | ![Re-Volt](icon0.png) | [v8042.zip](v8042.zip){: .btn .btn-purple } | `REVOLTDC.SAV` | All cars, tracks and modes unlocked. Including "Clockwork Carnage" mode. |
-| ![Re-Volt](icon0.png) | [v54542.zip](v54542.zip){: .btn .btn-purple } | `REVOLTDC.SAV` | All cars, tracks, and hidden gamefeatures have been unlocked (or most of them) |
+| ![Re-Volt](icon0.png) | [v54542.zip](v54542.zip){: .btn .btn-purple } | `REVOLTDC.SAV` | All cars, tracks, and hidden game features have been unlocked (or most of them) |
 | ![Re-Volt](icon0.png) | [00000588.zip](00000588.zip){: .btn .btn-purple } | `REVOLTDC.SAV` | All the cars and tracks |
 | ![Re-Volt](icon0.png) | [v63092.zip](v63092.zip){: .btn .btn-purple } | `REVOLTDC.SAV` | 100% done |

@@ -10,7 +10,7 @@ permalink: DC/rsrogue/
 
 | Icon | Filename | VMU File | Description |
 |------|----------|----------|-------------|
-| ![Rainbow Six: Rogue Spear](icon0.png) | [v99068.zip](v99068.zip){: .btn .btn-purple } | `ROGUE_SP.CM2` | All stages in recruit level complete.Very few deads. |
+| ![Rainbow Six: Rogue Spear](icon0.png) | [v99068.zip](v99068.zip){: .btn .btn-purple } | `ROGUE_SP.CM2` | All stages in recruit level complete. Very few deads. |
 | ![Rainbow Six: Rogue Spear](icon0.png) | [v41423.zip](v41423.zip){: .btn .btn-purple } | `ROGUE_SP.CM2` | All missions completed |
 | ![Rainbow Six: Rogue Spear](icon0.png) | [v20049.zip](v20049.zip){: .btn .btn-purple } | `ROGUE_SP.CM2` | I am on tha 3rd level I just cannot beat that level u try to beat that level if u do email me. |
 | ![Rainbow Six: Rogue Spear](icon0.png) | [v68861.zip](v68861.zip){: .btn .btn-purple } | `ROGUE_SP.CM2` | ABSOLUTALY PERFECT ALL MISSIONS COMPLETE NO ONE KILLED  ELITE MODE (WASN'T EASY)TALENTO MADE IN BRASIL |

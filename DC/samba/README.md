@@ -15,7 +15,7 @@ permalink: DC/samba/
 | ![Samba de Amigo](icon0.png) | [v53877.zip](v53877.zip){: .btn .btn-purple } | `SAMBAUS1.SYS` | This is the best game file for sure. It has 22 songs. All the songs unlocked plus the 9 downloaded songs. |
 | ![Samba de Amigo](icon0.png) | [v39888.zip](v39888.zip){: .btn .btn-purple } | `SAMBAUS1.SYS` | exclusive Sofdec.com save: * All Songs Unlocked. * 4 Exclusive Songs. * All maracas SE effects unlocked. * All challenges completed. |
 | ![Samba de Amigo](icon0.png) | [v66472.zip](v66472.zip){: .btn .btn-purple } | `SAMBAUS1.D04` | After Burner song!!! |
-| ![Samba de Amigo](icon0.png) | [v35525.zip](v35525.zip){: .btn .btn-purple } | `SAMBAUS1.SYS` | All songs!Wec, Made in Brazil. |
+| ![Samba de Amigo](icon0.png) | [v35525.zip](v35525.zip){: .btn .btn-purple } | `SAMBAUS1.SYS` | All songs! Wec, Made in Brazil. |
 | ![Samba de Amigo](icon0.png) | [v78463.zip](v78463.zip){: .btn .btn-purple } | `SAMBAUS1.SYS` | 3 songs open |
 | ![Samba de Amigo](icon0.png) | [v15984.zip](v15984.zip){: .btn .btn-purple } | `SAMBAUS1.SYS` | All songs unlocked |
 | ![Samba de Amigo](icon0.png) | [v8053.zip](v8053.zip){: .btn .btn-purple } | `SAMBADE1.SYS` | [Japanese] All Songs Unlocked. |

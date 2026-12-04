@@ -12,7 +12,7 @@ permalink: DC/house_dead/
 |------|----------|----------|-------------|
 | ![House of the Dead 2](icon0.png) | [v88935.zip](v88935.zip){: .btn .btn-purple } | `HOD2DC_U.SYS` | salvada perfecta!!!!! |
 | ![House of the Dead 2](icon0.png) | [v85932.zip](v85932.zip){: .btn .btn-purple } | `HOD2DC_U.SYS` | This file has 99 of everything in the trunk in original mode, red star markings on all training mode and boss mode missions, freeplay mode, red blood. |
-| ![House of the Dead 2](icon0.png) | [v3080.zip](v3080.zip){: .btn .btn-purple } | `HOD2DC_U.SYS` | All unlocked. In original game is all (Amy,Harry custumise,ufo?).PERFECT SAVE! |
+| ![House of the Dead 2](icon0.png) | [v3080.zip](v3080.zip){: .btn .btn-purple } | `HOD2DC_U.SYS` | All unlocked. In original game is all (Amy, Harry custumise, ufo?). PERFECT SAVE! |
 | ![House of the Dead 2](icon0.png) | [v77697.zip](v77697.zip){: .btn .btn-purple } | `HOD2DC_U.SYS` | Training mode completed. |
 | ![House of the Dead 2](icon0.png) | [v47227.zip](v47227.zip){: .btn .btn-purple } | `HOD2DC_U.SYS` | Everything is beaten and unlocked! |
 | ![House of the Dead 2](icon0.png) | [v20930.zip](v20930.zip){: .btn .btn-purple } | `HOD2DC_U.SYS` | Red blood, all training with 5 stars and infinite credits. |

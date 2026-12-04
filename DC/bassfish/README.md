@@ -10,7 +10,7 @@ permalink: DC/bassfish/
 
 | Icon | Filename | VMU File | Description |
 |------|----------|----------|-------------|
-| ![Sega Bass Fishing](icon0.png) | [v21584.zip](v21584.zip){: .btn .btn-purple } | `BASS_FISHING` | All lures all big fishin the diary every thing thing unlocked with thewhole game finished!1111 |
+| ![Sega Bass Fishing](icon0.png) | [v21584.zip](v21584.zip){: .btn .btn-purple } | `BASS_FISHING` | All lures all big fishin the diary every thing thing unlocked with the whole game finished! 1111 |
 | ![Sega Bass Fishing](icon0.png) | [v79466.zip](v79466.zip){: .btn .btn-purple } | `BASS_FISHING` | all lures 1missing greatest fisher |
 | ![Sega Bass Fishing](icon0.png) | [v33309.zip](v33309.zip){: .btn .btn-purple } | `BASS_FISHING` | All lures in the final stage. |
 | ![Sega Bass Fishing](icon0.png) | [v94898.zip](v94898.zip){: .btn .btn-purple } | `BASS_FISHING` | HelpGuru's Game Save. This Game save has everything that you could possibly want. E-mail us for any other game saves for any game. we are Chad and Stan, we are the new Game Save force. |

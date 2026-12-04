@@ -12,10 +12,10 @@ permalink: DC/streetfighter3/
 |------|----------|----------|-------------|
 | ![Street Fighter Alpha 3](icon0.png) | [v14737.zip](v14737.zip){: .btn .btn-purple } | `SFALPHA3.WTR` | EVIL RYU al 70% solo debes completar el ultimo stage del world tour |
 | ![Street Fighter Alpha 3](icon0.png) | [v17262.zip](v17262.zip){: .btn .btn-purple } | `SFALPHA3.WTR` | RYU Maxed Out |
-| ![Street Fighter Alpha 3](icon0.png) | [v59905.zip](v59905.zip){: .btn .btn-purple } | `SFALPHA3.WTR` | Este archivo es supercool, con ryu, ken, evilryu, shinakuma, akuma... bien chidos en worldtour. |
+| ![Street Fighter Alpha 3](icon0.png) | [v59905.zip](v59905.zip){: .btn .btn-purple } | `SFALPHA3.WTR` | Este archivo es supercool, con ryu, ken, evilryu, shinakuma, akuma... bien chidos en world tour. |
 | ![Street Fighter Alpha 3](icon0.png) | [v5005.zip](v5005.zip){: .btn .btn-purple } | `SFALPHA3.SYS` | Super Bison unlocked,leve32/grade30/11 ism plus/aism Evil Ryu & Shin Akuma. level 32/7 ism plus/aism Ken, Sagat, & Fei-long. |
-| ![Street Fighter Alpha 3](icon0.png) | [v72731.zip](v72731.zip){: .btn .btn-purple } | `SFALPHA3.WTR` | World tour data. Has Shin Akuma, Ken, Evil Ryu, Karin, Chun-li, and Juni Shin Akuma , Ken, and Evil Ryu finshed the entire world world tour  including the boss island.The rest are just decent characters. |
-| ![Street Fighter Alpha 3](icon0.png) | [v32793.zip](v32793.zip){: .btn .btn-purple } | `SFALPHA3.WTR` | Zangief,EvilRyu,FeyLong,Ken,Sagat,ShinAkuma All level32. Select Sodom hold sart and select X~ISM for use Sodom with katanas. |
+| ![Street Fighter Alpha 3](icon0.png) | [v72731.zip](v72731.zip){: .btn .btn-purple } | `SFALPHA3.WTR` | World tour data. Has Shin Akuma, Ken, Evil Ryu, Karin, Chun-li, and Juni Shin Akuma , Ken, and Evil Ryu finshed the entire world world tour  including the boss island. The rest are just decent characters. |
+| ![Street Fighter Alpha 3](icon0.png) | [v32793.zip](v32793.zip){: .btn .btn-purple } | `SFALPHA3.WTR` | Zangief, EvilRyu, FeyLong, Ken, Sagat, ShinAkuma All level32. Select Sodom hold sart and select X~ISM for use Sodom with katanas. |
 | ![Street Fighter Alpha 3](icon0.png) | [v20786.zip](v20786.zip){: .btn .btn-purple } | `SFALPHA3.DWN` | This is Master Rolento that I downloaded from the Alpha 3 Site.  You will have to enter tne Network Option to beat him. Enjoy!!!! |
 | ![Street Fighter Alpha 3](icon0.png) | [v50253.zip](v50253.zip){: .btn .btn-purple } | `SFALPHA3.WTR` | Fight with shinakuma vs evil ryu and akuma in world tour. |
 | ![Street Fighter Alpha 3](icon0.png) | [v73386.zip](v73386.zip){: .btn .btn-purple } | `SFALPHA3.SYS` | Has lvl. 32 A-ism Ryu with 7th grading master lvl 32 x-ism Ken lvl12-i-ism Zangief shin akuma and shin Bison |

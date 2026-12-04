@@ -10,7 +10,7 @@ permalink: DC/nhl2k/
 
 | Icon | Filename | VMU File | Description |
 |------|----------|----------|-------------|
-| ![Sega Sports NHL 2K](icon0.png) | [v67813.zip](v67813.zip){: .btn .btn-purple } | `SEGANHL2KP00` | new flyers...dopita..fedetenko..and the like (fedoruk) |
+| ![Sega Sports NHL 2K](icon0.png) | [v67813.zip](v67813.zip){: .btn .btn-purple } | `SEGANHL2KP00` | new flyers... dopita.. fedetenko.. and the like (fedoruk) |
 | ![Sega Sports NHL 2K](icon0.png) | [v41034.zip](v41034.zip){: .btn .btn-purple } | `SEGANHL2KR00` | new rosters and some dynamic creadted players |
 | ![Sega Sports NHL 2K](icon0.png) | [v62214.zip](v62214.zip){: .btn .btn-purple } | `SEGANHL2KR00` | complete flyers team as of 01-01-02 |
 | ![Sega Sports NHL 2K](icon0.png) | [v70236.zip](v70236.zip){: .btn .btn-purple } | `SEGANHL2KR00` | Rosters as of 01-26-01. |

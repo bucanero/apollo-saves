@@ -12,7 +12,7 @@ permalink: DC/heavymetal/
 |------|----------|----------|-------------|
 | ![Heavy Metal: Geomatrix](icon0.png) | [v99350.zip](v99350.zip){: .btn .btn-purple } | `HEAVYMTL.SYS` | EVERIONE UNLOCKD (TUDO LIBERADO) |
 | ![Heavy Metal: Geomatrix](icon0.png) | [v87983.zip](v87983.zip){: .btn .btn-purple } | `HEAVYMTL.SYS` | try and topp these highs see ya |
-| ![Heavy Metal: Geomatrix](icon0.png) | [v12546.zip](v12546.zip){: .btn .btn-purple } | `HEAVYMTL.SYS` | Todas as fases concluidas.Todasarmas no maximo. |
-| ![Heavy Metal: Geomatrix](icon0.png) | [v93134.zip](v93134.zip){: .btn .btn-purple } | `HEAVYMTL.SYS` | chaosmatrix completo e muito maisSOU Eu Mesmo BIM |
+| ![Heavy Metal: Geomatrix](icon0.png) | [v12546.zip](v12546.zip){: .btn .btn-purple } | `HEAVYMTL.SYS` | Todas as fases concluidas. Todas armas no maximo. |
+| ![Heavy Metal: Geomatrix](icon0.png) | [v93134.zip](v93134.zip){: .btn .btn-purple } | `HEAVYMTL.SYS` | chaosmatrix completo e muito mais SOU Eu Mesmo BIM |
 | ![Heavy Metal: Geomatrix](icon0.png) | [v77137.zip](v77137.zip){: .btn .btn-purple } | `HEAVYMTL.SYS` | Chaosmatrix completo |
-| ![Heavy Metal: Geomatrix](icon0.png) | [v22716.zip](v22716.zip){: .btn .btn-purple } | `HEAVYMTL.SYS` | All CHAOSMATRIX levels!..Todos los niveles CHAOSMATRIX!. |
+| ![Heavy Metal: Geomatrix](icon0.png) | [v22716.zip](v22716.zip){: .btn .btn-purple } | `HEAVYMTL.SYS` | All CHAOSMATRIX levels!.. Todos los niveles CHAOSMATRIX!. |

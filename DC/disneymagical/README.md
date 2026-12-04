@@ -10,7 +10,7 @@ permalink: DC/disneymagical/
 
 | Icon | Filename | VMU File | Description |
 |------|----------|----------|-------------|
-| ![Disney World Magical Racing Tour](icon0.png) | [v15203.zip](v15203.zip){: .btn .btn-purple } | `WDWORLDQ_MRT` | Everything opened. All tracks,hidden characters, over 115% complete. |
+| ![Disney World Magical Racing Tour](icon0.png) | [v15203.zip](v15203.zip){: .btn .btn-purple } | `WDWORLDQ_MRT` | Everything opened. All tracks, hidden characters, over 115% complete. |
 | ![Disney World Magical Racing Tour](icon0.png) | [v80503.zip](v80503.zip){: .btn .btn-purple } | `WDWORLDQ_MRT` | The whole game is complete, extremly hard times to beat, all characters unlocked, and all tracks unlocked. The Perfect Game Save! |
 | ![Disney World Magical Racing Tour](icon0.png) | [v85326.zip](v85326.zip){: .btn .btn-purple } | `WDWORLDQ_MRT` | This file is right after the fireworks thing has been completed.  As long you dont progress on this file, you may veiw the fireworks as many times as you like!  =) |
 | ![Disney World Magical Racing Tour](icon0.png) | [v35455.zip](v35455.zip){: .btn .btn-purple } | `WDWORLDQ_MRT` | 102% is going. |

@@ -1,4 +1,4 @@
-v20234.zip=(_HIDDEN__000) maldicao este save esta completo.traduction:damn this save is complete
+v20234.zip=(_HIDDEN__000) maldicao este save esta completo. traduction: damn this save is complete
 v24654.zip=(_HIDDEN__000) All levels with many weapons.
 v45698.zip=(_HIDDEN__000) This is a great game file! Everything Complete
 v30423.zip=(_HIDDEN__000) All Missions compleated with only one death

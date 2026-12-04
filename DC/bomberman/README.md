@@ -17,12 +17,12 @@ permalink: DC/bomberman/
 | ![Bomberman Online](icon0.png) | [v72691.zip](v72691.zip){: .btn .btn-purple } | `BOMBERONLINE` | I didn't manage to beat the "BomberAladdin" (wind boss). He is the only one missing. |
 | ![Bomberman Online](icon0.png) | [v75708.zip](v75708.zip){: .btn .btn-purple } | `BOMBERONLINE` | Any collection, 4 boss clear and only one level to the end. |
 | ![Bomberman Online](icon0.png) | [v61788.zip](v61788.zip){: .btn .btn-purple } | `BOMBERONLINE` | This is a good way to Start This game Online!  I got 40 custume set and 25 colection.. so Have fun.      The DevilMaster ;;) |
-| ![Bomberman Online](icon0.png) | [v67819.zip](v67819.zip){: .btn .btn-purple } | `BOMBERONLINE` | Great save. Many online costumes to choose from.Working on better file that has the super costume |
+| ![Bomberman Online](icon0.png) | [v67819.zip](v67819.zip){: .btn .btn-purple } | `BOMBERONLINE` | Great save. Many online costumes to choose from. Working on better file that has the super costume |
 | ![Bomberman Online](icon0.png) | [v41120.zip](v41120.zip){: .btn .btn-purple } | `BOMBERONLINE` | all unlocked exept some levels |
 | ![Bomberman Online](icon0.png) | [v11063.zip](v11063.zip){: .btn .btn-purple } | `BOMBERONLINE` | Este save esta no final, com 56 Itens. |
-| ![Bomberman Online](icon0.png) | [v21769.zip](v21769.zip){: .btn .btn-purple } | `BOMBERONLINE` | NEW!!!.updated costume log. soldier online costumes, including ronin and fairy. |
+| ![Bomberman Online](icon0.png) | [v21769.zip](v21769.zip){: .btn .btn-purple } | `BOMBERONLINE` | NEW!!!. updated costume log. soldier online costumes, including ronin and fairy. |
 | ![Bomberman Online](icon0.png) | [v32866.zip](v32866.zip){: .btn .btn-purple } | `BOMBERONLINE` | 99%Game |
-| ![Bomberman Online](icon0.png) | [v87622.zip](v87622.zip){: .btn .btn-purple } | `BOMBERONLINE` | Just a boss defeated(thunder guy).And a couple of panels |
+| ![Bomberman Online](icon0.png) | [v87622.zip](v87622.zip){: .btn .btn-purple } | `BOMBERONLINE` | Just a boss defeated(thunder guy). And a couple of panels |
 | ![Bomberman Online](icon0.png) | [v70850.zip](v70850.zip){: .btn .btn-purple } | `BOMBERONLINE` | most of the collection panels are gotten. game has been beaten almost all uniforms, well anywho its a great save |
 | ![Bomberman Online](icon0.png) | [v99727.zip](v99727.zip){: .btn .btn-purple } | `BOMBERONLINE` | All area clear!! And extra box with something. |
 | ![Bomberman Online](icon0.png) | [v17160.zip](v17160.zip){: .btn .btn-purple } | `BOMBERONLINE` | almost everything |

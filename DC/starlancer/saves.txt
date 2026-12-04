@@ -1,6 +1,6 @@
-v48351.zip=(STARLANCER00) This is it, the 45th flying tigers must take on the frontline base of the coalition.Be careful as an ion cannon has been reported, its operational status unknown. This is ittigers, you are the Aliances only hope(from misson 23 briefing, this is
+v48351.zip=(STARLANCER00) This is it, the 45th flying tigers must take on the frontline base of the coalition. Be careful as an ion cannon has been reported, its operational status unknown. This is it tigers, you are the Aliances only hope(from misson 23 briefing, this is
 v89877.zip=(STARLANCER02) All medals, all ships, & squadron commander. Difficult level. Stage 23 - final battle. Either you're very good, or very dead!
-v77190.zip=(STARLANCER01) Level 23 with all ships, and weaponson easy. Try using shroud to preventtarget lock from ion cannon.
+v77190.zip=(STARLANCER01) Level 23 with all ships, and weapons on easy. Try using shroud to prevent target lock from ion cannon.
 v68853.zip=(STARLANCER00) Level 20 most medals all ships normal difficulty.
 v85985.zip=(STARLANCER03) Level 22. All ships, most medals.
 v65489.zip=(STARLANCER00) Level- 11

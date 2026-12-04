@@ -12,7 +12,7 @@ permalink: DC/sega_swirl/
 |------|----------|----------|-------------|
 | ![Sega Swirl](icon0.png) | [v88351.zip](v88351.zip){: .btn .btn-purple } | `SWIRL_HS.SYS` | Try to beat this. |
 | ![Sega Swirl](icon0.png) | [v4692.zip](v4692.zip){: .btn .btn-purple } | `SWIRL_HS.SYS` | Try these scores out. |
-| ![Sega Swirl](icon0.png) | [v30522.zip](v30522.zip){: .btn .btn-purple } | `SWIRL_HS.SYS` | Beat these scores me,my girlfriend,and my bud got.I got to level 9.Bring it. |
+| ![Sega Swirl](icon0.png) | [v30522.zip](v30522.zip){: .btn .btn-purple } | `SWIRL_HS.SYS` | Beat these scores me, my girlfriend, and my bud got. I got to level 9.Bring it. |
 | ![Sega Swirl](icon0.png) | [v41763.zip](v41763.zip){: .btn .btn-purple } | `SWIRL_HS.SYS` | My high scores they are beatable but i have some kool names for the scorers. |
 | ![Sega Swirl](icon0.png) | [v4230.zip](v4230.zip){: .btn .btn-purple } | `SWIRL_HS.SYS` | My score is 28 thousand something |
 | ![Sega Swirl](icon0.png) | [v53983.zip](v53983.zip){: .btn .btn-purple } | `SWIRL_HS.SYS` | Level 6 try to beat it. |

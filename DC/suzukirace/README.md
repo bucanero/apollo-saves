@@ -11,8 +11,8 @@ permalink: DC/suzukirace/
 | Icon | Filename | VMU File | Description |
 |------|----------|----------|-------------|
 | ![Suzuki Alstare Extreme Racing](icon0.png) | [v87960.zip](v87960.zip){: .btn .btn-purple } | `ALSTRACE.SAV` | Um bom save todas as pistas e motcicletas selecionaveis....BRAZIL>>>>16/03/2003>>> |
-| ![Suzuki Alstare Extreme Racing](icon0.png) | [v83451.zip](v83451.zip){: .btn .btn-purple } | `ALSTRACE.SAV` | Finished part of the reversedtracks. |
-| ![Suzuki Alstare Extreme Racing](icon0.png) | [v79472.zip](v79472.zip){: .btn .btn-purple } | `ALSTRACE.SAV` | All the tracks and all the bikes unlocked. Allyou have to do is finish the reverse. |
+| ![Suzuki Alstare Extreme Racing](icon0.png) | [v83451.zip](v83451.zip){: .btn .btn-purple } | `ALSTRACE.SAV` | Finished part of the reversed tracks. |
+| ![Suzuki Alstare Extreme Racing](icon0.png) | [v79472.zip](v79472.zip){: .btn .btn-purple } | `ALSTRACE.SAV` | All the tracks and all the bikes unlocked. All you have to do is finish the reverse. |
 | ![Suzuki Alstare Extreme Racing](icon0.png) | [v34840.zip](v34840.zip){: .btn .btn-purple } | `ALSTRACE.SAV` | all secrets unlocked |
 | ![Suzuki Alstare Extreme Racing](icon0.png) | [v42254.zip](v42254.zip){: .btn .btn-purple } | `ALSTRACE.SAV` | every thing is done have fun |
 | ![Suzuki Alstare Extreme Racing](icon0.png) | [v74081.zip](v74081.zip){: .btn .btn-purple } | `ALSTRACE.SAV` | Here it is th 8th session!! can u handle the speed?? |

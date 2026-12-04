@@ -12,7 +12,7 @@ permalink: DC/evolution2/
 |------|----------|----------|-------------|
 | ![Evolution 2: A Far Off Promise](icon0.png) | [v46154.zip](v46154.zip){: .btn .btn-purple } | `EVO2_DAT.001` | this is the first file of mine i ever uploaded. all cyframe parts maxed and dept should be paid off i hope you enjoy it. tell me what you think by emailing me at tatta@svol.net |
 | ![Evolution 2: A Far Off Promise](icon0.png) | [v90202.zip](v90202.zip){: .btn .btn-purple } | `EVO2_DAT.002` | If you want start with tons'o cash($9999999), dowload it now!!! |
-| ![Evolution 2: A Far Off Promise](icon0.png) | [v24181.zip](v24181.zip){: .btn .btn-purple } | `EVO2_DAT.002` | Beat the game twice, debt paid off mag,pepper,and gre at level 99 chain and carcano both under level 50. 952,519 dollars and 111 appraisal items (55 %) found. |
+| ![Evolution 2: A Far Off Promise](icon0.png) | [v24181.zip](v24181.zip){: .btn .btn-purple } | `EVO2_DAT.002` | Beat the game twice, debt paid off mag, pepper, and gre at level 99 chain and carcano both under level 50. 952,519 dollars and 111 appraisal items (55 %) found. |
 | ![Evolution 2: A Far Off Promise](icon0.png) | [v43489.zip](v43489.zip){: .btn .btn-purple } | `EVO2_DAT.001` | Este archivo esta the new adventure pruebalo  si quieres mas reto. |
 | ![Evolution 2: A Far Off Promise](icon0.png) | [v68067.zip](v68067.zip){: .btn .btn-purple } | `EVO2_DAT.002` | At the end after beating the game twice MAX & Pepper LV 99 |
 | ![Evolution 2: A Far Off Promise](icon0.png) | [v38455.zip](v38455.zip){: .btn .btn-purple } | `EVO2_DAT.001` | Almost at the end of the game. Try it you might like it. |

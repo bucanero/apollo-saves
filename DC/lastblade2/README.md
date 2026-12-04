@@ -14,5 +14,5 @@ permalink: DC/lastblade2/
 | ![Last Blade 2](icon0.png) | [v73393.zip](v73393.zip){: .btn .btn-purple } | `GEKKANOKENSI` | Hanafuda game unlocked. All Memorial Movies unloked too. |
 | ![Last Blade 2](icon0.png) | [v29093.zip](v29093.zip){: .btn .btn-purple } | `GEKKANOKENSI` | TODOS LOS FINALES Y EL JUEGO DE HANAFUDA ABIERTO |
 | ![Last Blade 2](icon0.png) | [v15978.zip](v15978.zip){: .btn .btn-purple } | `GEKKANOKENSI` | All endings and play anafunda game. |
-| ![Last Blade 2](icon0.png) | [v64003.zip](v64003.zip){: .btn .btn-purple } | `GEKKANOKENSI` | [Japanese] Musashi charathers unlock, all ending except for memorial movie.And bonus hanafuba mode.That all. |
+| ![Last Blade 2](icon0.png) | [v64003.zip](v64003.zip){: .btn .btn-purple } | `GEKKANOKENSI` | [Japanese] Musashi charathers unlock, all ending except for memorial movie. And bonus hanafuba mode. That all. |
 | ![Last Blade 2](icon0.png) | [yuehua.zip](yuehua.zip){: .btn .btn-purple } | `GEKKANOKENSI` | Perfect Save! All secret open! |

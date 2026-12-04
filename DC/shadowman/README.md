@@ -10,8 +10,8 @@ permalink: DC/shadowman/
 
 | Icon | Filename | VMU File | Description |
 |------|----------|----------|-------------|
-| ![Shadow Man](icon0.png) | [v1056.zip](v1056.zip){: .btn .btn-purple } | `SHADOMAN.000` | 120 dark souls,todos cadeaux todos segredos.tudo aberto ate o book of shadows todas as armas. . |
-| ![Shadow Man](icon0.png) | [v67545.zip](v67545.zip){: .btn .btn-purple } | `SHADOMAN.000` | this is good save for person that start this game.man ta nimehai in bazi pish raftam vali badbakhtane rahi peida nakardam. |
+| ![Shadow Man](icon0.png) | [v1056.zip](v1056.zip){: .btn .btn-purple } | `SHADOMAN.000` | 120 dark souls, todos cadeaux todos segredos. tudo aberto ate o book of shadows todas as armas. . |
+| ![Shadow Man](icon0.png) | [v67545.zip](v67545.zip){: .btn .btn-purple } | `SHADOMAN.000` | this is good save for person that start this game. man ta nimehai in bazi pish raftam vali badbakhtane rahi peida nakardam. |
 | ![Shadow Man](icon0.png) | [v92438.zip](v92438.zip){: .btn .btn-purple } | `SHADOMAN.000` | The actual game file save. Everything beaten. Need to DL this one and the other one to get all levels, cheats & movies. |
 | ![Shadow Man](icon0.png) | [v49533.zip](v49533.zip){: .btn .btn-purple } | `SHADOMAN.SYS` | game beaten with everything unlocked |
 | ![Shadow Man](icon0.png) | [v7967.zip](v7967.zip){: .btn .btn-purple } | `SHADOMAN.SYS` | algunos cheats de este gran juego |

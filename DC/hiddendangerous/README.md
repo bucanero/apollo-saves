@@ -10,7 +10,7 @@ permalink: DC/hiddendangerous/
 
 | Icon | Filename | VMU File | Description |
 |------|----------|----------|-------------|
-| ![Hidden and Dangerous](icon0.png) | [v20234.zip](v20234.zip){: .btn .btn-purple } | `_HIDDEN__000` | maldicao este save esta completo.traduction:damn this save is complete |
+| ![Hidden and Dangerous](icon0.png) | [v20234.zip](v20234.zip){: .btn .btn-purple } | `_HIDDEN__000` | maldicao este save esta completo. traduction: damn this save is complete |
 | ![Hidden and Dangerous](icon0.png) | [v24654.zip](v24654.zip){: .btn .btn-purple } | `_HIDDEN__000` | All levels with many weapons. |
 | ![Hidden and Dangerous](icon0.png) | [v45698.zip](v45698.zip){: .btn .btn-purple } | `_HIDDEN__000` | This is a great game file! Everything Complete |
 | ![Hidden and Dangerous](icon0.png) | [v30423.zip](v30423.zip){: .btn .btn-purple } | `_HIDDEN__000` | All Missions compleated with only one death |

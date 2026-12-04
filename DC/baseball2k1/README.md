@@ -12,7 +12,7 @@ permalink: DC/baseball2k1/
 |------|----------|----------|-------------|
 | ![World Series Baseball 2K1](icon0.png) | [v65822.zip](v65822.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | Rosters up to date as of 10/10/00.  I made a few mistakes on my last file, but this one should be as up to date as I can possibly get it. |
 | ![World Series Baseball 2K1](icon0.png) | [v10156.zip](v10156.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | Updated rosters as of 9/26.  I have tried to create the most up to date rosters for every team, but I may have missed a few transactions.  Also, I have created a large number of players not in the game, like Jeff D'Amico and Pat Burrell. |
-| ![World Series Baseball 2K1](icon0.png) | [v45014.zip](v45014.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | Rosters updated as of 6/5/00 3:17 amAlso includes a great season with theIndians.I'm in the mid of June with only 2 loses and its on all-star with thehandicaps OFF! |
+| ![World Series Baseball 2K1](icon0.png) | [v45014.zip](v45014.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | Rosters updated as of 6/5/00 3:17 am Also includes a great season with the Indians. I'm in the mid of June with only 2 loses and its on all-star with the handicaps OFF! |
 | ![World Series Baseball 2K1](icon0.png) | [v77383.zip](v77383.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | Infinite player points |
 | ![World Series Baseball 2K1](icon0.png) | [v12541.zip](v12541.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | My sweet season |
 | ![World Series Baseball 2K1](icon0.png) | [v54876.zip](v54876.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | 1997 Marlins, Infinite Create Points, and Hall of Famers (note: Arm & Fielding attributes are "reversed" on created players due to Sega's programming error). |

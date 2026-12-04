@@ -10,9 +10,9 @@ permalink: DC/starlancer/
 
 | Icon | Filename | VMU File | Description |
 |------|----------|----------|-------------|
-| ![Star Lancer](icon0.png) | [v48351.zip](v48351.zip){: .btn .btn-purple } | `STARLANCER00` | This is it, the 45th flying tigers must take on the frontline base of the coalition.Be careful as an ion cannon has been reported, its operational status unknown. This is ittigers, you are the Aliances only hope(from misson 23 briefing, this is |
+| ![Star Lancer](icon0.png) | [v48351.zip](v48351.zip){: .btn .btn-purple } | `STARLANCER00` | This is it, the 45th flying tigers must take on the frontline base of the coalition. Be careful as an ion cannon has been reported, its operational status unknown. This is it tigers, you are the Aliances only hope(from misson 23 briefing, this is |
 | ![Star Lancer](icon0.png) | [v89877.zip](v89877.zip){: .btn .btn-purple } | `STARLANCER02` | All medals, all ships, & squadron commander. Difficult level. Stage 23 - final battle. Either you're very good, or very dead! |
-| ![Star Lancer](icon0.png) | [v77190.zip](v77190.zip){: .btn .btn-purple } | `STARLANCER01` | Level 23 with all ships, and weaponson easy. Try using shroud to preventtarget lock from ion cannon. |
+| ![Star Lancer](icon0.png) | [v77190.zip](v77190.zip){: .btn .btn-purple } | `STARLANCER01` | Level 23 with all ships, and weapons on easy. Try using shroud to prevent target lock from ion cannon. |
 | ![Star Lancer](icon0.png) | [v68853.zip](v68853.zip){: .btn .btn-purple } | `STARLANCER00` | Level 20 most medals all ships normal difficulty. |
 | ![Star Lancer](icon0.png) | [v85985.zip](v85985.zip){: .btn .btn-purple } | `STARLANCER03` | Level 22. All ships, most medals. |
 | ![Star Lancer](icon0.png) | [v65489.zip](v65489.zip){: .btn .btn-purple } | `STARLANCER00` | Level- 11 |

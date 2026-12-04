@@ -10,9 +10,9 @@ permalink: DC/vanishpoint/
 
 | Icon | Filename | VMU File | Description |
 |------|----------|----------|-------------|
-| ![Vanishing Point](icon0.png) | [v96161.zip](v96161.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | To Put it Bluntly, But Sweet.This Download Is 100% Complete |
+| ![Vanishing Point](icon0.png) | [v96161.zip](v96161.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | To Put it Bluntly, But Sweet. This Download Is 100% Complete |
 | ![Vanishing Point](icon0.png) | [v85915.zip](v85915.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | All modes cleared, all tracks and all cars. Use the Viper RT-10 and say if it's not the best game of racing! |
-| ![Vanishing Point](icon0.png) | [v94515.zip](v94515.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | ummm ahh...4 pros only....all cars, trax n tunes! |
+| ![Vanishing Point](icon0.png) | [v94515.zip](v94515.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | ummm ahh...4 pros only.... all cars, trax n tunes! |
 | ![Vanishing Point](icon0.png) | [v82234.zip](v82234.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | 5 cars 2 secret cars 12 tracks and stunt finished |
 | ![Vanishing Point](icon0.png) | [v8703.zip](v8703.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | All tracks and options, more than 20 cars, and 7 tune options. |
 | ![Vanishing Point](icon0.png) | [v90933.zip](v90933.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | All cars, tracks, tune ups, this one is complete. |
@@ -21,7 +21,7 @@ permalink: DC/vanishpoint/
 | ![Vanishing Point](icon0.png) | [v15424.zip](v15424.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | 10 normal cars open, 9 secret cars.  CWG mode beaten and one cheat unlocked. |
 | ![Vanishing Point](icon0.png) | [v31381.zip](v31381.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | all stunts opened except last one two tune up options opened two secret cars opened. |
 | ![Vanishing Point](icon0.png) | [v93427.zip](v93427.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | All cars unlocked. |
-| ![Vanishing Point](icon0.png) | [v95731.zip](v95731.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | 5 cars and 2 secret cars unlocked. all tracks in single mode (regular direction) all but last stunt track unlocked. iknow its not alot but its a good start. |
+| ![Vanishing Point](icon0.png) | [v95731.zip](v95731.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | 5 cars and 2 secret cars unlocked. all tracks in single mode (regular direction) all but last stunt track unlocked. i know its not alot but its a good start. |
 | ![Vanishing Point](icon0.png) | [v3132.zip](v3132.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | Almost all stunts unlocked except for last one and 3 car unlocked. |
 | ![Vanishing Point](icon0.png) | [v6158.zip](v6158.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | 5 cars and 3 secret cars. |
 | ![Vanishing Point](icon0.png) | [v82699.zip](v82699.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | All stunts unlocked. All single races unlocked along with several reverse tracks. 5 secret cars unlocked. |

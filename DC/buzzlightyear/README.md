@@ -15,4 +15,4 @@ permalink: DC/buzzlightyear/
 | ![Buzz Lightyear of Star Command](icon0.png) | [v15769.zip](v15769.zip){: .btn .btn-purple } | `BUZZ2000.000` | 8 fases completadas |
 | ![Buzz Lightyear of Star Command](icon0.png) | [v18060.zip](v18060.zip){: .btn .btn-purple } | `BUZZ2000.000` | este juego esta bacan, completo! |
 | ![Buzz Lightyear of Star Command](icon0.png) | [v30491.zip](v30491.zip){: .btn .btn-purple } | `BUZZ2000.000` | almost done with game |
-| ![Buzz Lightyear of Star Command](icon0.png) | [v65591.zip](v65591.zip){: .btn .btn-purple } | `BUZZ2000.000` | First,second,and third completed. |
+| ![Buzz Lightyear of Star Command](icon0.png) | [v65591.zip](v65591.zip){: .btn .btn-purple } | `BUZZ2000.000` | First, second, and third completed. |
