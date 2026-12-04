@@ -12,6 +12,7 @@
 #
 # Usage: gen_dc.py <dreamcast-saves path> <output path>
 
+import io
 import os
 import shutil
 import sys
@@ -21,6 +22,21 @@ from PIL import Image
 
 SAVE_TYPE = "DC"
 ZIP_DATE = (1980, 1, 1, 0, 0, 0)
+
+# Zips and PNGs of the previous run, by absolute path. Deflate output depends on the
+# zlib build, so the same content can compress to different bytes on another machine
+# (macOS vs the Ubuntu runner): when the content is unchanged, the old bytes are kept.
+PREVIOUS = {}
+
+
+def keep_previous(path, same):
+    """Write back the previous run's bytes for path if same(old_bytes) says nothing changed."""
+    old = PREVIOUS.get(os.path.abspath(path))
+    if old is None or not same(old):
+        return False
+    with open(path, "wb") as f:
+        f.write(old)
+    return True
 
 
 def read_list(path):
@@ -46,19 +62,44 @@ def vmu_filename(vmi_path):
 
 
 def write_zip(zip_path, members):
+    files = []
+    for src in members:
+        with open(src, "rb") as f:
+            files.append((os.path.basename(src), f.read()))
+
+    def same(old):
+        try:
+            with zipfile.ZipFile(io.BytesIO(old)) as z:
+                return [(i.filename, z.read(i)) for i in z.infolist()] == files
+        except zipfile.BadZipFile:
+            return False
+
+    if keep_previous(zip_path, same):
+        return
+
     with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as z:
-        for src in members:
-            info = zipfile.ZipInfo(os.path.basename(src), ZIP_DATE)
+        for name, data in files:
+            info = zipfile.ZipInfo(name, ZIP_DATE)
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o644 << 16
-            with open(src, "rb") as f:
-                z.writestr(info, f.read())
+            z.writestr(info, data)
+
+
+def save_png(img, png_path):
+    img = img.convert("RGBA")
+
+    def same(old):
+        with Image.open(io.BytesIO(old)) as prev:
+            return prev.size == img.size and prev.convert("RGBA").tobytes() == img.tobytes()
+
+    if not keep_previous(png_path, same):
+        img.save(png_path, "PNG", optimize=True)
 
 
 def write_icon(gif_path, png_path):
     with Image.open(gif_path) as img:
         img.seek(0)
-        img.convert("RGBA").save(png_path, "PNG", optimize=True)
+        save_png(img, png_path)
 
 
 # Render the first icon frame from the VMS header (16-color ARGB4444 palette, 32x32 4bpp)
@@ -84,7 +125,7 @@ def write_vms_icon(vmi_path, vms_path, png_path):
 
     img = Image.new("RGBA", (32, 32))
     img.putdata(pixels)
-    img.save(png_path, "PNG", optimize=True)
+    save_png(img, png_path)
     return True
 
 
@@ -160,6 +201,12 @@ def main():
     icons_dir = os.path.join(src, "icons")
 
     if os.path.isdir(out):
+        for root, _, names in os.walk(out):
+            for name in names:
+                if name.lower().endswith((".zip", ".png")):
+                    path = os.path.join(root, name)
+                    with open(path, "rb") as f:
+                        PREVIOUS[os.path.abspath(path)] = f.read()
         shutil.rmtree(out)
     os.makedirs(out)
 
