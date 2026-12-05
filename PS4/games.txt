@@ -59,6 +59,7 @@ CUSA17980=Five Nights at Freddy's 2
 CUSA17981=Five Nights at Freddy's 3
 CUSA17982=Five Nights at Freddy's 4
 CUSA17983=Five Nights at Freddy's Sister Location
+CUSA13323=Ghost of Tsushima
 CUSA11456=Ghost of Tsushima
 CUSA03525=God Eater Resurrection
 CUSA07408=God of War
