@@ -1,0 +1,82 @@
+# Dreamcast saves by region (and saves filed under the wrong game), used by gen_dc.py
+#
+# By default a game's saves go to the product number tools/dc_titles.tsv gives it.
+# A rule here sends some of a game's saves to another product number instead:
+#   name:GLOB   the save's VMU file name matches GLOB (case-insensitive, * and ?)
+#   desc:TEXT   the VMS header's Dreamcast description contains TEXT
+#   *           all of the game's saves (changes the game's default)
+# The first matching rule wins, so a game's * rule goes after its other rules.
+# Several games' saves can share a product number: they're merged into one folder.
+#
+# CONF: how sure the rule is.
+#   high   the file name follows the regional title (Biohazard, Get Bass, ...), or
+#          the save's text is in that region's language and the DB notes agree
+#   medium one signal only (the description's language)
+#   low    a guess: please check
+#
+# OLD_ID	MATCH	PRODUCT_NUMBER	TITLE	CONF	EVIDENCE
+
+# --- Region splits ---------------------------------------------------------
+arcadia	name:E.ARCADIA*	HDR-0076	Eternal Arcadia	high	Japanese title (Eternal Arcadia)
+arcadia	name:ARCADIA_E*	MK-51052-50	Skies of Arcadia (Europe)	high	DB: "Offical Download Save (Sega Europe / PAL)"; US saves are S.ARCADIA*
+bassfish2	name:GETBASS2DATA	HDR-0169	Get Bass 2	high	Japanese title; description ＧｅｔＢａｓｓ２
+bustamove4	name:PZLBBL4FORDC	T-42301M	Puzzle Bobble 4	high	Japanese title; description パズルボブル４
+capcomsnk	name:CAPVSSNK*	T-1217M	Capcom vs. SNK - Millennium Fight 2000	high	description in katakana (ｼｽﾃﾑﾌｧｲﾙ); a GameFAQs save tagged USA is VS.SNKMF_SYS ("CAPCOM VS. SNK_SYSTEM FILE")
+capcomsnk	*	T-1218N	Capcom vs. SNK	high	default was the Japanese release (T-1217M): US first, like other games; the US save is VS.SNKMF_SYS (GameFAQs, tagged USA)
+doa2	name:DOA2DATA_JPN	T-3602M	Dead or Alive 2 (Japan)	high	file name ends in _JPN
+dynamitecop	name:DDEKA2*	HDR-0020	Dynamite Deka 2	high	Japanese title; description ダイナマイト刑事２
+dynamitecop	name:D_COP_PL*	MK-51013-50	Dynamite Cop (Europe)	high	PL = PAL; save-db.csv (K3zter/vmu-save-splitter): D_COP_PL is Europe, D_COP_US is USA
+espntrack	name:ITANDF_E_*	T-9504D-76	ESPN International Track & Field (Europe)	high	ITANDF_U_ vs ITANDF_E_; save-db.csv (K3zter/vmu-save-splitter): E is Europe, U is USA
+gigawing2	name:GIGAWING2_SV	T-1239M	GigaWing 2 (Japan)	medium	description ギガウイング２ (US: GIGAWING2SAV, English)
+gundam	name:GUNDAM_SS*	T-13301M	Gundam Side Story 0079 - Rise from the Ashes (Japan)	high	katakana descriptions (ｶﾞﾝﾀﾞﾑｶﾞｲﾃﾞﾝ); US saves are GUNDAM_US_*
+gundam	name:GUNDAM_PD_*	610-7160	Gundam Side Story 0079 - Rise from the Ashes - Premium Disc	high	description "Gundam外伝 Premium Disc"
+jetgrindradio	desc:ジェットセットラジオ	HDR-0078	Jet Set Radio (Japan)	high	Japanese description; DB: "[Japanese Game File]", "(Jap)"
+kof99evo	name:KOF_EVOL*	T-44302N	The King of Fighters - Evolution	high	DB: "for the american version"; Japanese saves are KOF99EVO (katakana)
+lemans	name:LEMANS24*	T-15111D-50	Le Mans 24 Hours (Europe)	medium	European title (US: Test Drive Le Mans, TDLEMANS*); English text, so Europe rather than Japan (HDR-0149)
+marvelcapcom2	name:MVLVS.C2*	T-1215M	Marvel vs. Capcom 2 - New Age of Heroes (Japan)	high	katakana description; DB: "[Japanese]"
+projectjustice	name:MJUSTICE*	T-1221M	Moero! Justice Gakuen	high	Japanese title; description 燃えろ！ジャスティス学園
+resident_evil	name:VERONICA.*	T-1207M	Biohazard - Code - Veronica (Japan)	high	description BIO_CV/ｼｽﾃﾑﾃﾞｰﾀ; save-db.csv (K3zter/vmu-save-splitter): VERONICA.??? is Japan (US/Europe: RE_CV*); could be the Kanzenban (T-1240M) instead
+residentevil2	name:BIOHAZRD2*	T-1214M	Biohazard 2 - Value Plus	high	Japanese title; DB: "(Jap)"
+residentevil3	name:BIOHAZRD3*	T-1222M	Biohazard 3 - Last Escape	high	Japanese title; DB: "(JP)"
+segarally	name:SG_RALLY2*	HDR-0010	Sega Rally 2 (Japan)	high	description セガラリー２ (US/Europe: SGRALLY2*, English); save-db.csv (K3zter/vmu-save-splitter) agrees
+shenmue2	desc:SHENMUE 2 EU	MK-51184-50	Shenmue II (Europe)	high	same file names as Japan, but the description says "SHENMUE 2 EU"; DB: "(euro-version)", "(PAL save)"
+silentscope	name:SSCOPE*	T-9513M	Silent Scope (Japan)	medium	description サイレントスコープ; DB: "[Japanese]" (US: SILENT01.DAT, English, "[USA]"); but save-db.csv (K3zter/vmu-save-splitter) says the reverse (SSCOPE01 USA/Europe, SILENT01 Japan)
+sonic	name:SONICADV_SYS	HDR-0001	Sonic Adventure (Japan)	high	the original Japanese release (description ソニックアドベンチャー); US/Europe use SONICADV_INT (International)
+soulcalibur	name:SCALIBUR_MBE	T-1401D-50	Soulcalibur (Europe)	medium	SCALIBUR_MBU vs SCALIBUR_MBE (U = USA, E = Europe?)
+samba	name:SAMBADE1*	HDR-0063	Samba de Amigo (Japan)	high	DB: "[Japanese]", "Jap Best Save"; save-db.csv (K3zter/vmu-save-splitter): SAMBADE1 Japan, SAMBAUS1 USA/Europe
+samba	name:SAMBAV2K*	HDR-0131	Samba de Amigo Ver. 2000	high	a different release (Japan only); DB: "(Jap)"; save-db.csv (K3zter/vmu-save-splitter) agrees
+streetfighter3	name:STFZERO3*	T-1203M	Street Fighter Zero 3 - Saikyo-ryu Dojo	high	Japanese title; description ＺＥＲＯ３
+typingdead	name:TOD_DC__*	HDR-0067	The Typing of the Dead (Japan)	high	DB: "JP Perfect Save"; save-db.csv (K3zter/vmu-save-splitter): TOD_DC__ Japan, TOD_DC_E USA
+tokyo2	name:SHUTOKOU2*	T-30803M	Shutokou Battle 2	high	Japanese title; description 首都高バトル２
+virtuatennis	name:POWER_SMASH*	HDR-0113	Power Smash - Sega Professional Tennis	high	Japanese title; description パワースマッシュ
+virtuatennis2	name:POWER_SMASH2	HDR-0177	Power Smash 2 - Sega Professional Tennis	high	Japanese title; description パワースマッシュ２
+virtuatennis2	name:V_TENNIS2*	MK-51186-50	Virtua Tennis 2 - Sega Professional Tennis (Europe)	high	European title; DB: "(Euro)" (US: TENNIS_2K2)
+xsports	name:EXTREMES*	MK-51081-50	Sega Extreme Sports (Europe)	medium	European title (US: Xtreme Sports, XTREMESP*); English text, so Europe rather than Japan (HDR-0146)
+
+# --- Saves filed under the wrong game ----------------------------------------
+f1worldprix	name:F1WGP4DC2*	T-3002D-50	F1 World Grand Prix II for Dreamcast (Europe)	medium	description "F1 World Grand Prix II"; the sequel, Europe/Japan only (Japan: T-3002M)
+golfshiyo	*	T-44501M	Golf Shiyou yo 2 - Aratanaru Chousen	high	its only save is SHIYOUY2.SYS: the sequel, not Golf Shiyou yo
+teeoff	name:SHIYOUY2*	T-44501M	Golf Shiyou yo 2 - Aratanaru Chousen	high	DB: "for Tee Off 2 [aka Shiyouyo 2]"; description ゴルフしようよ２
+pwbrowser	name:PASSPORT.*	610-7819	Dream Passport 3	high	description "Dream Passport" (DP Mail); save-db.csv (K3zter/vmu-save-splitter): PASSPORT.??? is Dream Passport 3
+pwbrowser	name:DREAMCE1.*	610-7819	Dream Passport 3	medium	description "Dream Passport" (DP Mail)
+tetris	name:SEGATETRIS*	HDR-0073	Sega Tetris	high	a different game (description ｾｶﾞﾃﾄﾘｽ), not The Next Tetris
+vrally	name:_VRALLY2_*	T-15105D-50	V-Rally 2 - Expert Edition (Europe)	high	description "V-Rally 2 Preferences"; a different game from Test Drive V-Rally
+
+# --- Not split (for the record) ----------------------------------------------
+# Several kinds of files from one release: bluesub6, carrier, chuchu, d2, gundambz,
+#   gundamrvz (one set, two discs), jeremymcgrath, metropolisracer, nba2k1/nfl2k1
+#   (roster.upd), nhl2k, pso, pso2, pwbrowser, rainbowsix, sakura3, smashpack,
+#   sonic2, strikerpro2k, stupidinvaders, virtuastriker, zombie
+# ICONDATA_VMS (a VMU icon file) and cheat-disc files (CDX_*, FCDCHEATS) stay with
+#   their game: cannonspike, capcomsnk, crazytaxi, gscdx, jetgrindradio, nba2k, pso,
+#   pso2, resident_evil, sega_swirl, shadowman, soldierfortune, sonic
+# Europe's Jet Set Radio also saves as JETRADIO_SYS (save-db.csv): the DB has only Japanese
+#   ones, matched by their description; add a jetgrindradio name:JETRADIO* -> MK-51058-50
+#   rule when a European one shows up
+# Unclear, kept together: alonedark (_ALONE4_ vs _Alone4_, same descriptions),
+#   marsmatrix (MARSMATRIXSV is used by both Japanese and US saves), sonicshuffle
+#   (two GameFAQs saves tagged USA are SSHUFFLE.DAT, like 4 of the DB's 5; SONICSHUFFLE
+#   has the same size and descriptions and no region note, so it stays with the US saves), minigames
+# Checked against save-db.csv (K3zter/vmu-save-splitter): it agrees with most rules;
+#   where it gives another product number for the same disc, ours is Redump's
+#   (its own is often an alternate number on the same disc, or not in Redump at all)
