@@ -1,0 +1,17 @@
+v99674.zip=(SAMBAV2K.D12) extra song
+SAMBAV2K.zip=(SAMBAV2K.SYS) All unlocked. (Jap)
+MUSIC_01.zip=(SAMBAV2K.D01) Track 01 Samba de Amigo ver. 2000
+MUSIC_02.zip=(SAMBAV2K.D02) Track 02 Samba de Amigo ver. 2000
+MUSIC_03.zip=(SAMBAV2K.D03) Track 03 Samba de Amigo ver. 2000
+MUSIC_04.zip=(SAMBAV2K.D04) Track 04 Samba de Amigo ver. 2000
+MUSIC_05.zip=(SAMBAV2K.D05) Track 05 Samba de Amigo ver. 2000
+MUSIC_06.zip=(SAMBAV2K.D06) Track 06 Samba de Amigo ver. 2000
+MUSIC_07.zip=(SAMBAV2K.D07) Track 07 Samba de Amigo ver. 2000
+MUSIC_08.zip=(SAMBAV2K.D08) Track 08 Samba de Amigo ver. 2000
+MUSIC_09.zip=(SAMBAV2K.D09) Track 09 Samba de Amigo ver. 2000
+MUSIC_10.zip=(SAMBAV2K.D10) Track 10 Samba de Amigo ver. 2000
+MUSIC_11.zip=(SAMBAV2K.D11) Track 11 Samba de Amigo ver. 2000
+MUSIC_12.zip=(SAMBAV2K.D12) Track 12 Samba de Amigo ver. 2000
+MUSIC_13.zip=(SAMBAV2K.D13) Track 13 Samba de Amigo ver. 2000
+MUSIC_14.zip=(SAMBAV2K.D14) Track 14 Samba de Amigo ver. 2000
+MUSIC_15.zip=(SAMBAV2K.D15) Track 15 Samba de Amigo ver. 2000
