@@ -82,7 +82,7 @@ def rule_matches(match, vmu, desc):
 
 def read_list(path):
     entries = []
-    with open(path, encoding="latin-1") as f:
+    with open(path, encoding="utf-8") as f:
         for line in f.read().splitlines():
             if "=" not in line:
                 continue
@@ -235,11 +235,11 @@ def write_game(out_dir, game_id, title, saves, icons_dir):
         if not any(write_vms_icon(vmi, vms, icon, old_icons) for _, vmi, vms, _, _, _ in saves):
             print("warning: %s has no icon" % game_id, file=sys.stderr)
 
-    with open(os.path.join(out_dir, "saves.txt"), "w", newline="\n") as f:
+    with open(os.path.join(out_dir, "saves.txt"), "w", encoding="utf-8", newline="\n") as f:
         for base, _, _, vmu, desc, _ in saves:
             f.write("%s.zip=(%s) %s\n" % (base, vmu, desc))
 
-    with open(os.path.join(out_dir, "README.md"), "w", newline="\n") as f:
+    with open(os.path.join(out_dir, "README.md"), "w", encoding="utf-8", newline="\n") as f:
         f.write(front_matter(title, "%s/%s/" % (SAVE_TYPE, game_id), parent=SAVE_TYPE + " Saves"))
         f.write("# %s\n\n## %s Saves - %s\n\n" % (title, SAVE_TYPE, game_id))
         f.write("| Icon | Filename | VMU File | Description |\n|------|----------|----------|-------------|\n")
@@ -301,11 +301,11 @@ def main():
         write_game(os.path.join(out, game_id), game_id, title, saves, icons_dir)
         games.append((game_id, title))
 
-    with open(os.path.join(out, "games.txt"), "w", newline="\n") as f:
+    with open(os.path.join(out, "games.txt"), "w", encoding="utf-8", newline="\n") as f:
         for game_id, title in games:
             f.write("%s=%s\n" % (game_id, title))
 
-    with open(os.path.join(out, "README.md"), "w", newline="\n") as f:
+    with open(os.path.join(out, "README.md"), "w", encoding="utf-8", newline="\n") as f:
         f.write(front_matter(SAVE_TYPE + " Saves", SAVE_TYPE + "/", children=True))
         f.write("# Games\n\n| Game | ID |\n|------|----|\n")
         for game_id, title in games:
