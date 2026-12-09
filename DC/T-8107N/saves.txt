@@ -7,3 +7,5 @@ v11693.zip=(FUR_FIGHTERS) 3 levels partily done
 v47052.zip=(FUR_FIGHTERS) Have all weapons
 v5903.zip=(FUR_FIGHTERS) Have all tokens
 v28135.zip=(FUR_FIGHTERS) Infinite Health
+00001073.zip=(FUR_FIGHTERS) Game Complete With Most Secrets Open
+00002289.zip=(FUR_FIGHTERS) all cheats unlocked/2005 tokens

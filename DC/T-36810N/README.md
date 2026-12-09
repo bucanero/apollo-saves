@@ -17,3 +17,6 @@ permalink: DC/T-36810N/
 | ![Urban Chaos](icon0.png) | [v24319.zip](v24319.zip){: .btn .btn-purple } | `UR_CHAOS.006` | This is a download for those who want just a start and not the whole thing finished... enjoy$$$ |
 | ![Urban Chaos](icon0.png) | [v76883.zip](v76883.zip){: .btn .btn-purple } | `UR_CHAOS.001` | Past level 20. |
 | ![Urban Chaos](icon0.png) | [v8052.zip](v8052.zip){: .btn .btn-purple } | `UR_CHAOS.010` | All Levels completed up until level 10 , The Arms (Where you have to blow up the gangsters weapon stores) |
+| ![Urban Chaos](icon0.png) | [00001356.zip](00001356.zip){: .btn .btn-purple } | `UR_CHAOS.001` | complite |
+| ![Urban Chaos](icon0.png) | [00001829.zip](00001829.zip){: .btn .btn-purple } | `UR_CHAOS.001` | All open. by Diogo the Master. evilfaithbr@yahoo.com.br |
+| ![Urban Chaos](icon0.png) | [00002066.zip](00002066.zip){: .btn .btn-purple } | `UR_CHAOS.001` | completed |

@@ -27,3 +27,8 @@ permalink: DC/T-9501N/
 | ![AirForce Delta](icon0.png) | [v85446.zip](v85446.zip){: .btn .btn-purple } | `AIRFORCE.001` | This is a special saved file with infinite missiles, custom hud colour option, all planes including sea harriers and the special one EE LIGHTNING. don't forget to fly F22 RAPTOR. |
 | ![AirForce Delta](icon0.png) | [v27367.zip](v27367.zip){: .btn .btn-purple } | `AIRFORCE.001` | EVERYTHING UNLOCKED!!! |
 | ![AirForce Delta](icon0.png) | [v74019.zip](v74019.zip){: .btn .btn-purple } | `AIRFORCE.001` | completo menos un avion |
+| ![AirForce Delta](icon0.png) | [00000427.zip](00000427.zip){: .btn .btn-purple } | `AF_DELTA.SYS` | tons of $$$$$$$               by:BrazilBoy |
+| ![AirForce Delta](icon0.png) | [00001574.zip](00001574.zip){: .btn .btn-purple } | `AIRFORCE.001` | NAVARRO FERREIRA BRAZIL |
+| ![AirForce Delta](icon0.png) | [00001929.zip](00001929.zip){: .btn .btn-purple } | `AIRFORCE.SYS` | All aircrafts{but N1}                                 Zaptos. |
+| ![AirForce Delta](icon0.png) | [00001930.zip](00001930.zip){: .btn .btn-purple } | `AIRFORCE.SYS` | sys. fail . |
+| ![AirForce Delta](icon0.png) | [00001931.zip](00001931.zip){: .btn .btn-purple } | `AIRFORCE.001` | Eshe odin fail ( polnoe prohozhdenie i vse samolety ) k tomu , chto nahoditsja vnizu . Skachai na VMU oba etih faila i vse budet kruto ! |

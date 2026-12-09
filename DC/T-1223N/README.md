@@ -16,3 +16,5 @@ permalink: DC/T-1223N/
 | ![Heavy Metal - Geomatrix](icon0.png) | [v93134.zip](v93134.zip){: .btn .btn-purple } | `HEAVYMTL.SYS` | chaosmatrix completo e muito mais SOU Eu Mesmo BIM |
 | ![Heavy Metal - Geomatrix](icon0.png) | [v77137.zip](v77137.zip){: .btn .btn-purple } | `HEAVYMTL.SYS` | Chaosmatrix completo |
 | ![Heavy Metal - Geomatrix](icon0.png) | [v22716.zip](v22716.zip){: .btn .btn-purple } | `HEAVYMTL.SYS` | All CHAOSMATRIX levels!.. Todos los niveles CHAOSMATRIX!. |
+| ![Heavy Metal - Geomatrix](icon0.png) | [00001156.zip](00001156.zip){: .btn .btn-purple } | `HEAVYMTL.SYS` | By:HADES All clear! |
+| ![Heavy Metal - Geomatrix](icon0.png) | [00001638.zip](00001638.zip){: .btn .btn-purple } | `HEAVYMTL.SYS` | Jogo zerado.Por Sn<L!NK |

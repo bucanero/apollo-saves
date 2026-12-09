@@ -23,3 +23,8 @@ permalink: DC/T-13301N/
 | ![Gundam Side Story 0079 - Rise from the Ashes](icon0.png) | [v68457.zip](v68457.zip){: .btn .btn-purple } | `GUNDAM_US_01` | 3levels saved and special options. |
 | ![Gundam Side Story 0079 - Rise from the Ashes](icon0.png) | [v61660.zip](v61660.zip){: .btn .btn-purple } | `GUNDAM_US_01` | beat it |
 | ![Gundam Side Story 0079 - Rise from the Ashes](icon0.png) | [v67186.zip](v67186.zip){: .btn .btn-purple } | `GUNDAM_US_01` | This save contains all extra options, and yes they are very cool to play with. The game is won on easy, medium, and hard. Its pretty damn cool. |
+| ![Gundam Side Story 0079 - Rise from the Ashes](icon0.png) | [00000547.zip](00000547.zip){: .btn .btn-purple } | `GUNDAM_US_01` | completo veja o final |
+| ![Gundam Side Story 0079 - Rise from the Ashes](icon0.png) | [00001078.zip](00001078.zip){: .btn .btn-purple } | `GUNDAM_US_01` | All Complete / Special Items & Weapons |
+| ![Gundam Side Story 0079 - Rise from the Ashes](icon0.png) | [00002291.zip](00002291.zip){: .btn .btn-purple } | `GUNDAM_US_01` | STAGE 2/3/4 with extra option |
+| ![Gundam Side Story 0079 - Rise from the Ashes](icon0.png) | [00002292.zip](00002292.zip){: .btn .btn-purple } | `GUNDAM_US_01` | STAGE 5/6/7 with extra option. |
+| ![Gundam Side Story 0079 - Rise from the Ashes](icon0.png) | [00002293.zip](00002293.zip){: .btn .btn-purple } | `GUNDAM_US_01` | STAGE 7/8/9 with extra option. |

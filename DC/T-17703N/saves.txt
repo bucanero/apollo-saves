@@ -8,3 +8,4 @@ v55275.zip=(ALSTRACE.SAV) session 4 opened
 v19512.zip=(ALSTRACE.SAV) OPENING ALL SECRETS
 00000727.zip=(ALSTRACE.SAV) Suzuki Alstare Extreme Racing with novice session #1 completed.
 SUZUKI.zip=(ALSTRACE.SAV) All unlocked.
+00002088.zip=(ALSTRACE.SAV) done

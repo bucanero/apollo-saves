@@ -1,2 +1,8 @@
 arcdx1.zip=(CDX_CODES_00) Action Replay CDX save with many codes loaded.
 AR423.zip=(CDX_CODES_00) This Action Replay CDX code save contains codes for 423 games (including orginal codes) for all regions.
+00000300.zip=(CDX_CODES_00) codes pour + de 100 jeux!
+00000944.zip=(CDX_CODES_00) codes qui marches a 100% sur jeux pal
+00001234.zip=(CDX_CODES_00) This is the biggest AR save what I created - save for 345 games [JAP,US,EU] by Pavlik - pavlikdc@o2.pl
+00002071.zip=(CDX_CODES_00) 68 games
+00002873.zip=(CDX_CODES_00) 1
+00002874.zip=(CDX_CODES_00) 2

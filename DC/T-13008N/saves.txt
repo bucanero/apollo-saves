@@ -15,3 +15,5 @@ v38029.zip=(SPIDRMAN.DAT) Passed the game once. I have the Symbiote spiderman su
 v84527.zip=(SPIDRMAN.DAT) This is a fully completed gamesave for Spiderman. It took me12 1/2 hours to beat it see if you can do better than me. After loading my Spiderman file goto the stage that says "get to the bank" you'll see it when you have the game in and goto load s
 v78232.zip=(SPIDRMAN.DAT) Beat on Easy, 3 costumes unlocked. Including the symbiont costume.
 SPIDER01.zip=(SPIDRMAN.DAT) Perfect Save! All Secret Open!
+00000309.zip=(SPIDRMAN.DAT) jeu fini!
+00001126.zip=(SPIDRMAN.DAT) All Unlocked

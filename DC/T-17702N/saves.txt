@@ -6,3 +6,4 @@ v9901.zip=(SPEEDDEV.DAT) data file... radar jammer, armor, nitro availiable two 
 v28307.zip=(SPEEDDEV.DAT) All classes, more than 2,000,000, and the mystery car unlocked.
 v24161.zip=(SPEEDDEV.DAT) its about having it all.
 00000490.zip=(SPEEDDEV.DAT) Speed Devils Data File with all four classes open, all cars except Mystere purchased, level #2 acceleration, speed, brakes, nitro, armor, and radar jammer, most trophies and banners won, minimum of $500,000 cash per class.
+00000253.zip=(SPEEDDEV.DAT) Toutes les courses et toutes les voitures (ainsi que Driver X)

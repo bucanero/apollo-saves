@@ -14,3 +14,4 @@ aeroie11.zip=(AERODANI.E00) Emblem Date 12
 aeroie12.zip=(AERODANI.E00) Emblem Date 13
 aeroie13.zip=(AERODANI.E01) Emblem Date 14
 aeroie14.zip=(AERODANI.E02) Emblem Date 15
+00001160.zip=(AERODANI.SYS) O mais completo. Cassio

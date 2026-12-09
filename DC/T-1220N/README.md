@@ -34,3 +34,13 @@ permalink: DC/T-1220N/
 | ![Resident Evil 3 - Nemesis](icon0.png) | [v93576.zip](v93576.zip){: .btn .btn-purple } | `RESEVIL3.SYS` | Todas as armas infinitas quando pegadas. E com algumas armas ja infinitas no comeco. COOOOLLLLLLLL |
 | ![Resident Evil 3 - Nemesis](icon0.png) | [v18254.zip](v18254.zip){: .btn .btn-purple } | `RESEVIL3.002` | All weapons with infinite ammo. Try to beat this save twice to see both endings. |
 | ![Resident Evil 3 - Nemesis](icon0.png) | [v27144.zip](v27144.zip){: .btn .btn-purple } | `RESEVIL3.SYS` | This save has all the file for you to view. All weapons at max all weapons are in the box and you can view both endings of the game. |
+| ![Resident Evil 3 - Nemesis](icon0.png) | [00000399.zip](00000399.zip){: .btn .btn-purple } | `RESEVIL3.000` | :-) INFINTE :-o |
+| ![Resident Evil 3 - Nemesis](icon0.png) | [00000484.zip](00000484.zip){: .btn .btn-purple } | `RESEVIL3.001` | kaif (*_*) |
+| ![Resident Evil 3 - Nemesis](icon0.png) | [00000498.zip](00000498.zip){: .btn .btn-purple } | `RESEVIL3.001` | a vot i ja <g_g> |
+| ![Resident Evil 3 - Nemesis](icon0.png) | [00000693.zip](00000693.zip){: .btn .btn-purple } | `RESEVIL3.SYS` | All unlocked. |
+| ![Resident Evil 3 - Nemesis](icon0.png) | [00000925.zip](00000925.zip){: .btn .btn-purple } | `RESEVIL3.005` | Another one |
+| ![Resident Evil 3 - Nemesis](icon0.png) | [00001109.zip](00001109.zip){: .btn .btn-purple } | `RESEVIL3.002` | Near End Of Game With Lots Of Weapons |
+| ![Resident Evil 3 - Nemesis](icon0.png) | [00001705.zip](00001705.zip){: .btn .btn-purple } | `RESEVIL3.001` | abbcmdd4fg6 |
+| ![Resident Evil 3 - Nemesis](icon0.png) | [00002357.zip](00002357.zip){: .btn .btn-purple } | `RESEVIL3.SYS` | final>destravado |
+| ![Resident Evil 3 - Nemesis](icon0.png) | [00002609.zip](00002609.zip){: .btn .btn-purple } | `RESEVIL3.SYS` | felipe; todas armas infinitas |
+| ![Resident Evil 3 - Nemesis](icon0.png) | [00002637.zip](00002637.zip){: .btn .btn-purple } | `RESEVIL3.SYS` | Otana Save RE3 System |

@@ -35,3 +35,12 @@ permalink: DC/MK-51100/
 | ![Phantasy Star Online](icon0.png) | [USFIRES2.zip](USFIRES2.zip){: .btn .btn-purple } | `PSO______023` | PSO Central Dome Fire Swirl (2) |
 | ![Phantasy Star Online](icon0.png) | [USSTEEL1.zip](USSTEEL1.zip){: .btn .btn-purple } | `PSO______032` | PSO Soul of Steel Quest (Part 1) |
 | ![Phantasy Star Online](icon0.png) | [USSTEEL2.zip](USSTEEL2.zip){: .btn .btn-purple } | `PSO______033` | PSO Soul of Steel Quest (Part 2) |
+| ![Phantasy Star Online](icon0.png) | [00001250.zip](00001250.zip){: .btn .btn-purple } | `PSO______SYS` | 25%%%%%%%%%%%%% |
+| ![Phantasy Star Online](icon0.png) | [00002196.zip](00002196.zip){: .btn .btn-purple } | `PSO______008` | quest - jp |
+| ![Phantasy Star Online](icon0.png) | [00002197.zip](00002197.zip){: .btn .btn-purple } | `PSO______009` | quest - jp02 |
+| ![Phantasy Star Online](icon0.png) | [00002198.zip](00002198.zip){: .btn .btn-purple } | `PSO______IMG` | pso/lmg |
+| ![Phantasy Star Online](icon0.png) | [00002330.zip](00002330.zip){: .btn .btn-purple } | `PSO______IMG` | kanistra kanistra-dc.by.ru |
+| ![Phantasy Star Online](icon0.png) | [00002535.zip](00002535.zip){: .btn .btn-purple } | `PSO______SYS` | My game data. It sucks tough. Made by RickBB aka Dash Iros. |
+| ![Phantasy Star Online](icon0.png) | [00002929.zip](00002929.zip){: .btn .btn-purple } | `PSO______SYS` | My PSO file. |
+| ![Phantasy Star Online](icon0.png) | [00002986.zip](00002986.zip){: .btn .btn-purple } | `PSO______004` | experimental 1/3 |
+| ![Phantasy Star Online](icon0.png) | [00002987.zip](00002987.zip){: .btn .btn-purple } | `PSO______005` | experimental 2/3 |

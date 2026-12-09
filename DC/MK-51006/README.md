@@ -17,3 +17,5 @@ permalink: DC/MK-51006/
 | ![Sega Bass Fishing](icon0.png) | [v45604.zip](v45604.zip){: .btn .btn-purple } | `BASS_FISHING` | All lures, including sonic, and all areas. Only HUGE fish in practice diary, right on last tournement in 1st! |
 | ![Sega Bass Fishing](icon0.png) | [v72094.zip](v72094.zip){: .btn .btn-purple } | `BASS_FISHING` | My save. Sonic lure unlocked |
 | ![Sega Bass Fishing](icon0.png) | [00000073.zip](00000073.zip){: .btn .btn-purple } | `BASS_FISHING` | Very good save. |
+| ![Sega Bass Fishing](icon0.png) | [00000238.zip](00000238.zip){: .btn .btn-purple } | `BASS_FISHING` | Les meilleurs scores, pourez vous faire mieux? |
+| ![Sega Bass Fishing](icon0.png) | [00001114.zip](00001114.zip){: .btn .btn-purple } | `BASS_FISHING` | All Lakes & All Lures *Including The "SONIC" Lure! |

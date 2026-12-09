@@ -37,3 +37,11 @@ permalink: DC/T-8110N/
 | ![Vanishing Point](icon0.png) | [v97007.zip](v97007.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | First six stunt modes open.  Audi TT, BMW 351 and two secret cars are available. |
 | ![Vanishing Point](icon0.png) | [v44910.zip](v44910.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | All stunt tracks finished. All tracks unlocked and a few cars. |
 | ![Vanishing Point](icon0.png) | [v87231.zip](v87231.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | first 5 stunt unlock |
+| ![Vanishing Point](icon0.png) | [00000006.zip](00000006.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | De nouvelles voitures (environ 30% du jeu) |
+| ![Vanishing Point](icon0.png) | [00000692.zip](00000692.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | All cars unlocked. |
+| ![Vanishing Point](icon0.png) | [00001577.zip](00001577.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | todos os carros todas as pistas |
+| ![Vanishing Point](icon0.png) | [00001619.zip](00001619.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | quase 25% do jogo completo brasil |
+| ![Vanishing Point](icon0.png) | [00002566.zip](00002566.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | Muito bom!!! |
+| ![Vanishing Point](icon0.png) | [00002607.zip](00002607.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | felipe; pasei metade tem 20 carros |
+| ![Vanishing Point](icon0.png) | [00002640.zip](00002640.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | shelb cobra aberto felipe9876543 |
+| ![Vanishing Point](icon0.png) | [00002652.zip](00002652.zip){: .btn .btn-purple } | `VNISHNPT.SYS` | felipe cobra 3 |

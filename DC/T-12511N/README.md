@@ -21,3 +21,7 @@ permalink: DC/T-12511N/
 | ![Super Runabout - San Francisco Edition](icon0.png) | [v58936.zip](v58936.zip){: .btn .btn-purple } | `SUPER_RB.SY0` | Everything unlocked. |
 | ![Super Runabout - San Francisco Edition](icon0.png) | [SUPERRBT.zip](SUPERRBT.zip){: .btn .btn-purple } | `SUPER_RB.SY0` | All unlocked. (Jap/USA) |
 | ![Super Runabout - San Francisco Edition](icon0.png) | [v41776.zip](v41776.zip){: .btn .btn-purple } | `SUPER_RB.SY2` | All missions open and secret emblem found in normal mode. |
+| ![Super Runabout - San Francisco Edition](icon0.png) | [00000995.zip](00000995.zip){: .btn .btn-purple } | `SUPER_RB.SY1` | normal mode: all     missions+tank (PAL) |
+| ![Super Runabout - San Francisco Edition](icon0.png) | [00001335.zip](00001335.zip){: .btn .btn-purple } | `SUPER_RB.SY0` | vse otkryto tank,f1.svinya,avtobus!!! |
+| ![Super Runabout - San Francisco Edition](icon0.png) | [00002784.zip](00002784.zip){: .btn .btn-purple } | `RUNABOUU._VM` | Mini game for VMU - Runabout. [Rolly - www.sega.prv.pl] |
+| ![Super Runabout - San Francisco Edition](icon0.png) | [00003108.zip](00003108.zip){: .btn .btn-purple } | `SUPER_RB.SY2` | hard mode: all missions |

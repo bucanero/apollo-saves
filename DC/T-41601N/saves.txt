@@ -6,3 +6,4 @@ v30225.zip=(EGG_DATA.001) Great save! Ready to fight last boss!!! Also included 
 00000003.zip=(EGG_DATA.001) JP save! at Last boss!
 00000021.zip=(EGG_DATA.001) US save! at Last boss!
 eggjp001.zip=(EGG_DATA.001) Good save for E.G.G.! (Jap)
+00001068.zip=(EGG_DATA.001) Eco Spinner, Four Metamo & All Of Sub Tank

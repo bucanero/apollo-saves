@@ -23,3 +23,6 @@ permalink: DC/T-1218N/
 | ![Capcom vs. SNK](icon0.png) | [v81926.zip](v81926.zip){: .btn .btn-purple } | `VS.SNKMF_SYS` | Everything unlocked for Capcom vs SNK. |
 | ![Capcom vs. SNK](icon0.png) | [v1197.zip](v1197.zip){: .btn .btn-purple } | `VS.SNKMF_SYS` | Infinite Cash. Be able to buy all secrets. |
 | ![Capcom vs. SNK](icon0.png) | [v56329.zip](v56329.zip){: .btn .btn-purple } | `ICONDATA_VMS` | Capcom vs SNK Icon |
+| ![Capcom vs. SNK](icon0.png) | [00000122.zip](00000122.zip){: .btn .btn-purple } | `VS.SNKMF_SYS` | achetÃ© ex ryu et ex iori, dÃ©bloquÃ© les autres (extra characters) achetÃ© secret 62, 63 et 64 (combat contre gouki, morigane et nakoruru) extra colors dÃ©bloquÃ©es tous les extra stages dÃ©bloquÃ©s sauf celui de sagat (ciel violet) achetÃ© pair match mode, character ratio selection et original music |
+| ![Capcom vs. SNK](icon0.png) | [00002471.zip](00002471.zip){: .btn .btn-purple } | `VS.SNKMF_SYS` | No description |
+| ![Capcom vs. SNK](icon0.png) | [00002628.zip](00002628.zip){: .btn .btn-purple } | `VS.SNKMF_SYS` | Otana Save Capcom Vs SNK System |

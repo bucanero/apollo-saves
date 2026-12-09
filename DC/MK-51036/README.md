@@ -29,3 +29,18 @@ permalink: DC/MK-51036/
 | ![D2](icon0.png) | [D2EXPMAX.zip](D2EXPMAX.zip){: .btn .btn-purple } | `D2_______001` | EXP Max at the beginning! |
 | ![D2](icon0.png) | [d2jp0001.zip](d2jp0001.zip){: .btn .btn-purple } | `D2_______002` | Good save for D2! (Jap) |
 | ![D2](icon0.png) | [D2END1.zip](D2END1.zip){: .btn .btn-purple } | `D2_______001` | End of disc 1. |
+| ![D2](icon0.png) | [00000370.zip](00000370.zip){: .btn .btn-purple } | `D2SYSTEM____` | Infinite money |
+| ![D2](icon0.png) | [00001057.zip](00001057.zip){: .btn .btn-purple } | `D2_______001` | Save At Cinema Before Nude Boss  * Female Boss Is COMPLETELY TOPLESS!  Walk in and go to the door on your left! |
+| ![D2](icon0.png) | [00001138.zip](00001138.zip){: .btn .btn-purple } | `D2_______002` | just before the final battle (JAP) |
+| ![D2](icon0.png) | [00001139.zip](00001139.zip){: .btn .btn-purple } | `D2_______001` | end of disc 3: leave the house and a longer movie sequence will start (JAP) |
+| ![D2](icon0.png) | [00001140.zip](00001140.zip){: .btn .btn-purple } | `D2_______003` | Disc 1: enter the plane... (JAP) |
+| ![D2](icon0.png) | [00001496.zip](00001496.zip){: .btn .btn-purple } | `D2SYSTEM____` | system save |
+| ![D2](icon0.png) | [00001497.zip](00001497.zip){: .btn .btn-purple } | `D2_______001` | d2 game save |
+| ![D2](icon0.png) | [00002173.zip](00002173.zip){: .btn .btn-purple } | `D2_______001` | START GAME WITH   99 FIRST-AID SPRAY |
+| ![D2](icon0.png) | [00002802.zip](00002802.zip){: .btn .btn-purple } | `D2_PHOTO_005` | Game photo no.1 from D2. [Rolly - www.sega.prv.pl] |
+| ![D2](icon0.png) | [00002803.zip](00002803.zip){: .btn .btn-purple } | `D2_PHOTO_003` | Game photo no.2 from D2. [Rolly - www.sega.prv.pl] |
+| ![D2](icon0.png) | [00002804.zip](00002804.zip){: .btn .btn-purple } | `D2_PHOTO_004` | Game photo no.3 from D2. [Rolly - www.sega.prv.pl] |
+| ![D2](icon0.png) | [00002805.zip](00002805.zip){: .btn .btn-purple } | `D2_PHOTO_006` | Game photo no.4 from D2. [Rolly - www.sega.prv.pl] |
+| ![D2](icon0.png) | [00002864.zip](00002864.zip){: .btn .btn-purple } | `D2_PHOTO_002` | Jannie |
+| ![D2](icon0.png) | [00002865.zip](00002865.zip){: .btn .btn-purple } | `D2_PHOTO_004` | the truck |
+| ![D2](icon0.png) | [00002866.zip](00002866.zip){: .btn .btn-purple } | `D2_PHOTO_002` | One more photo from D2 (last location in game). [Rolly - www.sega.prv.pl] |

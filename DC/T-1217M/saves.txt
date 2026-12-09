@@ -9,3 +9,4 @@ v27880.zip=(CAPVSSNK_SYS) MASTER SAVE: All characters, stage and colors MASTER E
 v10881.zip=(CAPVSSNK_SYS) All unlocked and the best hi-score ever
 cvs1jp01.zip=(CAPVSSNK_SYS) All mode and all character!
 v40109.zip=(CAPVSSNK_SYS) [Japanese] Ken is ryu color 1
+00002470.zip=(CAPVSSNK_SYS) No description

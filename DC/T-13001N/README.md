@@ -30,3 +30,8 @@ permalink: DC/T-13001N/
 | ![Blue Stinger](icon0.png) | [v10039.zip](v10039.zip){: .btn .btn-purple } | `BLUESTIN.000` | mad mode |
 | ![Blue Stinger](icon0.png) | [00000391.zip](00000391.zip){: .btn .btn-purple } | `BLUESTIN.002` | Cleared w/ Swimmer Mode |
 | ![Blue Stinger](icon0.png) | [bluestin.zip](bluestin.zip){: .btn .btn-purple } | `BLUESTIN.001` | Perfect Save! All Secret Open! |
+| ![Blue Stinger](icon0.png) | [00000139.zip](00000139.zip){: .btn .btn-purple } | `BLUESTIN.000` | au dernier boss avec toutes les armes |
+| ![Blue Stinger](icon0.png) | [00001402.zip](00001402.zip){: .btn .btn-purple } | `BLUESTIN.001` | Laboratory... 999000money, all weapon |
+| ![Blue Stinger](icon0.png) | [00002082.zip](00002082.zip){: .btn .btn-purple } | `BLUESTIN.000` | done |
+| ![Blue Stinger](icon0.png) | [00003105.zip](00003105.zip){: .btn .btn-purple } | `BLUESTIN.003` | Swimsuit Mode $97070 Dollars |
+| ![Blue Stinger](icon0.png) | [00003106.zip](00003106.zip){: .btn .btn-purple } | `BLUESTIN.000` | Mad Mode Eliot in Swimsuit All Eliot's Weapons Infinite $58030 |

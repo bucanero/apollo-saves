@@ -26,3 +26,5 @@ permalink: DC/T-40401N/
 | ![Tom Clancy's Rainbow Six with Eagle Watch Missions](icon0.png) | [v81017.zip](v81017.zip){: .btn .btn-purple } | `RAINBOW6.CMP` | all missions completed@ |
 | ![Tom Clancy's Rainbow Six with Eagle Watch Missions](icon0.png) | [v84094.zip](v84094.zip){: .btn .btn-purple } | `RAINBOW6.CMP` | LEVEL #8 |
 | ![Tom Clancy's Rainbow Six with Eagle Watch Missions](icon0.png) | [RAINBOW6.zip](RAINBOW6.zip){: .btn .btn-purple } | `RAINBOW6.CMP` | Perfect Save! All Secret Unlocked! |
+| ![Tom Clancy's Rainbow Six with Eagle Watch Missions](icon0.png) | [00001103.zip](00001103.zip){: .btn .btn-purple } | `RAINBOW6.CMP` | All Missions Open, Including Eagle Watch |
+| ![Tom Clancy's Rainbow Six with Eagle Watch Missions](icon0.png) | [00002338.zip](00002338.zip){: .btn .btn-purple } | `RAINBOW6.CMP` | Sn<L!NK |

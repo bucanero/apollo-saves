@@ -16,3 +16,4 @@ permalink: DC/T-3101N/
 | ![The King of Fighters - Dream Match 1999](icon0.png) | [v7284.zip](v7284.zip){: .btn .btn-purple } | `KOF_1999.DAT` | SECRETS PHOTOS |
 | ![The King of Fighters - Dream Match 1999](icon0.png) | [KOF_1998.zip](KOF_1998.zip){: .btn .btn-purple } | `KOF_1999.DAT` | Best Save, Everything Unlocked |
 | ![The King of Fighters - Dream Match 1999](icon0.png) | [v86685.zip](v86685.zip){: .btn .btn-purple } | `KOF_1999.DAT` | KOF 99 Dream Match Save |
+| ![The King of Fighters - Dream Match 1999](icon0.png) | [00000674.zip](00000674.zip){: .btn .btn-purple } | `KOF_1999.DAT` | All pictures. |

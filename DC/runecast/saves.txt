@@ -1,0 +1,3 @@
+00001454.zip=(RUNEDATA_CP2) ostalnie nizhe
+00001455.zip=(RUNEDATA_DAT) ostalnie nizhe
+00001456.zip=(RUNEDATA_SYS) ostalnie nizhe

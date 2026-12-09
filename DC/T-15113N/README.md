@@ -22,3 +22,4 @@ permalink: DC/T-15113N/
 | ![Wacky Races](icon0.png) | [v6826.zip](v6826.zip){: .btn .btn-purple } | `WACKYRUS.001` | OK, this is the more complete savefile.  I've got around 25 stars, all stages at muttley challenge, allcharachters have all weapons (Minus the Slag Bros., because they blow). I've also opened up the Battle Cave underneath the hill.  Phew. |
 | ![Wacky Races](icon0.png) | [v82498.zip](v82498.zip){: .btn .btn-purple } | `WACKYRUS.001` | All stages at muttley challenge, minus stage on the hill.  You can race Pat Pending and Red Max.  16 Stars. |
 | ![Wacky Races](icon0.png) | [v72821.zip](v72821.zip){: .btn .btn-purple } | `WACKYRUS.SYS` | 16 stars. |
+| ![Wacky Races](icon0.png) | [00000759.zip](00000759.zip){: .btn .btn-purple } | `WACKYRUS.001` | All cars and habilities. |

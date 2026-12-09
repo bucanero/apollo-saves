@@ -21,3 +21,6 @@ permalink: DC/MK-51102/
 | ![Outtrigger](icon0.png) | [v4846.zip](v4846.zip){: .btn .btn-purple } | `OUTTRIGR.SYS` | All missions complete, all characters unlocked, and all weapons available. |
 | ![Outtrigger](icon0.png) | [OUT_EURO.zip](OUT_EURO.zip){: .btn .btn-purple } | `OUTTRIGR.SYS` | Cool save for Outtrigger! |
 | ![Outtrigger](icon0.png) | [OUTTRIGR.zip](OUTTRIGR.zip){: .btn .btn-purple } | `OUTTRIGR.SYS` | All unlocked. |
+| ![Outtrigger](icon0.png) | [00000949.zip](00000949.zip){: .btn .btn-purple } | `OUTTRIGR.SYS` | all mission mode     free |
+| ![Outtrigger](icon0.png) | [00002859.zip](00002859.zip){: .btn .btn-purple } | `OUTTRIGR.SYS` | All characters unlocked, all extra costume, stages and weapons also. [Rolly - www.sega.prv.pl] |
+| ![Outtrigger](icon0.png) | [00002958.zip](00002958.zip){: .btn .btn-purple } | `OUTTRIGR.SYS` | Outtrigger save |

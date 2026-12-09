@@ -14,3 +14,4 @@ permalink: DC/T-1401D-50/
 | ![Soulcalibur (Europe)](icon0.png) | [v82858.zip](v82858.zip){: .btn .btn-purple } | `SCALIBUR_MBE` | [European Version] Secret characters. |
 | ![Soulcalibur (Europe)](icon0.png) | [SOULCEU.zip](SOULCEU.zip){: .btn .btn-purple } | `SCALIBUR_MBE` | Cool save for Soul Calibur! |
 | ![Soulcalibur (Europe)](icon0.png) | [SCALIBUR.zip](SCALIBUR.zip){: .btn .btn-purple } | `SCALIBUR_MBE` | All unlocked. |
+| ![Soulcalibur (Europe)](icon0.png) | [00000250.zip](00000250.zip){: .btn .btn-purple } | `SCALIBUR_MBE` | Toutes les missions dÃ©bloquÃ©es et complÃ©tÃ©es. Tous les modes de jeu disponibles. Toutes les images dans le mode "Art Gallery". Tous les personnages jouables |

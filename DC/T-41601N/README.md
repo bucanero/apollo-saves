@@ -18,3 +18,4 @@ permalink: DC/T-41601N/
 | ![Elemental Gimmick Gear](icon0.png) | [00000003.zip](00000003.zip){: .btn .btn-purple } | `EGG_DATA.001` | JP save! at Last boss! |
 | ![Elemental Gimmick Gear](icon0.png) | [00000021.zip](00000021.zip){: .btn .btn-purple } | `EGG_DATA.001` | US save! at Last boss! |
 | ![Elemental Gimmick Gear](icon0.png) | [eggjp001.zip](eggjp001.zip){: .btn .btn-purple } | `EGG_DATA.001` | Good save for E.G.G.! (Jap) |
+| ![Elemental Gimmick Gear](icon0.png) | [00001068.zip](00001068.zip){: .btn .btn-purple } | `EGG_DATA.001` | Eco Spinner, Four Metamo & All Of Sub Tank |

@@ -5,3 +5,6 @@ EXTS1.zip=(EXTREMES.SYS) Xtreme Sports save.
 EXTS2.zip=(EXTREMES.SYS) Xtreme Sports save.
 EXTS3.zip=(EXTREMES.SYS) Xtreme Sports save.
 EXTS4.zip=(EXTREMES.SYS) Xtreme Sports save.
+00000996.zip=(EXTREMES.SYS) all tracks unlocked (PAL)
+00001332.zip=(EXTREMES.SYS) todos os modos abertos.(le da rua dos mineiros)the best
+00001741.zip=(EXTREMES.R04) Replay: Kilimanjaro extreme. (press 'down' for chara change)

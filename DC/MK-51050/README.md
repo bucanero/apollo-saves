@@ -18,3 +18,5 @@ permalink: DC/MK-51050/
 | ![Maken X](icon0.png) | [v43932.zip](v43932.zip){: .btn .btn-purple } | `MAKEN__X.002` | rank 6- washington and amazon are open |
 | ![Maken X](icon0.png) | [v40788.zip](v40788.zip){: .btn .btn-purple } | `MAKEN__X.001` | rank 4 venice is open blademaster devon |
 | ![Maken X](icon0.png) | [makenxjp.zip](makenxjp.zip){: .btn .btn-purple } | `MAKEN__X.001` | Perfect Save! All Secret Open! |
+| ![Maken X](icon0.png) | [00000135.zip](00000135.zip){: .btn .btn-purple } | `MAKEN__X.001` | middle of the game (lyon stage) |
+| ![Maken X](icon0.png) | [00001086.zip](00001086.zip){: .btn .btn-purple } | `MAKEN__X.001` | Saved At Forbidden City / Multiple Characters BrainJacked |

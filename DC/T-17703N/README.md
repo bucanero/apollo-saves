@@ -20,3 +20,4 @@ permalink: DC/T-17703N/
 | ![Suzuki Alstare - Extreme Racing](icon0.png) | [v19512.zip](v19512.zip){: .btn .btn-purple } | `ALSTRACE.SAV` | OPENING ALL SECRETS |
 | ![Suzuki Alstare - Extreme Racing](icon0.png) | [00000727.zip](00000727.zip){: .btn .btn-purple } | `ALSTRACE.SAV` | Suzuki Alstare Extreme Racing with novice session #1 completed. |
 | ![Suzuki Alstare - Extreme Racing](icon0.png) | [SUZUKI.zip](SUZUKI.zip){: .btn .btn-purple } | `ALSTRACE.SAV` | All unlocked. |
+| ![Suzuki Alstare - Extreme Racing](icon0.png) | [00002088.zip](00002088.zip){: .btn .btn-purple } | `ALSTRACE.SAV` | done |

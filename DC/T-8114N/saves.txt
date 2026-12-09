@@ -1,3 +1,6 @@
 v39669.zip=(ECWANARC.OPN) has most secret players unlocked, championship modes unlocked, secret stuff unlocked
 v34644.zip=(ECWANARC.WTS) custom wrestlers created for ECW
 v96747.zip=(ECWANARC.CLJ) ecw tv title is open
+00000007.zip=(ECWANARC.CAA) Cariere
+00000008.zip=(ECWANARC.OPN) PLEINS DE NOUVEAUX PERSOS (environ 95% du jeu terminÃ©)
+00001622.zip=(ECWANARC.CAL) ot alexeja

@@ -27,3 +27,7 @@ permalink: DC/T-1216N/
 | ![Spawn - In the Demon's Hand](icon0.png) | [SPAWN001.zip](SPAWN001.zip){: .btn .btn-purple } | `SPAWNTDH.SYS` | Perfect Save! All Secret Open! |
 | ![Spawn - In the Demon's Hand](icon0.png) | [SPAWNJ.zip](SPAWNJ.zip){: .btn .btn-purple } | `SPAWNTDH.SYS` | All unlocked. (Jap) |
 | ![Spawn - In the Demon's Hand](icon0.png) | [v44274.zip](v44274.zip){: .btn .btn-purple } | `SPAWNTDH.SYS` | almost all characters except [sub curse] u can get by passing it with [curse] including black brimstone. |
+| ![Spawn - In the Demon's Hand](icon0.png) | [00000035.zip](00000035.zip){: .btn .btn-purple } | `SPAWNTDH.SYS` | tous les persos disponibles |
+| ![Spawn - In the Demon's Hand](icon0.png) | [00002336.zip](00002336.zip){: .btn .btn-purple } | `SPAWNTDH.SYS` | All characters unlocked |
+| ![Spawn - In the Demon's Hand](icon0.png) | [00002703.zip](00002703.zip){: .btn .btn-purple } | `SPAWNTDH.SYS` | backup! [Icaro cruz] |
+| ![Spawn - In the Demon's Hand](icon0.png) | [00002776.zip](00002776.zip){: .btn .btn-purple } | `SPAWNTDH.SYS` | All unlocked (including BLACK BRINSTONE!) but missing 1 [?] galery |

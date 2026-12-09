@@ -27,3 +27,4 @@ permalink: DC/T-1211N/
 | ![Power Stone 2](icon0.png) | [v59109.zip](v59109.zip){: .btn .btn-purple } | `P_STONE2_DAT` | Everything unlocked except for one item. |
 | ![Power Stone 2](icon0.png) | [v56529.zip](v56529.zip){: .btn .btn-purple } | `P_STONE2_DAT` | All characters, all stages, and alot of items |
 | ![Power Stone 2](icon0.png) | [PSTONE2.zip](PSTONE2.zip){: .btn .btn-purple } | `P_STONE2_DAT` | Perfect Save! All secret open! |
+| ![Power Stone 2](icon0.png) | [00000691.zip](00000691.zip){: .btn .btn-purple } | `P_STONE2_DAT` | All itens. |

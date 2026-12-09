@@ -12,3 +12,5 @@ v86933.zip=(ECCODOTF.PUR) 4th world good save
 v21143.zip=(ECCODOTF.NOT) 4th level with 5 songs 2 gifs
 v45125.zip=(ECCODOTF.JUL) finished game with all vitalities
 ecco.zip=(ECCODOTF.JEF) Perfect Save
+00002301.zip=(ECCODOTF.ANG) 100% complete
+00002820.zip=(ECCODOTF.CPT) At Octopus level

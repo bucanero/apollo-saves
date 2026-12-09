@@ -21,3 +21,5 @@ permalink: DC/T-15128N/
 | ![Coaster Works](icon0.png) | [v35815.zip](v35815.zip){: .btn .btn-purple } | `COASTER1_001` | This file has all of the 5 stages done with kick @ss coasters.  You can have fun with the secret stage. |
 | ![Coaster Works](icon0.png) | [v13052.zip](v13052.zip){: .btn .btn-purple } | `COASTER1_001` | Levels 1-5 Completed, plus a Coaster In Level 6 |
 | ![Coaster Works](icon0.png) | [v13912.zip](v13912.zip){: .btn .btn-purple } | `COASTER1_001` | Levels 1-4 passed. |
+| ![Coaster Works](icon0.png) | [00001053.zip](00001053.zip){: .btn .btn-purple } | `COASTER1_001` | All Levels Open  (1-6) |
+| ![Coaster Works](icon0.png) | [00001631.zip](00001631.zip){: .btn .btn-purple } | `COASTER1_001` | vsyo proydeno |

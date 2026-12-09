@@ -15,3 +15,4 @@ permalink: DC/T-17705N/
 | ![Deep Fighter](icon0.png) | [v2644.zip](v2644.zip){: .btn .btn-purple } | `DEEPFITE.000` | Beat game not sure if it saved after defeating the final boss. |
 | ![Deep Fighter](icon0.png) | [v28538.zip](v28538.zip){: .btn .btn-purple } | `DEEPFITE.000` | First few levels done, three subs, and at second boss. Second Boss is Hard to beat. |
 | ![Deep Fighter](icon0.png) | [v81336.zip](v81336.zip){: .btn .btn-purple } | `DEEPFITE.000` | this is the first few levels with 3 of the subs |
+| ![Deep Fighter](icon0.png) | [00001646.zip](00001646.zip){: .btn .btn-purple } | `DEEPFITE.000` | right before the final boss. |

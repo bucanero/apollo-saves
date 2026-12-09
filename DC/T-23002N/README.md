@@ -21,3 +21,4 @@ permalink: DC/T-23002N/
 | ![Star Wars - Episode I - Jedi Power Battles](icon0.png) | [v92210.zip](v92210.zip){: .btn .btn-purple } | `SWEP1JPB.SAV` | Game cleared with Obi-Wan and Qui-Gon. Last battle with Darth Maul for Adi Galia. Darth Maul(two sabers) and Captain Panaka unlocked. |
 | ![Star Wars - Episode I - Jedi Power Battles](icon0.png) | [v79145.zip](v79145.zip){: .btn .btn-purple } | `SWEP1JPB.SAV` | Game was beat twice a lot of characters and Darth Maul. |
 | ![Star Wars - Episode I - Jedi Power Battles](icon0.png) | [v72433.zip](v72433.zip){: .btn .btn-purple } | `SWEP1JPB.SAV` | Game completed with Obi Wan, plus training mode clear. and few new characters. |
+| ![Star Wars - Episode I - Jedi Power Battles](icon0.png) | [00002087.zip](00002087.zip){: .btn .btn-purple } | `SWEP1JPB.SAV` | some done |

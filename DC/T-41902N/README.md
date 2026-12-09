@@ -18,3 +18,4 @@ permalink: DC/T-41902N/
 | ![Railroad Tycoon II](icon0.png) | [v1995.zip](v1995.zip){: .btn .btn-purple } | `RTYCOON2.HIS` | 3 scenerios finished. each are great money makers. |
 | ![Railroad Tycoon II](icon0.png) | [v95539.zip](v95539.zip){: .btn .btn-purple } | `RTYCOON2.CMP` | First two senerios beat, with silver medals in easy mode, and over a million dollars for each senerio. |
 | ![Railroad Tycoon II](icon0.png) | [RTYCOON2.zip](RTYCOON2.zip){: .btn .btn-purple } | `RTYCOON2.CMP` | Completed save. 4 bonus stages. |
+| ![Railroad Tycoon II](icon0.png) | [00001024.zip](00001024.zip){: .btn .btn-purple } | `RTYCOON2.SAV` | mercury@mail.zp.ua |

@@ -14,3 +14,4 @@ permalink: DC/T-17701N/
 | ![Monaco Grand Prix](icon0.png) | [v88272.zip](v88272.zip){: .btn .btn-purple } | `MONACOGP.PIL` | 2002 season cars and drivers! |
 | ![Monaco Grand Prix](icon0.png) | [v73003.zip](v73003.zip){: .btn .btn-purple } | `MONACOGP.PIL` | 2001 season cars and drivers! |
 | ![Monaco Grand Prix](icon0.png) | [v15989.zip](v15989.zip){: .btn .btn-purple } | `MONACOGP.PIL` | 2000 season cars and drivers! |
+| ![Monaco Grand Prix](icon0.png) | [00001180.zip](00001180.zip){: .btn .btn-purple } | `MONACOGP.T00` | ghost racer          Arcade  AT |

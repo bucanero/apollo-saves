@@ -31,3 +31,23 @@ permalink: DC/MK-51136/
 | ![Crazy Taxi 2](icon0.png) | [v72153.zip](v72153.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | Crazy pyramid completed and 4 characters unlocked. |
 | ![Crazy Taxi 2](icon0.png) | [v13458.zip](v13458.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | Crazy Pyramid completed. Bike, baby Stroller, both maps, and old cabbies open. Records beat on bottom row of Pyramid. Best license so far is only Son Around Apple, but that will change, soon. |
 | ![Crazy Taxi 2](icon0.png) | [c_taxi2.zip](c_taxi2.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | Perfect save! Everything unlocked! |
+| ![Crazy Taxi 2](icon0.png) | [00003084.zip](00003084.zip){: .btn .btn-purple } | `C_TAXI02.R00` | No description |
+| ![Crazy Taxi 2](icon0.png) | [00003086.zip](00003086.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | No description |
+| ![Crazy Taxi 2](icon0.png) | [00000001.zip](00000001.zip){: .btn .btn-purple } | `C_TAXI02.R00` | crazy jump (replay) |
+| ![Crazy Taxi 2](icon0.png) | [00000010.zip](00000010.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | TOUT DEBLOQUE! |
+| ![Crazy Taxi 2](icon0.png) | [00000123.zip](00000123.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | fini les Ã©tages 4 et 5 de la crazy pyramid |
+| ![Crazy Taxi 2](icon0.png) | [00001567.zip](00001567.zip){: .btn .btn-purple } | `C_TAXI02.R00` | Replay Crazy Pyramid NÂ°1 Yoann007 |
+| ![Crazy Taxi 2](icon0.png) | [00001568.zip](00001568.zip){: .btn .btn-purple } | `C_TAXI02.R01` | Replay Crazy Pyramid NÂ°2 Yoann007 |
+| ![Crazy Taxi 2](icon0.png) | [00001621.zip](00001621.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | try beat the records half of piramid |
+| ![Crazy Taxi 2](icon0.png) | [00001682.zip](00001682.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | work's in all versions. All complete. By $w_DanielCast |
+| ![Crazy Taxi 2](icon0.png) | [00001798.zip](00001798.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | C_TAXI02.SYS |
+| ![Crazy Taxi 2](icon0.png) | [00002076.zip](00002076.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | almost done |
+| ![Crazy Taxi 2](icon0.png) | [00002077.zip](00002077.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | done |
+| ![Crazy Taxi 2](icon0.png) | [00002181.zip](00002181.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | all byraul |
+| ![Crazy Taxi 2](icon0.png) | [00002366.zip](00002366.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | somaken saves |
+| ![Crazy Taxi 2](icon0.png) | [00002490.zip](00002490.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | Completed game (all stuffs unlocked). By SiZiOUS (http://sbibuilder.dc-france.com/) |
+| ![Crazy Taxi 2](icon0.png) | [00002496.zip](00002496.zip){: .btn .btn-purple } | `C_TAXI02.R00` | ai em the best (DJ DEVIL) |
+| ![Crazy Taxi 2](icon0.png) | [00002794.zip](00002794.zip){: .btn .btn-purple } | `C_TAXI02.C00` | another day 1 |
+| ![Crazy Taxi 2](icon0.png) | [00002795.zip](00002795.zip){: .btn .btn-purple } | `C_TAXI02.C01` | another day 2 |
+| ![Crazy Taxi 2](icon0.png) | [00002963.zip](00002963.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | Crazy Taxi 2 |
+| ![Crazy Taxi 2](icon0.png) | [00002974.zip](00002974.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | Crazy Taxi 2 Save 2 (blue MC) |

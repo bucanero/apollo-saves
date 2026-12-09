@@ -26,3 +26,5 @@ v87984.zip=(SWIRL_HS.SYS) my high scores
 v87760.zip=(SWIRL_HS.SYS) my high score
 00000692.zip=(SWIRL_HS.SYS) Swirl hi-scores
 SWIRL.zip=(ICONDATA_VMS) SEGA Swirl VMU icon.
+00001542.zip=(SWIRL_HS.SYS) hi-scores up to level 8 [33972]
+00003169.zip=(SWIRL_HS.SYS) segaswirl full upload!

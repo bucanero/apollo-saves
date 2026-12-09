@@ -19,3 +19,5 @@ permalink: DC/T-9704N/
 | ![Ready 2 Rumble Boxing](icon0.png) | [v92796.zip](v92796.zip){: .btn .btn-purple } | `R2RUMBLE.001` | 10 fights away from beating the entire game. |
 | ![Ready 2 Rumble Boxing](icon0.png) | [00000013.zip](00000013.zip){: .btn .btn-purple } | `R2RUMBLE.SYS` | All characters at champ mode. All characters unlocked. |
 | ![Ready 2 Rumble Boxing](icon0.png) | [R2RUMBLE.zip](R2RUMBLE.zip){: .btn .btn-purple } | `R2RUMBLE.001` | All unlocked. (Euro) |
+| ![Ready 2 Rumble Boxing](icon0.png) | [00000242.zip](00000242.zip){: .btn .btn-purple } | `R2RUMBLE.010` | Mode "Championship" complÃ©tÃ© avec tous les personnages sauf Damien Black. Tous les personnages Ã  100% dans tous les domaines. Tous les personnages jusqu'Ã  Jimmy Blood disponibles en mode "Arcade" |
+| ![Ready 2 Rumble Boxing](icon0.png) | [00000307.zip](00000307.zip){: .btn .btn-purple } | `R2RUMBLE.010` | tout dÃ©bloquÃ©! |

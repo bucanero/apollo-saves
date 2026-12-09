@@ -63,3 +63,13 @@ permalink: DC/MK-51052/
 | ![Skies of Arcadia](icon0.png) | [sa_d01.zip](sa_d01.zip){: .btn .btn-purple } | `S.ARCADIAD01` | Offical Download Save (USA version) Unlocks two weapons : The Tuna Cutlass and Swirlmirang. |
 | ![Skies of Arcadia](icon0.png) | [sa_d02.zip](sa_d02.zip){: .btn .btn-purple } | `S.ARCADIAD02` | Offical Download Save (USA version) Unlocks Hamachou Island (Island contains the last Cham) |
 | ![Skies of Arcadia](icon0.png) | [sa_d03.zip](sa_d03.zip){: .btn .btn-purple } | `S.ARCADIAD03` | Offical Download Save (USA version) Unlocks Giant Looper ship battle (Reward contains Captain's Stripe) |
+| ![Skies of Arcadia](icon0.png) | [00000226.zip](00000226.zip){: .btn .btn-purple } | `S.ARCADIA001` | Max Stats&at end of Game |
+| ![Skies of Arcadia](icon0.png) | [00001119.zip](00001119.zip){: .btn .btn-purple } | `S.ARCADIA001` | Saved At Last Battle At End Of Game |
+| ![Skies of Arcadia](icon0.png) | [00001733.zip](00001733.zip){: .btn .btn-purple } | `S.ARCADIA006` | Last area |
+| ![Skies of Arcadia](icon0.png) | [00001734.zip](00001734.zip){: .btn .btn-purple } | `S.ARCADIA001` | Just before first boss |
+| ![Skies of Arcadia](icon0.png) | [00001735.zip](00001735.zip){: .btn .btn-purple } | `S.ARCADIA002` | Maramba port |
+| ![Skies of Arcadia](icon0.png) | [00001736.zip](00001736.zip){: .btn .btn-purple } | `S.ARCADIA003` | Deserted Island |
+| ![Skies of Arcadia](icon0.png) | [00001737.zip](00001737.zip){: .btn .btn-purple } | `S.ARCADIA004` | The World is Round |
+| ![Skies of Arcadia](icon0.png) | [00001738.zip](00001738.zip){: .btn .btn-purple } | `S.ARCADIA005` | Just before Great Silver Shrine |
+| ![Skies of Arcadia](icon0.png) | [00002396.zip](00002396.zip){: .btn .btn-purple } | `S.ARCADIA001` | a little test upload o-o |
+| ![Skies of Arcadia](icon0.png) | [00002756.zip](00002756.zip){: .btn .btn-purple } | `S.ARCADIA001` | No description |

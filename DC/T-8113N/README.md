@@ -16,3 +16,4 @@ permalink: DC/T-8113N/
 | ![Ducati World - Racing Challenge](icon0.png) | [v94629.zip](v94629.zip){: .btn .btn-purple } | `DUCATIDW.GAR` | Quick races beat in both difficulty levels. Foggy available in Aeorodome and 250,00 or so cash for ducati life and a 996 and 996R with all the upgrades and a MH900E (very fast) available. |
 | ![Ducati World - Racing Challenge](icon0.png) | [v86688.zip](v86688.zip){: .btn .btn-purple } | `DUCATIDW.GAR` | All quick races finish in both dificulty settings with the 996Foggy availableAerodome tracks open and with $50,414 in DucatiLife Mode. (sorry no bikes) |
 | ![Ducati World - Racing Challenge](icon0.png) | [v31160.zip](v31160.zip){: .btn .btn-purple } | `DUCATIDW.GAR` | All quick races unlocked and many bikes. $25.000 cash in Ducatilife mode. Good save for begin. |
+| ![Ducati World - Racing Challenge](icon0.png) | [00001065.zip](00001065.zip){: .btn .btn-purple } | `DUCATIDW.GAR` | $99999999 |

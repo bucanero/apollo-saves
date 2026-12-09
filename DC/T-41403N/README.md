@@ -15,3 +15,6 @@ permalink: DC/T-41403N/
 | ![Championship Surfer](icon0.png) | [v57326.zip](v57326.zip){: .btn .btn-purple } | `SURFING1.GAM` | Championship surfer all beaches opened but two. |
 | ![Championship Surfer](icon0.png) | [v20426.zip](v20426.zip){: .btn .btn-purple } | `SURFING1.SAV` | good save, half of the beaches unlocked |
 | ![Championship Surfer](icon0.png) | [v47130.zip](v47130.zip){: .btn .btn-purple } | `SURFING1.GAM` | 1 level complete in arcade mode! (MUITO BOM) |
+| ![Championship Surfer](icon0.png) | [00001544.zip](00001544.zip){: .btn .btn-purple } | `SURFING1.SAV` | 6 new beaches unlocked |
+| ![Championship Surfer](icon0.png) | [00001545.zip](00001545.zip){: .btn .btn-purple } | `SURFING1.RP4` | mini-replay |
+| ![Championship Surfer](icon0.png) | [00001563.zip](00001563.zip){: .btn .btn-purple } | `SURFING1.SAV` | bonus 'arctic beach/polarman'(see gallery)+all 10 beaches |

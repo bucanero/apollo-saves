@@ -21,3 +21,4 @@ permalink: DC/T-1217M/
 | ![Capcom vs. SNK - Millennium Fight 2000](icon0.png) | [v10881.zip](v10881.zip){: .btn .btn-purple } | `CAPVSSNK_SYS` | All unlocked and the best hi-score ever |
 | ![Capcom vs. SNK - Millennium Fight 2000](icon0.png) | [cvs1jp01.zip](cvs1jp01.zip){: .btn .btn-purple } | `CAPVSSNK_SYS` | All mode and all character! |
 | ![Capcom vs. SNK - Millennium Fight 2000](icon0.png) | [v40109.zip](v40109.zip){: .btn .btn-purple } | `CAPVSSNK_SYS` | [Japanese] Ken is ryu color 1 |
+| ![Capcom vs. SNK - Millennium Fight 2000](icon0.png) | [00002470.zip](00002470.zip){: .btn .btn-purple } | `CAPVSSNK_SYS` | No description |

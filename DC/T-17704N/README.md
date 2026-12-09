@@ -26,3 +26,11 @@ permalink: DC/T-17704N/
 | ![Rayman 2 - The Great Escape](icon0.png) | [00000032.zip](00000032.zip){: .btn .btn-purple } | `RAYMAN_2.MEN` | Bonus Level MEN Unlocked |
 | ![Rayman 2 - The Great Escape](icon0.png) | [00000033.zip](00000033.zip){: .btn .btn-purple } | `RAYMAN_2.SPA` | Bonus Level SPA Unlocked |
 | ![Rayman 2 - The Great Escape](icon0.png) | [RAYMAN2.zip](RAYMAN2.zip){: .btn .btn-purple } | `RAYMAN_2.MAR` | Cool save for Rayman 2! |
+| ![Rayman 2 - The Great Escape](icon0.png) | [00000047.zip](00000047.zip){: .btn .btn-purple } | `RAYMAN_2.RAM` | fini a 100% |
+| ![Rayman 2 - The Great Escape](icon0.png) | [00000048.zip](00000048.zip){: .btn .btn-purple } | `RAYMAN_2.SY_` | SYSTEM FILE, nÃ©cessaire pour faire marcher la sauvegarde "jeu fini a 100%" |
+| ![Rayman 2 - The Great Escape](icon0.png) | [00000305.zip](00000305.zip){: .btn .btn-purple } | `RAYMAN_J.SEB` | quasiment Ã  la fin. |
+| ![Rayman 2 - The Great Escape](icon0.png) | [00001197.zip](00001197.zip){: .btn .btn-purple } | `RAYMAN_2.ACE` | nemnogo po detski sdelana..no zato horoshij dvizhok i grafika.......... |
+| ![Rayman 2 - The Great Escape](icon0.png) | [00001383.zip](00001383.zip){: .btn .btn-purple } | `RAYMAN_2.0PI` | Projdeno 67% igry. Inferno |
+| ![Rayman 2 - The Great Escape](icon0.png) | [00002488.zip](00002488.zip){: .btn .btn-purple } | `RAYMAN_2.RAM` | 100% completed by SiZiOUS (http://sbibuilder.dc-france.com/) |
+| ![Rayman 2 - The Great Escape](icon0.png) | [00002719.zip](00002719.zip){: .btn .btn-purple } | `RAYMAN_2.THA` | jogo terminado e mais de 70% dos lums coletados |
+| ![Rayman 2 - The Great Escape](icon0.png) | [00003167.zip](00003167.zip){: .btn .btn-purple } | `RAYMAN_2.LIK` | 60.3% Por SnLINKBR |

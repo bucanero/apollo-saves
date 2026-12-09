@@ -18,3 +18,9 @@ permalink: DC/T-11002N/
 | ![Maximum Pool](icon0.png) | [v56543.zip](v56543.zip){: .btn .btn-purple } | `MAXPOOL2.SYS` | 5 new games unlocked plus 5 new tables. |
 | ![Maximum Pool](icon0.png) | [MAXPOOL.zip](MAXPOOL.zip){: .btn .btn-purple } | `MAXPOOL2.SYS` | All games unlocked. |
 | ![Maximum Pool](icon0.png) | [MAX2.zip](MAX2.zip){: .btn .btn-purple } | `MAXPOOL2.SYS` | Hacked save for online gameplay! Includes all games unlocked. |
+| ![Maximum Pool](icon0.png) | [00001951.zip](00001951.zip){: .btn .btn-purple } | `MAXPOOL2.SYS` | File=MAX1 This Save file enables Online play once again !! 17.06.05 For peopel to play with Online visit ! http://dcarena.de http://onlineconsoles.com Further Infos http://dreamcast.onlineconsoles.com/phpBB2/viewtopic.php?p=44037#44037 http://pauth.com/forums/viewtopic.php?t=190 |
+| ![Maximum Pool](icon0.png) | [00002019.zip](00002019.zip){: .btn .btn-purple } | `MAXPOOL2.SYS` | save p/ jogar online |
+| ![Maximum Pool](icon0.png) | [00002431.zip](00002431.zip){: .btn .btn-purple } | `MAXPOOL2.SYS` | Save para jogar online no server alternativo, por Sn<L!NK> |
+| ![Maximum Pool](icon0.png) | [00003052.zip](00003052.zip){: .btn .btn-purple } | `MAX` | test |
+| ![Maximum Pool](icon0.png) | [00003099.zip](00003099.zip){: .btn .btn-purple } | `MAXPOOL2.SYS` | max pool test 2 |
+| ![Maximum Pool](icon0.png) | [00003161.zip](00003161.zip){: .btn .btn-purple } | `MAXPOOL2.SYS` | an updated save for max pool 10/10/09 |

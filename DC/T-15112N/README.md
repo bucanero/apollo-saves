@@ -21,3 +21,5 @@ permalink: DC/T-15112N/
 | ![Demolition Racer - No Exit](icon0.png) | [v33584.zip](v33584.zip){: .btn .btn-purple } | `DEMORACER_00` | 50% done with gun game unlocked good for ray |
 | ![Demolition Racer - No Exit](icon0.png) | [v97306.zip](v97306.zip){: .btn .btn-purple } | `DEMORACER_00` | 100% complete all cars and tracks and hidden modes #1 save. |
 | ![Demolition Racer - No Exit](icon0.png) | [v91658.zip](v91658.zip){: .btn .btn-purple } | `DEMORACER_00` | Everything unlocked. Dr tennis uncompleted. |
+| ![Demolition Racer - No Exit](icon0.png) | [00001643.zip](00001643.zip){: .btn .btn-purple } | `DEMORACER_00` | all! |
+| ![Demolition Racer - No Exit](icon0.png) | [00003001.zip](00003001.zip){: .btn .btn-purple } | `DEMORACER_00` | 100% [Dmitry] @}-}}--- |

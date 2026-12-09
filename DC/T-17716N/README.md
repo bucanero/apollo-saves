@@ -58,3 +58,32 @@ permalink: DC/T-17716N/
 | ![Grandia II](icon0.png) | [gran2jp2.zip](gran2jp2.zip){: .btn .btn-purple } | `GRANDIA2_000` | Money Max and Exp Max! (Jap) |
 | ![Grandia II](icon0.png) | [gran2jp1.zip](gran2jp1.zip){: .btn .btn-purple } | `GRANDIA2_000` | Last Save at Boss! |
 | ![Grandia II](icon0.png) | [gran2jp3.zip](gran2jp3.zip){: .btn .btn-purple } | `GRANDIA2_000` | Debug mode open! |
+| ![Grandia II](icon0.png) | [00000000.zip](00000000.zip){: .btn .btn-purple } | `GRANDIA2_000` | save de grandia 2 (fin) |
+| ![Grandia II](icon0.png) | [00000931.zip](00000931.zip){: .btn .btn-purple } | `GRANDIA2_001` | beggining of game with all books magic and credits all chatercters at lvl 100. |
+| ![Grandia II](icon0.png) | [00001315.zip](00001315.zip){: .btn .btn-purple } | `GRANDIA2_000` | START GAME WITH MAXIMUM POINTS. |
+| ![Grandia II](icon0.png) | [00001387.zip](00001387.zip){: .btn .btn-purple } | `GRANDIA2_001` | Neplohoj sejv, nachinajte igrat i v igre budut novye predmety. http://dreamnet.ru |
+| ![Grandia II](icon0.png) | [00002168.zip](00002168.zip){: .btn .btn-purple } | `GRANDIA2_000` | RUSSIA.ver.kydos after 1 stop save! |
+| ![Grandia II](icon0.png) | [00002169.zip](00002169.zip){: .btn .btn-purple } | `GRANDIA2_002` | RUSSIA.ver.kydos. after 2 stop. |
+| ![Grandia II](icon0.png) | [00002235.zip](00002235.zip){: .btn .btn-purple } | `GRANDIA2_000` | DEBUG menu open\|Mishleni |
+| ![Grandia II](icon0.png) | [00002295.zip](00002295.zip){: .btn .btn-purple } | `GRANDIA2_000` | =>kolibry<= 14 hours of game |
+| ![Grandia II](icon0.png) | [00002299.zip](00002299.zip){: .btn .btn-purple } | `GRANDIA2_000` | nanan inn |
+| ![Grandia II](icon0.png) | [00002302.zip](00002302.zip){: .btn .btn-purple } | `GRANDIA2_008` | bithplace of the gods |
+| ![Grandia II](icon0.png) | [00002303.zip](00002303.zip){: .btn .btn-purple } | `GRANDIA2_001` | liligue cave 3 |
+| ![Grandia II](icon0.png) | [00002304.zip](00002304.zip){: .btn .btn-purple } | `GRANDIA2_009` | new Valmar 3 |
+| ![Grandia II](icon0.png) | [00002305.zip](00002305.zip){: .btn .btn-purple } | `GRANDIA2_007` | new Valmar, room of chaos |
+| ![Grandia II](icon0.png) | [00002309.zip](00002309.zip){: .btn .btn-purple } | `GRANDIA2_002` | St Heim inn |
+| ![Grandia II](icon0.png) | [00002310.zip](00002310.zip){: .btn .btn-purple } | `GRANDIA2_003` | new Valmar room of chaos |
+| ![Grandia II](icon0.png) | [00002311.zip](00002311.zip){: .btn .btn-purple } | `GRANDIA2_006` | Cyrum inn |
+| ![Grandia II](icon0.png) | [00002432.zip](00002432.zip){: .btn .btn-purple } | `GRANDIA2_000` | Ultimo ponto em q pude salvar, antes da batalha fina. Por Sn<L!NK> |
+| ![Grandia II](icon0.png) | [00002546.zip](00002546.zip){: .btn .btn-purple } | `GRANDIA2_000` | Carbo Inn...EEM |
+| ![Grandia II](icon0.png) | [00002547.zip](00002547.zip){: .btn .btn-purple } | `GRANDIA2_001` | Agear Inn...EEM |
+| ![Grandia II](icon0.png) | [00002548.zip](00002548.zip){: .btn .btn-purple } | `GRANDIA2_002` | Lilgue Inn...EEM |
+| ![Grandia II](icon0.png) | [00002549.zip](00002549.zip){: .btn .btn-purple } | `GRANDIA2_003` | Mirumu Inn...EEM |
+| ![Grandia II](icon0.png) | [00002550.zip](00002550.zip){: .btn .btn-purple } | `GRANDIA2_004` | St. Heim Inn...EEM |
+| ![Grandia II](icon0.png) | [00002551.zip](00002551.zip){: .btn .btn-purple } | `GRANDIA2_005` | Cyrum Inn...EEM |
+| ![Grandia II](icon0.png) | [00002552.zip](00002552.zip){: .btn .btn-purple } | `GRANDIA2_006` | Ceceile Reef...EEM |
+| ![Grandia II](icon0.png) | [00002553.zip](00002553.zip){: .btn .btn-purple } | `GRANDIA2_007` | Garlan Inn...EEM |
+| ![Grandia II](icon0.png) | [00002554.zip](00002554.zip){: .btn .btn-purple } | `GRANDIA2_008` | Nanan Inn...EEM |
+| ![Grandia II](icon0.png) | [00002555.zip](00002555.zip){: .btn .btn-purple } | `GRANDIA2_009` | Demon's Law...EEM |
+| ![Grandia II](icon0.png) | [00002596.zip](00002596.zip){: .btn .btn-purple } | `GRANDIA2_002` | Disco1 na catedral otimo save!!! by;Monge |
+| ![Grandia II](icon0.png) | [00003035.zip](00003035.zip){: .btn .btn-purple } | `GRANDIA2_000` | DFL - Last Save Game |

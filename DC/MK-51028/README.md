@@ -30,3 +30,6 @@ permalink: DC/MK-51028/
 | ![Virtua Striker 2](icon0.png) | [v6391.zip](v6391.zip){: .btn .btn-purple } | `VS2_DATA_R01` | quite nice goal for soccer lovers |
 | ![Virtua Striker 2](icon0.png) | [VS2_SYS1.zip](VS2_SYS1.zip){: .btn .btn-purple } | `VS2_DATA_CNF` | All Secret team Unlocked! |
 | ![Virtua Striker 2](icon0.png) | [VS2_REP1.zip](VS2_REP1.zip){: .btn .btn-purple } | `VS2_DATA_R05` | Direct Free Kick! |
+| ![Virtua Striker 2](icon0.png) | [00000932.zip](00000932.zip){: .btn .btn-purple } | `VS2_DATA_CNF` | for RUSSIA! |
+| ![Virtua Striker 2](icon0.png) | [00002065.zip](00002065.zip){: .btn .btn-purple } | `VS2_DATA_R00` | replay USA vs nigeria |
+| ![Virtua Striker 2](icon0.png) | [00002608.zip](00002608.zip){: .btn .btn-purple } | `VS2_DATA_CNF` | felipe; times especiais abertos |

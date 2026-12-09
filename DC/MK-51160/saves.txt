@@ -3,3 +3,5 @@ v1309.zip=(C_MISSION_DC) All training levels completed (including reflexes) also
 v76464.zip=(C_MISSION_DC) All missions completed.
 cmission.zip=(C_MISSION_DC) Perfect Save! All Open!
 CONF_MS.zip=(C_MISSION_DC) All unlocked.
+00001054.zip=(C_MISSION_DC) Another World Unlocked, Mission Select Unlocked, All Training levels Beaten, High Scores 9,999,9999, & Inf Credits
+00002089.zip=(C_MISSION_DC) all done

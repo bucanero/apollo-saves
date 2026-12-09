@@ -23,3 +23,9 @@ permalink: DC/MK-51002/
 | ![The House of the Dead 2](icon0.png) | [v24750.zip](v24750.zip){: .btn .btn-purple } | `HOD2DC_U.SYS` | SUPER TOP SECRET PLUS |
 | ![The House of the Dead 2](icon0.png) | [00000095.zip](00000095.zip){: .btn .btn-purple } | `HOD2DC_U.SYS` | Red Blood, all items, blah blah, EVERYTHING |
 | ![The House of the Dead 2](icon0.png) | [house2.zip](house2.zip){: .btn .btn-purple } | `HOD2DC__.SYS` | infinite Bullets! |
+| ![The House of the Dead 2](icon0.png) | [00000147.zip](00000147.zip){: .btn .btn-purple } | `HOD2DC_E.SYS` | 5 Ã©toiles Ã  toutes les Ã©preuves des modes "training" et "boss". Tous les objets en mode "Original". Sang rouge dans les options |
+| ![The House of the Dead 2](icon0.png) | [00000688.zip](00000688.zip){: .btn .btn-purple } | `HOD2DC_U.SYS` | All unlocked. |
+| ![The House of the Dead 2](icon0.png) | [00000820.zip](00000820.zip){: .btn .btn-purple } | `HOD2DC_U.SYS` | unlocked red blood and a few original mode's items |
+| ![The House of the Dead 2](icon0.png) | [00002537.zip](00002537.zip){: .btn .btn-purple } | `HOD2DC_U.SYS` | Training complete as well as boss mode. Lots of stuff in the car`s trunk too. |
+| ![The House of the Dead 2](icon0.png) | [00002975.zip](00002975.zip){: .btn .btn-purple } | `HOD2DC_U.SYS` | House of the Dead 2 Save |
+| ![The House of the Dead 2](icon0.png) | [00003163.zip](00003163.zip){: .btn .btn-purple } | `HOD2DC__.SYS` | Free play in arcade & original mode; all training & boss modes (5 red stars);all items X99. |

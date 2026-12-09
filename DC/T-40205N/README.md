@@ -25,3 +25,6 @@ permalink: DC/T-40205N/
 | ![Tony Hawk's Pro Skater](icon0.png) | [v10555.zip](v10555.zip){: .btn .btn-purple } | `TONYHAWK.G15` | 475,000 points on wharehouse and almost beaten with everyone, beat that |
 | ![Tony Hawk's Pro Skater](icon0.png) | [v14652.zip](v14652.zip){: .btn .btn-purple } | `TONYHAWK.GR1` | perfect game... all tapes... all gold medals! |
 | ![Tony Hawk's Pro Skater](icon0.png) | [v59154.zip](v59154.zip){: .btn .btn-purple } | `TONYHAWK.GJU` | everything unlocked |
+| ![Tony Hawk's Pro Skater](icon0.png) | [00002641.zip](00002641.zip){: .btn .btn-purple } | `TONYHAWK.GJD` | 90% aberto com o tony felipe:ARARAS SP BRASIL |
+| ![Tony Hawk's Pro Skater](icon0.png) | [00002964.zip](00002964.zip){: .btn .btn-purple } | `TONYHAWK.SYS` | Tony Hawk .sys file |
+| ![Tony Hawk's Pro Skater](icon0.png) | [00002965.zip](00002965.zip){: .btn .btn-purple } | `TONYHAWK.GRB` | Tony Hawk .grb file |

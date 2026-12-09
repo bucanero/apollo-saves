@@ -38,3 +38,5 @@ permalink: DC/sega_swirl/
 | ![Sega Swirl](icon0.png) | [v87760.zip](v87760.zip){: .btn .btn-purple } | `SWIRL_HS.SYS` | my high score |
 | ![Sega Swirl](icon0.png) | [00000692.zip](00000692.zip){: .btn .btn-purple } | `SWIRL_HS.SYS` | Swirl hi-scores |
 | ![Sega Swirl](icon0.png) | [SWIRL.zip](SWIRL.zip){: .btn .btn-purple } | `ICONDATA_VMS` | SEGA Swirl VMU icon. |
+| ![Sega Swirl](icon0.png) | [00001542.zip](00001542.zip){: .btn .btn-purple } | `SWIRL_HS.SYS` | hi-scores up to level 8 [33972] |
+| ![Sega Swirl](icon0.png) | [00003169.zip](00003169.zip){: .btn .btn-purple } | `SWIRL_HS.SYS` | segaswirl full upload! |

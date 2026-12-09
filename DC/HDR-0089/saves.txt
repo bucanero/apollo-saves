@@ -1,2 +1,8 @@
 sw1_sys.zip=(SAKURA_1.SYS) Perfect Save! Everything Unlocked!
 sw1_007.zip=(SAKURA_1.007) Last Save!
+00000980.zip=(SAKURA_1.SYS) Game completed with all characters; all minigames, movies and attacks are unlocked.
+00001285.zip=(SAKURA_1.010) Iris ending Otaking <mog_san@tin.it>
+00001286.zip=(SAKURA_1.008) Kanna ending Otaking <mog_san@tin.it>
+00001287.zip=(SAKURA_1.009) Kouran ending Otaking <mog_san@tin.it>
+00001288.zip=(SAKURA_1.006) Maria ending Otaking <mog_san@tin.it>
+00001290.zip=(SAKURA_1.005) Sumire ending Otaking <mog_san@tin.it>

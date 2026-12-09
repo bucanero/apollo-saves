@@ -16,3 +16,4 @@ permalink: DC/T-13003N/
 | ![Disney-Pixar Toy Story 2 - Buzz Lightyear to the Rescue!](icon0.png) | [v38204.zip](v38204.zip){: .btn .btn-purple } | `TOYS2DAT.001` | 100% Complete - todo completo en este juego de mierda. |
 | ![Disney-Pixar Toy Story 2 - Buzz Lightyear to the Rescue!](icon0.png) | [v82334.zip](v82334.zip){: .btn .btn-purple } | `TOYS2DAT.001` | 31 token pizza , last level brazil - riopreto |
 | ![Disney-Pixar Toy Story 2 - Buzz Lightyear to the Rescue!](icon0.png) | [v82035.zip](v82035.zip){: .btn .btn-purple } | `TOYS2DAT.020` | 23 tokens level 11 |
+| ![Disney-Pixar Toy Story 2 - Buzz Lightyear to the Rescue!](icon0.png) | [00001993.zip](00001993.zip){: .btn .btn-purple } | `TOYS2DAT.001` | Game com 45 Tokensby AndyLee-X |

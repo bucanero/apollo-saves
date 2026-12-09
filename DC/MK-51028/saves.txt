@@ -18,3 +18,6 @@ v88766.zip=(VS2_DATA_CNF) All the teams available.
 v6391.zip=(VS2_DATA_R01) quite nice goal for soccer lovers
 VS2_SYS1.zip=(VS2_DATA_CNF) All Secret team Unlocked!
 VS2_REP1.zip=(VS2_DATA_R05) Direct Free Kick!
+00000932.zip=(VS2_DATA_CNF) for RUSSIA!
+00002065.zip=(VS2_DATA_R00) replay USA vs nigeria
+00002608.zip=(VS2_DATA_CNF) felipe; times especiais abertos

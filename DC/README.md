@@ -15,6 +15,7 @@ has_toc: false
 | [21 - Two One](T-46504M/) | T-46504M |
 | [4 Wheel Thunder](T-9708N/) | T-9708N |
 | [4x4 Evo](T-41903N/) | T-41903N |
+| [90 Minutes: Sega Championship Football](90_minutes/) | 90_minutes |
 | [Action Replay CDX](arcdx/) | arcdx |
 | [Advanced Daisenryaku 2001](HDR-0158/) | HDR-0158 |
 | [Aero Dancing i](T-6807M/) | T-6807M |
@@ -24,17 +25,24 @@ has_toc: false
 | [AirForce Delta](T-9501N/) | T-9501N |
 | [Alone in the Dark - The New Nightmare](T-15117N/) | T-15117N |
 | [Angel Present](T-20107M/) | T-20107M |
+| [Aqua GT](aqua_gt/) | aqua_gt |
 | [Armada](T-40301N/) | T-40301N |
 | [Army Men - Sarge's Heroes](T-9715N/) | T-9715N |
 | [Atari Anniversary Edition](T-15130N/) | T-15130N |
+| [Baldr Force EXE](baldr_force_exe/) | baldr_force_exe |
 | [Bang! Gunship Elite](T-44102N/) | T-44102N |
 | [Bangai-O](T-40217N/) | T-40217N |
+| [Biohazard Code: Veronica Kanzenban](bio_hazard_code_veronica_complete/) | bio_hazard_code_veronica_complete |
+| [BIOS Backgrounds](bios_backgrounds/) | bios_backgrounds |
 | [Black-Matrix Advanced](T-20101M/) | T-20101M |
 | [Blue Stinger](T-13001N/) | T-13001N |
 | [Ao no 6-gou - Saigetsu Hito o Matazu - Time and Tide](HDR-0075/) | HDR-0075 |
 | [Boku Doraemon](T-41802M/) | T-41802M |
 | [Bomber Hehhe!](T-42903M/) | T-42903M |
 | [Bomberman Online](MK-51065/) | MK-51065 |
+| [Border Down](border_down/) | border_down |
+| [Bounty Hunter Sara: Holy Mountain no Teiou](bounty_hunter_sara/) | bounty_hunter_sara |
+| [Buggy Heat](buggy_heat/) | buggy_heat |
 | [Bust-A-Move 4](T-8117N/) | T-8117N |
 | [Puzzle Bobble 4](T-42301M/) | T-42301M |
 | [Disney-Pixar Buzz Lightyear of Star Command](T-13007N/) | T-13007N |
@@ -44,33 +52,42 @@ has_toc: false
 | [Capcom vs. SNK](T-1218N/) | T-1218N |
 | [Capcom vs. SNK - Millennium Fight 2000](T-1217M/) | T-1217M |
 | [Capcom vs. SNK 2 - Millionaire Fighting 2001](T-1249M/) | T-1249M |
+| [Capcom vs. SNK Pro](capcom_vs_snk_pro/) | capcom_vs_snk_pro |
+| [Card of Destiny](card_of_destiny/) | card_of_destiny |
 | [Carrier](T-5701N/) | T-5701N |
 | [Castle Fantasia - Seima Taisen](T-46901M/) | T-46901M |
 | [Centipede](T-40602N/) | T-40602N |
 | [Championship Surfer](T-41403N/) | T-41403N |
+| [Chaos Field](chaos_field/) | chaos_field |
 | [Charge 'N Blast](T-15127N/) | T-15127N |
 | [Chicken Run](T-36811N/) | T-36811N |
+| [Chou Hatsumei Boy Kanipan](cho_hatsumei_boy_kanipan/) | cho_hatsumei_boy_kanipan |
 | [Chu-Chu Rocket!](HDR-0039/) | HDR-0039 |
 | [Coaster Works](T-15128N/) | T-15128N |
 | [Code Breaker / Xploder DC](xploder/) | xploder |
 | [Comic Party](T-38301M/) | T-38301M |
 | [Confidential Mission](MK-51160/) | MK-51160 |
 | [Conflict Zone](T-17721N/) | T-17721N |
+| [Cool Boarders Burrrn!](cool_boarders_burrrn/) | cool_boarders_burrrn |
 | [Cool Cool Toon](T-3106M/) | T-3106M |
+| [Cosmic Smash](cosmic_smash/) | cosmic_smash |
 | [Crazy Taxi](MK-51035/) | MK-51035 |
 | [Crazy Taxi 2](MK-51136/) | MK-51136 |
 | [D2](MK-51036/) | MK-51036 |
 | [D+Vine [Luv]](T-46502M/) | T-46502M |
 | [Dabitsuku - Derby-ba o Tsukurou!](HDR-0084/) | HDR-0084 |
 | [Dabitsuku 2](HDR-0167/) | HDR-0167 |
+| [Dance Dance Revolution 2nd Mix](dance_dance_revolution_2nd_mix/) | dance_dance_revolution_2nd_mix |
 | [Dance Dance Revolution - Club Version - Dreamcast Edition](T-9508M/) | T-9508M |
 | [Dave Mirra Freestyle BMX](T-8120N/) | T-8120N |
 | [Daytona USA](MK-51037/) | MK-51037 |
 | [Dead or Alive 2 (Japan)](T-3602M/) | T-3602M |
 | [Dead or Alive 2](T-3601N/) | T-3601N |
+| [Deadly Skies](deadly_skies/) | deadly_skies |
 | [Death Crimson OX](T-2401N/) | T-2401N |
 | [Deep Fighter](T-17705N/) | T-17705N |
 | [Demolition Racer - No Exit](T-15112N/) | T-15112N |
+| [Despiria](despiria/) | despiria |
 | [Di Gi Charat Fantasy](T-46301M/) | T-46301M |
 | [Dino Crisis](T-1217N/) | T-1217N |
 | [Disney's Dinosaur](T-17717N/) | T-17717N |
@@ -78,6 +95,7 @@ has_toc: false
 | [Disney's Donald Duck - Goin' Quackers](T-17719N/) | T-17719N |
 | [Draconus - Cult of the Wyrm](T-40203N/) | T-40203N |
 | [Dragon Riders - Chronicles of Pern](T-17720N/) | T-17720N |
+| [Dragon's Blood](dragon_s_blood/) | dragon_s_blood |
 | [Dream Passport 3](610-7819/) | 610-7819 |
 | [Ducati World - Racing Challenge](T-8113N/) | T-8113N |
 | [Dynamite Cop!](MK-51013/) | MK-51013 |
@@ -89,20 +107,24 @@ has_toc: false
 | [Elemental Gimmick Gear](T-41601N/) | T-41601N |
 | [Eldorado Gate Dai-1-kan](T-1223M/) | T-1223M |
 | [Eldorado Gate Dai-7-kan](T-1229M/) | T-1229M |
+| [ES](es/) | es |
 | [Espion-Age-nts](T-38804M/) | T-38804M |
 | [ESPN International Track & Field](T-9509N/) | T-9509N |
 | [ESPN International Track & Field (Europe)](T-9504D-76/) | T-9504D-76 |
 | [ESPN NBA 2Night](T-9503N/) | T-9503N |
 | [Shin Seiki Evangelion - Ayanami Ikusei Keikaku](T-46303M/) | T-46303M |
 | [Shin Seiki Evangelion - Typing E Keikaku](T-35101M/) | T-35101M |
+| [EVE Zero: Ark of the Matter](eve_zero_ark_of_the_matter/) | eve_zero_ark_of_the_matter |
 | [Evil Dead - Hail to the King](T-10003N/) | T-10003N |
 | [Evil Twin - Cyprien's Chronicles](T-46605D-80/) | T-46605D-80 |
 | [Evolution - The World of Sacred Device](T-17706N/) | T-17706N |
 | [Evolution 2 - Far Off Promise](T-17711N/) | T-17711N |
+| [Exhibition of Speed](e_o_s_exhibition_of_speed/) | e_o_s_exhibition_of_speed |
 | [Expendable](T-15104N/) | T-15104N |
 | [F1 World Grand Prix II for Dreamcast (Europe)](T-3002D-50/) | T-3002D-50 |
 | [F1 World Grand Prix](MK-51030/) | MK-51030 |
 | [F355 Challenge](HDR-0100/) | HDR-0100 |
+| [Feet of Fury](feet_of_fury/) | feet_of_fury |
 | [Fighting Force 2](T-36801N/) | T-36801N |
 | [Fighting Vipers 2](HDR-0133/) | HDR-0133 |
 | [Fire Emblem 776](fe776/) | fe776 |
@@ -113,14 +135,17 @@ has_toc: false
 | [Frogger 2 - Swampy's Revenge](T-40604N/) | T-40604N |
 | [Fur Fighters](T-8107N/) | T-8107N |
 | [Fushigi no Dungeon - Fuurai no Shiren Gaiden - Onna Kenshi Asuka Kenzan!](HDR-0187/) | HDR-0187 |
+| [Gaia Master](gaiamaster/) | gaiamaster |
 | [GameShark CDX](gscdx/) | gscdx |
 | [Garou - Mark of the Wolves](T-3108M/) | T-3108M |
 | [Gauntlet Legends](T-9710N/) | T-9710N |
 | [Giant Gram 2000 - Zen Nihon Pro Wres 3 Eikou no Yuushatachi](HDR-0101/) | HDR-0101 |
+| [Giant Gram: All Japan Pro Wrestling 2](giant_gram/) | giant_gram |
 | [GigaWing](T-1209N/) | T-1209N |
 | [GigaWing 2 (Japan)](T-1239M/) | T-1239M |
 | [GigaWing 2](T-1222N/) | T-1222N |
 | [Godzilla Generations](HDR-0004/) | HDR-0004 |
+| [Godzilla Generations: Maximum Impact](godzilla_generations_maximum_impact/) | godzilla_generations_maximum_impact |
 | [Golf Shiyou yo 2 - Aratanaru Chousen](T-44501M/) | T-44501M |
 | [Grand Theft Auto 2](T-42102N/) | T-42102N |
 | [Grandia II](T-17716N/) | T-17716N |
@@ -132,6 +157,7 @@ has_toc: false
 | [Gundam Side Story 0079 - Rise from the Ashes](T-13301N/) | T-13301N |
 | [Gundam Side Story 0079 - Rise from the Ashes (Japan)](T-13301M/) | T-13301M |
 | [Gundam Side Story 0079 - Rise from the Ashes - Premium Disc](610-7160/) | 610-7160 |
+| [Gunspike](gunspike/) | gunspike |
 | [Half-Life](halflife/) | halflife |
 | [Headhunter](MK-51041-50/) | MK-51041-50 |
 | [Heavy Metal - Geomatrix](T-1223N/) | T-1223N |
@@ -146,6 +172,7 @@ has_toc: false
 | [Industrial Spy - Operation Espionage](T-41302N/) | T-41302N |
 | [Iron Aces](T-15129N/) | T-15129N |
 | [Jeremy McGrath Supercross 2000](T-8104N/) | T-8104N |
+| [Jet Coaster Dream 2](jetcoaster_dream_2/) | jetcoaster_dream_2 |
 | [Jet Grind Radio](MK-51058/) | MK-51058 |
 | [Jet Set Radio (Japan)](HDR-0078/) | HDR-0078 |
 | [De La Jet Set Radio](HDR-0128/) | HDR-0128 |
@@ -188,17 +215,23 @@ has_toc: false
 | [Kidou Senkan Nadesico - Nadesico the Mission](T-27901M/) | T-27901M |
 | [Nakoruru - Ano Hito kara no Okurimono](T-44702M/) | T-44702M |
 | [Namco Museum](T-1403N/) | T-1403N |
+| [Nanatsu no Hikan](seven_mansions/) | seven_mansions |
 | [NBA Hoopz](T-9709N/) | T-9709N |
 | [NBA Showtime - NBA on NBC](T-9706N/) | T-9706N |
 | [NCAA College Football 2K2 - Road to the Rose Bowl](MK-51176/) | MK-51176 |
+| [Netto de Tennis](netto_de_tennis/) | netto_de_tennis |
 | [Never 7 - The End of Infinity](T-19703M/) | T-19703M |
 | [NFL Blitz 2000](T-9703N/) | T-9703N |
 | [NFL Blitz 2001](T-9712N/) | T-9712N |
+| [NHL 2K2](nhl_2k2/) | nhl_2k2 |
 | [Nightmare Creatures II](T-9504N/) | T-9504N |
 | [Nijuuei](T-46505M/) | T-46505M |
 | [Omikron - The Nomad Soul](T-36807N/) | T-36807N |
 | [Ooga Booga](MK-51140/) | MK-51140 |
+| [Ouka Houshin](ouka_houshin/) | ouka_houshin |
 | [Outtrigger](MK-51102/) | MK-51102 |
+| [Panzer Front](panzer_front/) | panzer_front |
+| [PBA Tour Bowling 2001](pba_bowling_tour_2001/) | pba_bowling_tour_2001 |
 | [PenPen TriIcelon](T-15105N/) | T-15105N |
 | [Phantasy Star Online](MK-51100/) | MK-51100 |
 | [Phantasy Star Online Ver. 2](MK-51193/) | MK-51193 |
@@ -218,9 +251,12 @@ has_toc: false
 | [Project Justice](T-1219N/) | T-1219N |
 | [Propeller Arena](prop_arena/) | prop_arena |
 | [Psychic Force 2012](T-31101N/) | T-31101N |
+| [Psyvariar 2](psyvariar_2/) | psyvariar_2 |
 | [Puyo Puyoon](HDR-0014/) | HDR-0014 |
 | [Puyo Puyo Fever](HDR-0216/) | HDR-0216 |
+| [Puyo Puyo Da!](puyo_puyo_da/) | puyo_puyo_da |
 | [Quake III - Arena](MK-51061/) | MK-51061 |
+| [Radirgy](radirgy/) | radirgy |
 | [Railroad Tycoon II](T-41902N/) | T-41902N |
 | [Rainbow Cotton](T-9901M/) | T-9901M |
 | [Tom Clancy's Rainbow Six with Eagle Watch Missions](T-40401N/) | T-40401N |
@@ -230,6 +266,7 @@ has_toc: false
 | [Re-Volt](T-8109N/) | T-8109N |
 | [Ready 2 Rumble Boxing](T-9704N/) | T-9704N |
 | [Ready 2 Rumble Boxing - Round 2](T-9717N/) | T-9717N |
+| [Real Sound: Kaze no Regret](real_sound/) | real_sound |
 | [Record of Lodoss War](T-40218N/) | T-40218N |
 | [Red Dog - Superior Firepower](T-40215N/) | T-40215N |
 | [Redline Racer](T-15002M/) | T-15002M |
@@ -246,6 +283,8 @@ has_toc: false
 | [Rippin' Riders Snowboarding](MK-51010/) | MK-51010 |
 | [Roadsters](T-22901N/) | T-22901N |
 | [Roommate Novel - Satou Yuka](T-19502M/) | T-19502M |
+| [Run=Dim as Black Soul](run_dim_black_soul/) | run_dim_black_soul |
+| [Runecast](runecast/) | runecast |
 | [Sakatsuku Tokudaigou - J.League Pro Soccer Club o Tsukurou!](HDR-0126/) | HDR-0126 |
 | [Sakatsuku Tokudaigou 2 - J.League Pro Soccer Club o Tsukurou!](HDR-0183/) | HDR-0183 |
 | [Cardcaptor Sakura - Tomoyo no Video Daisakusen](HDR-0115/) | HDR-0115 |
@@ -279,12 +318,14 @@ has_toc: false
 | [Virtua Tennis 2 - Sega Professional Tennis (Europe)](MK-51186-50/) | MK-51186-50 |
 | [Sega Swirl](sega_swirl/) | sega_swirl |
 | [SGGG - Segagaga](HDR-0083/) | HDR-0083 |
+| [Segakara](segakara/) | segakara |
 | [Seireiki Rayblade](T-42201M/) | T-42201M |
 | [Seventh Cross Evolution](T-41301N/) | T-41301N |
 | [Shadow Man](T-8106N/) | T-8106N |
 | [Shenmue](MK-51059/) | MK-51059 |
 | [Shenmue II (Europe)](MK-51184-50/) | MK-51184-50 |
 | [Shenmue II](HDR-0164/) | HDR-0164 |
+| [Shikigami no Shiro II](shikigami_no_shiro_ii/) | shikigami_no_shiro_ii |
 | [Silent Scope (Japan)](T-9513M/) | T-9513M |
 | [Silent Scope](T-9507N/) | T-9507N |
 | [Silver](T-15108N/) | T-15108N |
@@ -293,6 +334,7 @@ has_toc: false
 | [Eternal Arcadia](HDR-0076/) | HDR-0076 |
 | [Slave Zero](T-15106N/) | T-15106N |
 | [SnoCross Championship Racing](T-40207N/) | T-40207N |
+| [Snow Surfers](snow_surfers/) | snow_surfers |
 | [Soldier of Fortune](T-40212N/) | T-40212N |
 | [Sonic Adventure](MK-51000/) | MK-51000 |
 | [Sonic Adventure (Japan)](HDR-0001/) | HDR-0001 |
@@ -311,6 +353,7 @@ has_toc: false
 | [Speed Devils - Online Racing](T-17718N/) | T-17718N |
 | [Spider-Man](T-13008N/) | T-13008N |
 | [Sports Jam](T-44304N/) | T-44304N |
+| [Star Gladiator 2](star_gladiator_2/) | star_gladiator_2 |
 | [StarLancer](T-40209N/) | T-40209N |
 | [Doki Doki Idol Star Seeker Remix](T-46701M/) | T-46701M |
 | [Star Wars - Demolition](T-23003N/) | T-23003N |
@@ -328,6 +371,7 @@ has_toc: false
 | [Super Magnetic Neo](T-40206N/) | T-40206N |
 | [Super Robot Taisen Alpha](T-20602M/) | T-20602M |
 | [Super Runabout - San Francisco Edition](T-12511N/) | T-12511N |
+| [Super Speed Racing](super_speed_racing/) | super_speed_racing |
 | [Super Street Fighter II X for Matching Service](T-1236M/) | T-1236M |
 | [Surf Rocket Racers](T-40216N/) | T-40216N |
 | [Suzuki Alstare - Extreme Racing](T-17703N/) | T-17703N |
@@ -336,6 +380,7 @@ has_toc: false
 | [Tantei Shinshi Dash!](T-44403M/) | T-44403M |
 | [Tech Romancer](T-1208N/) | T-1208N |
 | [Tee Off](T-8108N/) | T-8108N |
+| [Tentama](ten_tama/) | ten_tama |
 | [Test Drive 6](T-15102N/) | T-15102N |
 | [Test Drive Le Mans](T-15123N/) | T-15123N |
 | [Le Mans 24 Hours (Europe)](T-15111D-50/) | T-15111D-50 |
@@ -358,6 +403,7 @@ has_toc: false
 | [Time Stalkers](MK-51011/) | MK-51011 |
 | [TNN Motorsports Hardcore Heat](T-13701N/) | T-13701N |
 | [Tokyo Bus Guide](T-35402M/) | T-35402M |
+| [Tokyo Highway Challenge 2](tokyo_highway_challenge_2/) | tokyo_highway_challenge_2 |
 | [Tokyo Xtreme Racer](T-40202N/) | T-40202N |
 | [Tokyo Xtreme Racer 2](T-40211N/) | T-40211N |
 | [Shutokou Battle 2](T-30803M/) | T-30803M |
@@ -369,9 +415,13 @@ has_toc: false
 | [Disney-Pixar Toy Story 2 - Buzz Lightyear to the Rescue!](T-13003N/) | T-13003N |
 | [TrickStyle](T-8102N/) | T-8102N |
 | [Tricolore Crise](T-9104M/) | T-9104M |
+| [UEFA Dream Soccer](uefa_dream_soccer/) | uefa_dream_soccer |
 | [Ultimate Fighting Championship](T-40204N/) | T-40204N |
+| [Under Cover A.D. 2025 Kei](under_cover_a_d_2025kei/) | under_cover_a_d_2025kei |
+| [Under Defeat](under_defeat/) | under_defeat |
 | [Unreal Tournament](T-15125N/) | T-15125N |
 | [Urban Chaos](T-36810N/) | T-36810N |
+| [Vampire Chronicle for Matching Service](vampire_chronicle/) | vampire_chronicle |
 | [Vanishing Point](T-8110N/) | T-8110N |
 | [Vermilion Desert](T-5302M/) | T-5302M |
 | [Vigilante 8 - 2nd Offense](T-13002N/) | T-13002N |
@@ -382,9 +432,12 @@ has_toc: false
 | [Virtua Tennis](MK-51054/) | MK-51054 |
 | [Power Smash - Sega Professional Tennis](HDR-0113/) | HDR-0113 |
 | [Cyber Troopers - Virtual-On - Oratorio Tangram](T-13004N/) | T-13004N |
+| [VMU Icons](vmu_icons/) | vmu_icons |
 | [Wacky Races](T-15113N/) | T-15113N |
+| [Web Mystery](web_mystery/) | web_mystery |
 | [Wetrix+](T-8111N/) | T-8111N |
 | [Wild Metal](T-42101N/) | T-42101N |
+| [World Neverland 2 Plus](world_neverland_2_plus/) | world_neverland_2_plus |
 | [World Series Baseball 2K1](MK-51055/) | MK-51055 |
 | [World Series Baseball 2K2](MK-51152/) | MK-51152 |
 | [Worms Armageddon](T-40601N/) | T-40601N |

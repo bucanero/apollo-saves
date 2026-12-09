@@ -15,3 +15,6 @@ MUSIC_12.zip=(SAMBAV2K.D12) Track 12 Samba de Amigo ver. 2000
 MUSIC_13.zip=(SAMBAV2K.D13) Track 13 Samba de Amigo ver. 2000
 MUSIC_14.zip=(SAMBAV2K.D14) Track 14 Samba de Amigo ver. 2000
 MUSIC_15.zip=(SAMBAV2K.D15) Track 15 Samba de Amigo ver. 2000
+00000211.zip=(SAMBAV2K.SYS) story 5-2
+00001906.zip=(SAMBAV2K.SYS) samba mmmmmmm
+00002887.zip=(SAMBAV2K.SYS) angelo falta 3 pra zera

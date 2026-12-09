@@ -21,3 +21,7 @@ permalink: DC/T-36805N/
 | ![Sword of the Berserk - Guts' Rage](icon0.png) | [v78570.zip](v78570.zip){: .btn .btn-purple } | `BERSERK_DATA` | OPENING ALL PRIZE BOX |
 | ![Sword of the Berserk - Guts' Rage](icon0.png) | [00000933.zip](00000933.zip){: .btn .btn-purple } | `BERSERK_DATA` | Everything unlocked. Missing a couple pictures, just play the bosses in battle mode to get em'. Japanese subtitles unlocked. All these things unlocked by hacking(don't ask how!) |
 | ![Sword of the Berserk - Guts' Rage](icon0.png) | [berserk.zip](berserk.zip){: .btn .btn-purple } | `BERSERK_DATA` | Perfect Save! Everything Unlocked! |
+| ![Sword of the Berserk - Guts' Rage](icon0.png) | [00000002.zip](00000002.zip){: .btn .btn-purple } | `BERSERK_DATA` | aucune description |
+| ![Sword of the Berserk - Guts' Rage](icon0.png) | [00002012.zip](00002012.zip){: .btn .btn-purple } | `BERSERK_DATA` | Aaaaaaeeeeeeee Ta na final ass:SubZero Aaaaaaeeeeeeee |
+| ![Sword of the Berserk - Guts' Rage](icon0.png) | [00002818.zip](00002818.zip){: .btn .btn-purple } | `BERSERK_DATA` | Game finished 6 times. All secret modes unlocked. 90% CG. [Rolly - www.sega.prv.pl] |
+| ![Sword of the Berserk - Guts' Rage](icon0.png) | [00003166.zip](00003166.zip){: .btn .btn-purple } | `BERSERK_DATA` | Bastante coisa aberta. Por Sn<L!NK>BR |

@@ -18,3 +18,4 @@ permalink: DC/T-17702N/
 | ![Speed Devils](icon0.png) | [v28307.zip](v28307.zip){: .btn .btn-purple } | `SPEEDDEV.DAT` | All classes, more than 2,000,000, and the mystery car unlocked. |
 | ![Speed Devils](icon0.png) | [v24161.zip](v24161.zip){: .btn .btn-purple } | `SPEEDDEV.DAT` | its about having it all. |
 | ![Speed Devils](icon0.png) | [00000490.zip](00000490.zip){: .btn .btn-purple } | `SPEEDDEV.DAT` | Speed Devils Data File with all four classes open, all cars except Mystere purchased, level #2 acceleration, speed, brakes, nitro, armor, and radar jammer, most trophies and banners won, minimum of $500,000 cash per class. |
+| ![Speed Devils](icon0.png) | [00000253.zip](00000253.zip){: .btn .btn-purple } | `SPEEDDEV.DAT` | Toutes les courses et toutes les voitures (ainsi que Driver X) |

@@ -28,3 +28,8 @@ permalink: DC/T-40212N/
 | ![Soldier of Fortune](icon0.png) | [v32174.zip](v32174.zip){: .btn .btn-purple } | `SFORTUNE.000` | I got to the Tokyo level, and cannot get any further, let me know if you anyone gets past it or has trouble downloading. |
 | ![Soldier of Fortune](icon0.png) | [v50094.zip](v50094.zip){: .btn .btn-purple } | `SFORTUNE.DAT` | This is the best save you'll get for this game on last boss with very great weapons. |
 | ![Soldier of Fortune](icon0.png) | [v53207.zip](v53207.zip){: .btn .btn-purple } | `SFORTUNE.000` | last mission easy level |
+| ![Soldier of Fortune](icon0.png) | [00000030.zip](00000030.zip){: .btn .btn-purple } | `SFORTUNE.000` | THE END. Completed game save. |
+| ![Soldier of Fortune](icon0.png) | [00001036.zip](00001036.zip){: .btn .btn-purple } | `SFORTUNE.000` | new game vmu |
+| ![Soldier of Fortune](icon0.png) | [00001585.zip](00001585.zip){: .btn .btn-purple } | `SFORTUNE.000` | START DISC 2. |
+| ![Soldier of Fortune](icon0.png) | [00001676.zip](00001676.zip){: .btn .btn-purple } | `SFORTUNE.000` | Gemani 4-1 (2cd) |
+| ![Soldier of Fortune](icon0.png) | [00002967.zip](00002967.zip){: .btn .btn-purple } | `SFORTUNE.000` | Soldier of Fortune save |

@@ -17,3 +17,4 @@ permalink: DC/T-10003N/
 | ![Evil Dead - Hail to the King](icon0.png) | [v47853.zip](v47853.zip){: .btn .btn-purple } | `EVILDEAD.000` | Hell Billy Shack little ammo, no fuel. Granny is defeated. 1 sm. health, 1 lg. health. |
 | ![Evil Dead - Hail to the King](icon0.png) | [v9578.zip](v9578.zip){: .btn .btn-purple } | `EVILDEAD.001` | Just before the last boss. Lots of health and ammo. Good luck, its a hard fight! |
 | ![Evil Dead - Hail to the King](icon0.png) | [v41854.zip](v41854.zip){: .btn .btn-purple } | `EVILDEAD.000` | LEAVING MINE AREA (23 BLOCKS)-Ash's status is 2/3 to 3/4 full health, has handgun fully loaded, boomstick fully loaded, and chainsaw at 3/4 full. Items held and stored in chest are as follows: 3 lg. health, 2 sm. health, saugage links, 26 handg |
+| ![Evil Dead - Hail to the King](icon0.png) | [00000009.zip](00000009.zip){: .btn .btn-purple } | `EVILDEAD.000` | 2eme partie du jeu avec pas mal d'armes! |

@@ -33,3 +33,16 @@ permalink: DC/T-1212N/
 | ![Marvel vs. Capcom 2](icon0.png) | [v1589.zip](v1589.zip){: .btn .btn-purple } | `MVLVSCP2_SYS` | USA version almost every secret character obtained@ hidden stages, about 12hrs game time and a few extra colors. |
 | ![Marvel vs. Capcom 2](icon0.png) | [v38806.zip](v38806.zip){: .btn .btn-purple } | `MVLVSCP2_SYS` | Everything is unlocked. Beat my high score. |
 | ![Marvel vs. Capcom 2](icon0.png) | [v65991.zip](v65991.zip){: .btn .btn-purple } | `MVLVSCP2_SYS` | Everything unlocked, all characters, modes, costumes, and arenas. and some of my high scores. |
+| ![Marvel vs. Capcom 2](icon0.png) | [00000150.zip](00000150.zip){: .btn .btn-purple } | `MVLVSCP2_SYS` | tous les persos dÃ©bloquÃ©s! |
+| ![Marvel vs. Capcom 2](icon0.png) | [00000384.zip](00000384.zip){: .btn .btn-purple } | `MVLVSCP2_SYS` | all caracters and stages unlocked               by:BrazilBoy |
+| ![Marvel vs. Capcom 2](icon0.png) | [00000522.zip](00000522.zip){: .btn .btn-purple } | `MVLVSCP2_SYS` | absolument tout est debloquer (nouveaux perso,nouveaux stages,nouvelles tenues)!!!!! all unlock(caracters,clothes,stages) @+ by ramza |
+| ![Marvel vs. Capcom 2](icon0.png) | [00001088.zip](00001088.zip){: .btn .btn-purple } | `MVLVSCP2_SYS` | U.S.) EVERYTHING UNLOCKED |
+| ![Marvel vs. Capcom 2](icon0.png) | [00001395.zip](00001395.zip){: .btn .btn-purple } | `MVLVSCP2_SYS` | Aucune description |
+| ![Marvel vs. Capcom 2](icon0.png) | [00001659.zip](00001659.zip){: .btn .btn-purple } | `MVLVSCP2_SYS` | Marvel vs Capcom 2,todos os personagens mas falta as cores...Zetinho Br...13.01.2005. |
+| ![Marvel vs. Capcom 2](icon0.png) | [00001697.zip](00001697.zip){: .btn .btn-purple } | `MVLVSCP2_SYS` | Tudo aberto ate ropas novas COMPLETO |
+| ![Marvel vs. Capcom 2](icon0.png) | [00001728.zip](00001728.zip){: .btn .btn-purple } | `MVLVSCP2_SYS` | SOME CHAR UNLOCK |
+| ![Marvel vs. Capcom 2](icon0.png) | [00002134.zip](00002134.zip){: .btn .btn-purple } | `MVLVSCP2_SYS` | Complete game. Beat my 1st record!!Tudo completo. BY VoN-BR. |
+| ![Marvel vs. Capcom 2](icon0.png) | [00002612.zip](00002612.zip){: .btn .btn-purple } | `MVLVSCP2_SYS` | my save file with my highest score |
+| ![Marvel vs. Capcom 2](icon0.png) | [00002635.zip](00002635.zip){: .btn .btn-purple } | `MVLVSCP2_SYS` | Otana Save MvsC2 System |
+| ![Marvel vs. Capcom 2](icon0.png) | [00002767.zip](00002767.zip){: .btn .btn-purple } | `MVLVSCP2_SYS` | ALL CHARACTERS |
+| ![Marvel vs. Capcom 2](icon0.png) | [00003076.zip](00003076.zip){: .btn .btn-purple } | `MVLVSCP2_SYS` | quase completo by Ryu+evo+ |

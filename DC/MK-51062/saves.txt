@@ -40,3 +40,5 @@ v5198.zip=(SEGA_NFL_2K1) Upgraded Miami Dolphine with E. James #34 and a whole l
 v72862.zip=(SEGA_NFL_2K1) This save is for Bucs fans: after a perfect season and superbowl win.  Try to keep the drive going with this second franchise year.
 v60648.zip=(SEGA_NFL_2K1) Custom team, Sin City Devils.
 v17909.zip=(SEGA_NFL_2K1) This is a created team of my high school team the Richland Northeast Cavs in Columbia, SC. Enjoy the save and Go Richland Northeast Cavs!
+00001440.zip=(SEGA_NFL_2K1) NFL 2K1 Save with team PSD WARHAWKS! QB is maxed out evev @ 77 rating...enjoy.
+00001469.zip=(SEGA_NFL_2K1) Carolina Panthers 2K4/2K5 season roster additions including: Julius Peppers DE Dan Morgan  LB Mike Rucker DE John Kasay K Jake Delhomme QB Deshaun Foster RB Steven Davis RB Steve Smith WR Baker  WR Ricky Proehl WR and other trades to the carolina roster from exsisting rosters in 2K1 to bring the team as close as possible to 2K4/2K5 roster.

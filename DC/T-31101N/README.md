@@ -19,3 +19,4 @@ permalink: DC/T-31101N/
 | ![Psychic Force 2012](icon0.png) | [v10468.zip](v10468.zip){: .btn .btn-purple } | `PSYCHIC_2012` | OPENING SECRET MODE & CHARACTER |
 | ![Psychic Force 2012](icon0.png) | [00000035.zip](00000035.zip){: .btn .btn-purple } | `PSYCHIC_2012` | Wong opened |
 | ![Psychic Force 2012](icon0.png) | [P2012.zip](P2012.zip){: .btn .btn-purple } | `PSYCHIC_2012` | Perfect Save! All Secret Open! |
+| ![Psychic Force 2012](icon0.png) | [00001101.zip](00001101.zip){: .btn .btn-purple } | `PSYCHIC_2012` | All Characters Unlocked |

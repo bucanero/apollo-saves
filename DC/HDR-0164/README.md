@@ -21,3 +21,8 @@ permalink: DC/HDR-0164/
 | ![Shenmue II](icon0.png) | [SM2JPMAX.zip](SM2JPMAX.zip){: .btn .btn-purple } | `SHENMUE2_002` | 1st save from game start! money & skill max |
 | ![Shenmue II](icon0.png) | [shen2las.zip](shen2las.zip){: .btn .btn-purple } | `SHENMUE2_002` | Last save, you'll clear the game within 5 minutes |
 | ![Shenmue II](icon0.png) | [shenbad.zip](shenbad.zip){: .btn .btn-purple } | `SHENMUE2_003` | Shenmue2 Bad Ending |
+| ![Shenmue II](icon0.png) | [00000924.zip](00000924.zip){: .btn .btn-purple } | `SHENMUE2_003` | Start disc 4. JAP |
+| ![Shenmue II](icon0.png) | [00001664.zip](00001664.zip){: .btn .btn-purple } | `SHENMUE2_001` | With this save, you'll be able to explore the beta version of Aberdeen on the Japanese version. Note: Unlike with the European save, you won't be able to continue play after 11 PM. Mod By: LanDC (Shenmuedojo.net) |
+| ![Shenmue II](icon0.png) | [00001665.zip](00001665.zip){: .btn .btn-purple } | `SHENMUE2_002` | With this modded save, you'll be privileged to stay awake all night long and see the sunrise. The current progress of this save is during Ryo's search for the South Carmain Qr. Mod By: LanDC (Shenmuedojo.net) |
+| ![Shenmue II](icon0.png) | [00001784.zip](00001784.zip){: .btn .btn-purple } | `SHENMUE2_001` | This special save will allow you access to the other side of the Golden Qr. (Note: Ryo also still carries his bag in this save, though he can't normally carry it in the Golden Qr.) |
+| ![Shenmue II](icon0.png) | [00001818.zip](00001818.zip){: .btn .btn-purple } | `SHENMUE2_003` | A modified save that begins disc 2 with Ryo still wearing his bag. Mod By: LanDC (Shenmuedojo.net) |

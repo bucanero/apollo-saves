@@ -29,3 +29,5 @@ permalink: DC/T-40204N/
 | ![Ultimate Fighting Championship](icon0.png) | [v91240.zip](v91240.zip){: .btn .btn-purple } | `ULTIMATE.SYS` | All fighters with silver belts and unlocked Card Girl fighter |
 | ![Ultimate Fighting Championship](icon0.png) | [v53483.zip](v53483.zip){: .btn .btn-purple } | `ULTIMATE.EDT` | Unlocked Card Girl, Bruce Buffer and john Mcarthy. Everybody has silver belt. A few created fighters maxed out |
 | ![Ultimate Fighting Championship](icon0.png) | [v22247.zip](v22247.zip){: .btn .btn-purple } | `ULTIMATE.SYS` | 4 people with the silver belts and a couple of the fightig styles open. |
+| ![Ultimate Fighting Championship](icon0.png) | [00000685.zip](00000685.zip){: .btn .btn-purple } | `ULTIMATE.SYS` | All belts. |
+| ![Ultimate Fighting Championship](icon0.png) | [00000686.zip](00000686.zip){: .btn .btn-purple } | `ULTIMATE.EDT` | Edit characters. |

@@ -23,3 +23,4 @@ permalink: DC/T-8103N/
 | ![WWF Attitude](icon0.png) | [v7985.zip](v7985.zip){: .btn .btn-purple } | `WWFATUDE.WUS` | The is file has alot of superstars that are in the WWF right now! This file includes Tazz, Benoit, Kurt Angle and the Dudley Boys, Jericho, and even has soon to be WWF star Raven who is expected to be in the WWF by summer end. |
 | ![WWF Attitude](icon0.png) | [v43953.zip](v43953.zip){: .btn .btn-purple } | `WWFATUDE.WNB` | This file is a must!! It has cool wrestlers that I made up plus the Dudleys Boys, Kurt Angle and scott stiener!!!! |
 | ![WWF Attitude](icon0.png) | [00000855.zip](00000855.zip){: .btn .btn-purple } | `WWFATUDE.OPN` | Finished Career Everything Unlocked! Perfect Save. |
+| ![WWF Attitude](icon0.png) | [00000262.zip](00000262.zip){: .btn .btn-purple } | `WWFATUDE.CA1` | Quelque part dans le mode "career" |

@@ -17,3 +17,5 @@ v93461.zip=(ULTIMATE.SYS) Almost all the players except one, and everyone has a 
 v91240.zip=(ULTIMATE.SYS) All fighters with silver belts and unlocked Card Girl fighter
 v53483.zip=(ULTIMATE.EDT) Unlocked Card Girl, Bruce Buffer and john Mcarthy. Everybody has silver belt. A few created fighters maxed out
 v22247.zip=(ULTIMATE.SYS) 4 people with the silver belts and a couple of the fightig styles open.
+00000685.zip=(ULTIMATE.SYS) All belts.
+00000686.zip=(ULTIMATE.EDT) Edit characters.

@@ -31,3 +31,9 @@ permalink: DC/T-40202N/
 | ![Tokyo Xtreme Racer](icon0.png) | [00000598.zip](00000598.zip){: .btn .btn-purple } | `SHUTOKOUB000` | All rivals beaten, including devils and devas. 4 cars, Civic SiR, Nissan GT-R, s2000, Porsche 911. |
 | ![Tokyo Xtreme Racer](icon0.png) | [00000015.zip](00000015.zip){: .btn .btn-purple } | `SHUTOKOUB000` | Jap Perfect Save! All Open! |
 | ![Tokyo Xtreme Racer](icon0.png) | [v49511.zip](v49511.zip){: .btn .btn-purple } | `SHUTOKOUB000` | 100% FECHADO VALEU! |
+| ![Tokyo Xtreme Racer](icon0.png) | [00000920.zip](00000920.zip){: .btn .btn-purple } | `SHUTOKOUB001` | Replay of me finally beating last driver/ car. Action-packed! Submitted on: 9/1/04by: Andrew B |
+| ![Tokyo Xtreme Racer](icon0.png) | [00002799.zip](00002799.zip){: .btn .btn-purple } | `SHUTOKOUB002` | Bonus save with Extra cars. [Rolly - www.sega.prv.pl] |
+| ![Tokyo Xtreme Racer](icon0.png) | [00003124.zip](00003124.zip){: .btn .btn-purple } | `SHUTOKOUB001` | Y33 super long wild drift smooth |
+| ![Tokyo Xtreme Racer](icon0.png) | [00000255.zip](00000255.zip){: .btn .btn-purple } | `SHUTOKOUB000` | Toutes les voitures |
+| ![Tokyo Xtreme Racer](icon0.png) | [00000681.zip](00000681.zip){: .btn .btn-purple } | `SHUTOKOUB000` | All cars unlocked. |
+| ![Tokyo Xtreme Racer](icon0.png) | [00003122.zip](00003122.zip){: .btn .btn-purple } | `SHUTOKOUB002` | patch |

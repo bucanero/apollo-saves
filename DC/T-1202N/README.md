@@ -19,3 +19,4 @@ permalink: DC/T-1202N/
 | ![Marvel vs. Capcom - Clash of Super Heroes](icon0.png) | [v55825.zip](v55825.zip){: .btn .btn-purple } | `MVLVSCAP_DAT` | OPENING ALL SECRETS |
 | ![Marvel vs. Capcom - Clash of Super Heroes](icon0.png) | [00000007.zip](00000007.zip){: .btn .btn-purple } | `MVLVSCAP_DAT` | Perfect Save. Onslaught Mode. |
 | ![Marvel vs. Capcom - Clash of Super Heroes](icon0.png) | [00000008.zip](00000008.zip){: .btn .btn-purple } | `MVLVSCAP_DAT` | JP Perfect Save! All Open! |
+| ![Marvel vs. Capcom - Clash of Super Heroes](icon0.png) | [00001087.zip](00001087.zip){: .btn .btn-purple } | `MVLVSCAP_DAT` | All hidden characters, Onslaught mode enabled |

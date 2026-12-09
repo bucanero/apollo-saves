@@ -15,3 +15,6 @@ permalink: DC/MK-51060/
 | ![Sonic Shuffle](icon0.png) | [v98575.zip](v98575.zip){: .btn .btn-purple } | `SONICSHUFFLE` | All characters unlocked. |
 | ![Sonic Shuffle](icon0.png) | [v20598.zip](v20598.zip){: .btn .btn-purple } | `SSHUFFLE.DAT` | ALL the goodies open |
 | ![Sonic Shuffle](icon0.png) | [SONICEX.zip](SONICEX.zip){: .btn .btn-purple } | `SSHUFFLE.DAT` | Sonic Shuffle Best Save |
+| ![Sonic Shuffle](icon0.png) | [00003129.zip](00003129.zip){: .btn .btn-purple } | `SSHUFFLE.DAT` | ultimate save file, all 8 characters unlocked, all plushie dolls unlocked, Soundtest and Laptop unlocked, Toy Box unlocked with all 49/49 mini-games, 30/31 mini-events |
+| ![Sonic Shuffle](icon0.png) | [00003164.zip](00003164.zip){: .btn .btn-purple } | `SSHUFFLE.DAT` | Complete Sonic Shuffle save with an edited save icon, Dreamcast logo. |
+| ![Sonic Shuffle](icon0.png) | [00003165.zip](00003165.zip){: .btn .btn-purple } | `SSHUFFLE.DAT` | Complete Sonic Shuffle save with an edited save icon, SA2 Kart. |

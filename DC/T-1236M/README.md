@@ -14,3 +14,5 @@ permalink: DC/T-1236M/
 | ![Super Street Fighter II X for Matching Service](icon0.png) | [SSF2X.zip](SSF2X.zip){: .btn .btn-purple } | `SSF2X___.SYS` | Everything unlocked, including DIP Switch Menu! |
 | ![Super Street Fighter II X for Matching Service](icon0.png) | [v70779.zip](v70779.zip){: .btn .btn-purple } | `SSF2X___.SYS` | jogue com gouki no arcade mode sobre ryu pressione start+SR+SM+SF. pronto gouki ja esta selecionavel |
 | ![Super Street Fighter II X for Matching Service](icon0.png) | [pfighter.zip](pfighter.zip){: .btn .btn-purple } | `SSF2X___.SYS` | Perfect Save! All Secret Open! |
+| ![Super Street Fighter II X for Matching Service](icon0.png) | [00000020.zip](00000020.zip){: .btn .btn-purple } | `SSF2X___.SYS` | sauvegarde jap |
+| ![Super Street Fighter II X for Matching Service](icon0.png) | [00000689.zip](00000689.zip){: .btn .btn-purple } | `SSF2X___.SYS` | All unlocked. |

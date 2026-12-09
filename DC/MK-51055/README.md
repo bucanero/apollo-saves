@@ -29,3 +29,37 @@ permalink: DC/MK-51055/
 | ![World Series Baseball 2K1](icon0.png) | [v58522.zip](v58522.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | Nice save. You control Oakland in Game 1 of the A.L.C.S. against Cleveland.  Also, many roster updates have been made up to the morning of July 31.  The orioles roster is almost the way it is now (with Will Clark still to be traded to Cards), N |
 | ![World Series Baseball 2K1](icon0.png) | [v30113.zip](v30113.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | Awesome created players, start a new season with them than trade them to your team. |
 | ![World Series Baseball 2K1](icon0.png) | [v50553.zip](v50553.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | A great season only played 1 game |
+| ![World Series Baseball 2K1](icon0.png) | [00002503.zip](00002503.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 12-21-2006. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002513.zip](00002513.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 01-03-2007. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002518.zip](00002518.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 01-10-2007. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002561.zip](00002561.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 01-18-2007. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002565.zip](00002565.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 01-28-2007. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002576.zip](00002576.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 02-08-2007. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002585.zip](00002585.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 02-13-2007. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002589.zip](00002589.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 02-24-2007. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002598.zip](00002598.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 03-15-2007. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002646.zip](00002646.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 04-03-2007. <latiasfan204@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002735.zip](00002735.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 06-29-2007. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002745.zip](00002745.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 07-20-2007. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002752.zip](00002752.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 08-03-2007. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002759.zip](00002759.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 08-25-2007. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002763.zip](00002763.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 09-16-2007. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002833.zip](00002833.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 11-04-2007. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002894.zip](00002894.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 12-23-2007. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002897.zip](00002897.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 01-01-2008. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002925.zip](00002925.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 02-14-2008. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002936.zip](00002936.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 03-03-2008. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002944.zip](00002944.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 04-01-2008. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002983.zip](00002983.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 05-16-2008. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00002997.zip](00002997.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 06-25-2008. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00003019.zip](00003019.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 07-23-2008. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00003030.zip](00003030.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 08-27-2008. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00003045.zip](00003045.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 09-29-2008. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00003074.zip](00003074.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 11-30-2008. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00003094.zip](00003094.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 12-30-2008. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00003103.zip](00003103.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 01-29-2009. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00003111.zip](00003111.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 02-28-2009. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00003119.zip](00003119.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 03-30-2009. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00003126.zip](00003126.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 04-29-2009. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00003152.zip](00003152.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 08-25-2009. <latiasfan2004@yahoo.com> |
+| ![World Series Baseball 2K1](icon0.png) | [00003157.zip](00003157.zip){: .btn .btn-purple } | `WSBB2K1__DAT` | MLB Rosters updated as of 09-18-2009. <latiasfan2004@yahoo.com> |

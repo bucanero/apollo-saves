@@ -21,3 +21,4 @@ permalink: DC/T-1217N/
 | ![Dino Crisis](icon0.png) | [v18718.zip](v18718.zip){: .btn .btn-purple } | `DINO____.001` | At the end of the game. All you have to do is to find out how are you going to scape. Try to solve this last challenge. |
 | ![Dino Crisis](icon0.png) | [DINO1.zip](DINO1.zip){: .btn .btn-purple } | `DINO____.001` | Perfect Save! All Secret Open! |
 | ![Dino Crisis](icon0.png) | [DINOCR.zip](DINOCR.zip){: .btn .btn-purple } | `DINO____.002` | Operation Wipeout unlocked. |
+| ![Dino Crisis](icon0.png) | [00000396.zip](00000396.zip){: .btn .btn-purple } | `DINO____.001` | all games |

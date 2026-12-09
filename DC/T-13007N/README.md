@@ -16,3 +16,5 @@ permalink: DC/T-13007N/
 | ![Disney-Pixar Buzz Lightyear of Star Command](icon0.png) | [v18060.zip](v18060.zip){: .btn .btn-purple } | `BUZZ2000.000` | este juego esta bacan, completo! |
 | ![Disney-Pixar Buzz Lightyear of Star Command](icon0.png) | [v30491.zip](v30491.zip){: .btn .btn-purple } | `BUZZ2000.000` | almost done with game |
 | ![Disney-Pixar Buzz Lightyear of Star Command](icon0.png) | [v65591.zip](v65591.zip){: .btn .btn-purple } | `BUZZ2000.000` | First, second, and third completed. |
+| ![Disney-Pixar Buzz Lightyear of Star Command](icon0.png) | [00000997.zip](00000997.zip){: .btn .btn-purple } | `BUZZ2000.000` | mission 1 - 11 (PAL) |
+| ![Disney-Pixar Buzz Lightyear of Star Command](icon0.png) | [00002870.zip](00002870.zip){: .btn .btn-purple } | `BUZZ2000.000` | all missions (1 - 14) unlocked |

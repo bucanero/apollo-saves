@@ -19,3 +19,5 @@ permalink: DC/T-9702N/
 | ![Hydro Thunder](icon0.png) | [v99749.zip](v99749.zip){: .btn .btn-purple } | `HYDRO___SYS.` | All boats & tracks unlocked! Only one stage to beat Castle Von Dandy. Also some of RAY&RTP's unbeatable times |
 | ![Hydro Thunder](icon0.png) | [v32436.zip](v32436.zip){: .btn .btn-purple } | `HYDRO___SYS.` | all the boats and most of the levels beat. |
 | ![Hydro Thunder](icon0.png) | [v68710.zip](v68710.zip){: .btn .btn-purple } | `HYDRO___SYS.` | All the boats, all the tracks. Enjoy! |
+| ![Hydro Thunder](icon0.png) | [00000148.zip](00000148.zip){: .btn .btn-purple } | `HYDRO___SYS.` | Tous les bateaux et toutes les courses dÃ©bloquÃ©s |
+| ![Hydro Thunder](icon0.png) | [00001861.zip](00001861.zip){: .btn .btn-purple } | `HYDRO___SYS.` | All boats and courses open. Check out my great course times. Think you can beat them??!!! |

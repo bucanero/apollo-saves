@@ -1,1 +1,2 @@
 v72205.zip=(CENTIPEDE_01) All levels and 1,028 lives.
+00001050.zip=(CENTIPEDE_01) All Levels Open

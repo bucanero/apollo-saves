@@ -19,3 +19,4 @@ permalink: DC/T-1221M/
 | ![Moero! Justice Gakuen](icon0.png) | [v37747.zip](v37747.zip){: .btn .btn-purple } | `MJUSTICE_DAY` | [Japanese]  Every character, level and ending. INCLUDING HIDEO's |
 | ![Moero! Justice Gakuen](icon0.png) | [v70669.zip](v70669.zip){: .btn .btn-purple } | `MJUSTICE_DAY` | Almost all characters unlocked (only two are missing) and all the ends unlocked in omake mode not hacked. |
 | ![Moero! Justice Gakuen](icon0.png) | [school01.zip](school01.zip){: .btn .btn-purple } | `MJUSTICE_SYS` | JP Save! All Open! |
+| ![Moero! Justice Gakuen](icon0.png) | [00001985.zip](00001985.zip){: .btn .btn-purple } | `MJUSTICE_SYS` | All secrets open |

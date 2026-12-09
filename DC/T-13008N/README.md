@@ -27,3 +27,5 @@ permalink: DC/T-13008N/
 | ![Spider-Man](icon0.png) | [v84527.zip](v84527.zip){: .btn .btn-purple } | `SPIDRMAN.DAT` | This is a fully completed gamesave for Spiderman. It took me12 1/2 hours to beat it see if you can do better than me. After loading my Spiderman file goto the stage that says "get to the bank" you'll see it when you have the game in and goto load s |
 | ![Spider-Man](icon0.png) | [v78232.zip](v78232.zip){: .btn .btn-purple } | `SPIDRMAN.DAT` | Beat on Easy, 3 costumes unlocked. Including the symbiont costume. |
 | ![Spider-Man](icon0.png) | [SPIDER01.zip](SPIDER01.zip){: .btn .btn-purple } | `SPIDRMAN.DAT` | Perfect Save! All Secret Open! |
+| ![Spider-Man](icon0.png) | [00000309.zip](00000309.zip){: .btn .btn-purple } | `SPIDRMAN.DAT` | jeu fini! |
+| ![Spider-Man](icon0.png) | [00001126.zip](00001126.zip){: .btn .btn-purple } | `SPIDRMAN.DAT` | All Unlocked |

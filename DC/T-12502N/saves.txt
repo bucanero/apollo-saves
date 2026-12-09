@@ -11,3 +11,6 @@ v62477.zip=(MDK2SAVE.SAV) I am up to the last level
 v35819.zip=(MDK2SAVE.SAV) to level 7-A
 v71379.zip=(MDK2SAVE.SAV) I've finished the game.
 00001154.zip=(MDK2SAVE.SAV) i am up to stage 4
+00000467.zip=(MDK2SAVE.SAV) varias fases
+00001089.zip=(MDK2SAVE.SAV) All Checkpoints Open
+00001565.zip=(MDK2SAVE.SAV) all stages unlocked shortymac

@@ -26,3 +26,4 @@ permalink: DC/MK-51096/
 | ![Sega Marine Fishing](icon0.png) | [v52833.zip](v52833.zip){: .btn .btn-purple } | `MARINE_F.SYS` | 200 plus items with the dog unlocked. |
 | ![Sega Marine Fishing](icon0.png) | [v21653.zip](v21653.zip){: .btn .btn-purple } | `MARINE_F.SYS` | 156 items |
 | ![Sega Marine Fishing](icon0.png) | [v69853.zip](v69853.zip){: .btn .btn-purple } | `MARINE_F.SYS` | 50+ items 2 new stages beggining aquarium |
+| ![Sega Marine Fishing](icon0.png) | [00002240.zip](00002240.zip){: .btn .btn-purple } | `MARINE_F.SYS` | mnogo veshey |

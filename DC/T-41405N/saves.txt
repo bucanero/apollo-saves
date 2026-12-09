@@ -2,3 +2,5 @@ v65650.zip=(PRINCELV.OPT) Mire socio, este juego es arto malo pero mirandolo con
 v18551.zip=(PRINCELV.SYS) rus. version file. you start before the harbor boss with incredible items & wrapons.
 v45406.zip=(PRINCELV.SYS) Last boss with a good amount of health.
 v4808.zip=(PRINCELV.SYS) The final battle with nearly full health and several good weapons. The fire sword seems to work best.
+00002080.zip=(PRINCELV.OPT) done
+00002081.zip=(PRINCELV.SYS) done

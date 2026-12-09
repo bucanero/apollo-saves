@@ -17,3 +17,4 @@ permalink: DC/T-17719N/
 | ![Disney's Donald Duck - Goin' Quackers](icon0.png) | [v2502.zip](v2502.zip){: .btn .btn-purple } | `DONALD_Q.JDW` | 100% Complete, all costumes, everything. |
 | ![Disney's Donald Duck - Goin' Quackers](icon0.png) | [v48835.zip](v48835.zip){: .btn .btn-purple } | `DONALD_Q.HEN` | 100% complete with all costumes. nothing is hacked, it's such an easy game anyway. special thanx to my wife for sharing the passion with me on this game. thanx, Xinyi:) |
 | ![Disney's Donald Duck - Goin' Quackers](icon0.png) | [v39306.zip](v39306.zip){: .btn .btn-purple } | `DONALD_Q.DAN` | 100% Complete (Last Outfit Not Unlocked) |
+| ![Disney's Donald Duck - Goin' Quackers](icon0.png) | [00001992.zip](00001992.zip){: .btn .btn-purple } | `DONALD_Q.SEX` | Game 100% Completo!! by AndyLee-X |

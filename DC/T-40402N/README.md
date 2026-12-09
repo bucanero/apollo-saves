@@ -23,3 +23,6 @@ permalink: DC/T-40402N/
 | ![Tom Clancy's Rainbow Six - Rogue Spear + Mission Pack - Urban Operations](icon0.png) | [v43123.zip](v43123.zip){: .btn .btn-purple } | `ROGUE_SP.CM2` | Aztec Palace : ALL OPERATIVES |
 | ![Tom Clancy's Rainbow Six - Rogue Spear + Mission Pack - Urban Operations](icon0.png) | [v32645.zip](v32645.zip){: .btn .btn-purple } | `ROGUE_SP.CM2` | high level. all characters still alive |
 | ![Tom Clancy's Rainbow Six - Rogue Spear + Mission Pack - Urban Operations](icon0.png) | [v38922.zip](v38922.zip){: .btn .btn-purple } | `ROGUE_SP.CM2` | Mission 4 |
+| ![Tom Clancy's Rainbow Six - Rogue Spear + Mission Pack - Urban Operations](icon0.png) | [00001104.zip](00001104.zip){: .btn .btn-purple } | `ROGUE_SP.CM2` | All Missions Including Urban Ops Completed |
+| ![Tom Clancy's Rainbow Six - Rogue Spear + Mission Pack - Urban Operations](icon0.png) | [00001275.zip](00001275.zip){: .btn .btn-purple } | `ROGUE_SP.CM2` | all unlocked |
+| ![Tom Clancy's Rainbow Six - Rogue Spear + Mission Pack - Urban Operations](icon0.png) | [00001671.zip](00001671.zip){: .btn .btn-purple } | `ROGUE_SP.CM2` | rock roll o leandro de oliveira e o cara hevy metal |

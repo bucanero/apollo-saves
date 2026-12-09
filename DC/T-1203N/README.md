@@ -26,3 +26,7 @@ permalink: DC/T-1203N/
 | ![Street Fighter Alpha 3](icon0.png) | [v77348.zip](v77348.zip){: .btn .btn-purple } | `SFALPHA3.SYS` | SECRET CHARACTERS IN LEVEL 32 + SUPER BISON (HOLD START IN M.BISON & ANY BOTTON). |
 | ![Street Fighter Alpha 3](icon0.png) | [v56085.zip](v56085.zip){: .btn .btn-purple } | `SFALPHA3.WTR` | Strong characters and a gold. Evil Ryu too! |
 | ![Street Fighter Alpha 3](icon0.png) | [v27946.zip](v27946.zip){: .btn .btn-purple } | `SFALPHA3.SYS` | This Save have a ken ism lv32 with 6GDand Ryu ism lv31 with 3GD |
+| ![Street Fighter Alpha 3](icon0.png) | [00000683.zip](00000683.zip){: .btn .btn-purple } | `SFALPHA3.SYS` | All unlocked. |
+| ![Street Fighter Alpha 3](icon0.png) | [00000684.zip](00000684.zip){: .btn .btn-purple } | `SFALPHA3.WTR` | World tour save. |
+| ![Street Fighter Alpha 3](icon0.png) | [00002629.zip](00002629.zip){: .btn .btn-purple } | `SFALPHA3.SYS` | Otana Save SFA3 System |
+| ![Street Fighter Alpha 3](icon0.png) | [00002632.zip](00002632.zip){: .btn .btn-purple } | `SFALPHA3.WTR` | Otana Save SFA3 World Tour |

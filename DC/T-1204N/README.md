@@ -42,3 +42,32 @@ permalink: DC/T-1204N/
 | ![Resident Evil - Code - Veronica](icon0.png) | [v81176.zip](v81176.zip){: .btn .btn-purple } | `RE_CV000.SYS` | PERFECT BATTLE MODE |
 | ![Resident Evil - Code - Veronica](icon0.png) | [00000886.zip](00000886.zip){: .btn .btn-purple } | `RE_CV000.001` | End of the game. When you get to Alexia, hold UP when close to her and hit her SIX times with the G.Launcher, she'll die, I guarentee! |
 | ![Resident Evil - Code - Veronica](icon0.png) | [v12022.zip](v12022.zip){: .btn .btn-purple } | `RE_CV000.SYS` | Save for start of game. You have special gun and infinite ammo. |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00000245.zip](00000245.zip){: .btn .btn-purple } | `RE_CV001.SYS` | Au dÃ©but du jeu avec tous les objets dans la malle ainsi que toutes les armes avec munitions infinies et des herbes qu'on peut utiliser Ã  l'infini |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00000457.zip](00000457.zip){: .btn .btn-purple } | `RE_CV000.001` | RE_CV/CLAIRE/N/DISC2 Starting |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00000487.zip](00000487.zip){: .btn .btn-purple } | `RE_CV000.001` | :-(aaaaa |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00000806.zip](00000806.zip){: .btn .btn-purple } | `RE_CV000.SYS` | Aucune description |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00001451.zip](00001451.zip){: .btn .btn-purple } | `RE_CV000.006` | start disc 2 |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00001551.zip](00001551.zip){: .btn .btn-purple } | `RE_CV001.015` | UK VERSION : disc1/ beginning/palace >allweapons,items & herbs - unlimited ammo |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00001559.zip](00001559.zip){: .btn .btn-purple } | `RE_CV005.001` | GERMAN VERSION.START DISC 1 WITH MAGNUM+255 CARTRIGDE |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00001560.zip](00001560.zip){: .btn .btn-purple } | `RE_CV005.001` | GERMAN VERSION.START DISC 2 WITH ROCKETLAUNCHER+MANY ITEMS. |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00001722.zip](00001722.zip){: .btn .btn-purple } | `RE_CV000.001` | BEGINING |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00001726.zip](00001726.zip){: .btn .btn-purple } | `RE_CV000.004` | 2cd |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00001727.zip](00001727.zip){: .btn .btn-purple } | `RE_CV000.006` | near end |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00001740.zip](00001740.zip){: .btn .btn-purple } | `RE_CV000.001` | Meu game ja na entrada do DISCO 2 com minha arma favorita MAGNUN com 999 balas |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00001928.zip](00001928.zip){: .btn .btn-purple } | `RE_CV000.SYS` | Battlemode unlocked    all A classes     secret gun in battlemode unlocked              Zaptos. |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00002004.zip](00002004.zip){: .btn .btn-purple } | `RE_CV000.002` | comeco disco 2 |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00002048.zip](00002048.zip){: .btn .btn-purple } | `RE_CV000.001` | NAXEP.p |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00002157.zip](00002157.zip){: .btn .btn-purple } | `RE_CV000.005` | after the"lion head"riddle,a Chris game |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00002158.zip](00002158.zip){: .btn .btn-purple } | `RE_CV000.006` | norm seiv s ku4ei orujiya,pered bitvoiKler s super mutantom |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00002159.zip](00002159.zip){: .btn .btn-purple } | `RE_CV000.004` | toje norm seiv(poslel'va opyat je) |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00002167.zip](00002167.zip){: .btn .btn-purple } | `RE_CV000.003` | reslkajklfjkla;f ;lh;ahklha;kljhk;l |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00002226.zip](00002226.zip){: .btn .btn-purple } | `RE_CV000.003` | No description |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00002230.zip](00002230.zip){: .btn .btn-purple } | `RE_CV000.001` | No description |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00002317.zip](00002317.zip){: .btn .btn-purple } | `RE_CV000.006` | scsc |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00002367.zip](00002367.zip){: .btn .btn-purple } | `RE_CV002.001` | somaken saves |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00002450.zip](00002450.zip){: .btn .btn-purple } | `RE_CV001.SYS` | UK VERSION : battlemode unlockedgrenade+linear launcher;infin.ammo |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00002451.zip](00002451.zip){: .btn .btn-purple } | `RE_CV001.001` | UK VERSION . start disc2;linear launcher,much ammo,many items |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00002453.zip](00002453.zip){: .btn .btn-purple } | `RE_CV001.002` | UK VERSION: disc 2/ Chris at the end: grenade launcher/ infinite ammo/ tons of items. |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00002885.zip](00002885.zip){: .btn .btn-purple } | `RE_CV000.001` | angelo fim do disco 1 |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00002886.zip](00002886.zip){: .btn .btn-purple } | `RE_CV000.002` | angelo comeco do cris disc 2 |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00002947.zip](00002947.zip){: .btn .btn-purple } | `RE_CV004.001` | RE_CV004.001 |

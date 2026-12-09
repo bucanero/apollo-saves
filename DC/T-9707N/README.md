@@ -32,3 +32,9 @@ permalink: DC/T-9707N/
 | ![San Francisco Rush 2049](icon0.png) | [v45179.zip](v45179.zip){: .btn .btn-purple } | `RUSH2049.P00` | I have all tracks, all upgrades, and 2 extra cars. |
 | ![San Francisco Rush 2049](icon0.png) | [v81920.zip](v81920.zip){: .btn .btn-purple } | `RUSH2049.P01` | four stunt tracks and alot of other stuff... |
 | ![San Francisco Rush 2049](icon0.png) | [v85962.zip](v85962.zip){: .btn .btn-purple } | `RUSH2049.P00` | Oasis open in stunt |
+| ![San Francisco Rush 2049](icon0.png) | [00000235.zip](00000235.zip){: .btn .btn-purple } | `RUSH2049.P00` | killer save diegolivo |
+| ![San Francisco Rush 2049](icon0.png) | [00001113.zip](00001113.zip){: .btn .btn-purple } | `RUSH2049.P00` | All Unlocked! Extra Cars, Tracks, Ect. |
+| ![San Francisco Rush 2049](icon0.png) | [00001192.zip](00001192.zip){: .btn .btn-purple } | `RUSH2049.2F1` | DcD.JaPa.Br _______________________VC PODE ME DESAFIAAGORA!!! _______________________SE QUEBRAR MANDE PARA sharkbr@sw.isao.net OU PONHA AQUI BLZ? |
+| ![San Francisco Rush 2049](icon0.png) | [00001564.zip](00001564.zip){: .btn .btn-purple } | `RUSH2049.2F3` | Record: 4;05.973 in Haight Track. By Juliano (DcD.Saturn) www.segaparks.cjb.net |
+| ![San Francisco Rush 2049](icon0.png) | [00001974.zip](00001974.zip){: .btn .btn-purple } | `RUSH2049.P00` | 80% |
+| ![San Francisco Rush 2049](icon0.png) | [00002494.zip](00002494.zip){: .btn .btn-purple } | `RUSH2049.P01` | my name is vova(Dj DEVIL) i am the bes in rush.my telefon namber 80977694184 coll my if you think win!!!ha haha!!??ukrain |

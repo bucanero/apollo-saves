@@ -33,3 +33,15 @@ permalink: DC/MK-51035/
 | ![Crazy Taxi](icon0.png) | [c_taxi1.zip](c_taxi1.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | Perfect Save! All Secret Unlocked! |
 | ![Crazy Taxi](icon0.png) | [CRAZYT.zip](CRAZYT.zip){: .btn .btn-purple } | `ICONDATA_VMS` | Crazy Taxi VMU icon. |
 | ![Crazy Taxi](icon0.png) | [v99089.zip](v99089.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | limp bizkit unlocked. |
+| ![Crazy Taxi](icon0.png) | [00003087.zip](00003087.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | No description |
+| ![Crazy Taxi](icon0.png) | [00000004.zip](00000004.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | tout est debloquer |
+| ![Crazy Taxi](icon0.png) | [00000018.zip](00000018.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | sauvegarde parfaite (scullder) |
+| ![Crazy Taxi](icon0.png) | [00000142.zip](00000142.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | tout le mode "crazy box" complÃ©tÃ© y compris les Special Stages. Nouveau vehicule disponible |
+| ![Crazy Taxi](icon0.png) | [00000314.zip](00000314.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | Aucune description |
+| ![Crazy Taxi](icon0.png) | [00000935.zip](00000935.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | Aucune description |
+| ![Crazy Taxi](icon0.png) | [00001680.zip](00001680.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | Complete game of the CT. crazy box with Crazy Records(DNL). By $w_DanielCast |
+| ![Crazy Taxi](icon0.png) | [00001773.zip](00001773.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | CrazyBox Complete.Good scores. By.rafraf www.konsolenportal.de |
+| ![Crazy Taxi](icon0.png) | [00002078.zip](00002078.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | done |
+| ![Crazy Taxi](icon0.png) | [00002491.zip](00002491.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | Completed game (all stuffs unlocked). By SiZiOUS (http://sbibuilder.dc-france.com/) |
+| ![Crazy Taxi](icon0.png) | [00002525.zip](00002525.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | Most crazybox complete.EEM |
+| ![Crazy Taxi](icon0.png) | [00002969.zip](00002969.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | Crazy Taxi save |

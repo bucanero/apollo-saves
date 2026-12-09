@@ -37,3 +37,19 @@ permalink: DC/T-9710N/
 | ![Gauntlet Legends](icon0.png) | [v61508.zip](v61508.zip){: .btn .btn-purple } | `GAUNTLET.001` | Somewhat advanced game file. Exact status unknown however it does start or leave you off in the blue realm. A good mystery save for those interested. |
 | ![Gauntlet Legends](icon0.png) | [v22810.zip](v22810.zip){: .btn .btn-purple } | `GAUNTLET.002` | Reasonably advanced Blue Knight @level 60. Skorn's Alter is left to complete. 83     Health3000+  Gold700+   Armor and Strength500+   Speed |
 | ![Gauntlet Legends](icon0.png) | [v58132.zip](v58132.zip){: .btn .btn-purple } | `GAUNTLET.001` | Blue Wizard with all stats maxed out, Level 71, Has beaten game, all rune stones and oblisques have been found, also has the upgraded staff and flying dragon! |
+| ![Gauntlet Legends](icon0.png) | [00000014.zip](00000014.zip){: .btn .btn-purple } | `GAUNTLET.001` | tous les niveaux sont dÃ©vÃ©rouilles avec le guerrier il ne reste que le dernier stage a finir bon jeu ciao gagoune |
+| ![Gauntlet Legends](icon0.png) | [00002437.zip](00002437.zip){: .btn .btn-purple } | `GAUNTLET.002` | Mago lvl 80 e nem sei quanto huahuahahu por Sn<L!NK> |
+| ![Gauntlet Legends](icon0.png) | [00002438.zip](00002438.zip){: .btn .btn-purple } | `GAUNTLET.005` | Arqueira lvl 50 e alguma coisa por IVY-Br |
+| ![Gauntlet Legends](icon0.png) | [00002524.zip](00002524.zip){: .btn .btn-purple } | `GAUNTLET.001` | High level character.  EEM |
+| ![Gauntlet Legends](icon0.png) | [00002667.zip](00002667.zip){: .btn .btn-purple } | `GAUNTLET.002` | Meu mago vermelho lvl 86 Por Sn<L!NK>BR |
+| ![Gauntlet Legends](icon0.png) | [00002668.zip](00002668.zip){: .btn .btn-purple } | `GAUNTLET.004` | Guerreiro do Henrique, no lvl 21. Por Sn<L!NK>BR |
+| ![Gauntlet Legends](icon0.png) | [00002669.zip](00002669.zip){: .btn .btn-purple } | `GAUNTLET.007` | Arqueira da Ivy no lvl 66. Por Sn<L!NK>BR |
+| ![Gauntlet Legends](icon0.png) | [00002670.zip](00002670.zip){: .btn .btn-purple } | `GAUNTLET.001` | Meu  bobo da corte no lvl 40 e poucos. Por Sn<L!NK>BR |
+| ![Gauntlet Legends](icon0.png) | [00002671.zip](00002671.zip){: .btn .btn-purple } | `GAUNTLET.001` | Maga da Ivy no lvl 30 e poucos. Por Sn<L!NK>BR |
+| ![Gauntlet Legends](icon0.png) | [00002672.zip](00002672.zip){: .btn .btn-purple } | `GAUNTLET.002` | Arqueira do Sn<BL!NK> no lvl 50 e poucos. Por Sn<L!NK>BR |
+| ![Gauntlet Legends](icon0.png) | [00002917.zip](00002917.zip){: .btn .btn-purple } | `GAUNTLET.001` | Meu Anao nem lembro o lvl lol Sn<L!NK>BR |
+| ![Gauntlet Legends](icon0.png) | [00002918.zip](00002918.zip){: .btn .btn-purple } | `GAUNTLET.002` | Meu mago lvl 94 Por Sn<L!NK> |
+| ![Gauntlet Legends](icon0.png) | [00002919.zip](00002919.zip){: .btn .btn-purple } | `GAUNTLET.003` | Arqueira da Debora lvl 60 Por Sn<L!NK>BR |
+| ![Gauntlet Legends](icon0.png) | [00002920.zip](00002920.zip){: .btn .btn-purple } | `GAUNTLET.006` | Trigress Personagem especial aberto usando a arqueira. lvl 1 |
+| ![Gauntlet Legends](icon0.png) | [00002921.zip](00002921.zip){: .btn .btn-purple } | `GAUNTLET.007` | Vakiria lvl 30 da Sn<IVY>BR |
+| ![Gauntlet Legends](icon0.png) | [00003007.zip](00003007.zip){: .btn .btn-purple } | `GAUNTLET.001` | Mago vermelho LVL99 Por Sn<L!NK> |

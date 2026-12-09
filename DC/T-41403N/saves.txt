@@ -3,3 +3,6 @@ v86604.zip=(SURFING1.GAM) All Beaches [10 beaches]Todas as praias Galera!!! arqu
 v57326.zip=(SURFING1.GAM) Championship surfer all beaches opened but two.
 v20426.zip=(SURFING1.SAV) good save, half of the beaches unlocked
 v47130.zip=(SURFING1.GAM) 1 level complete in arcade mode! (MUITO BOM)
+00001544.zip=(SURFING1.SAV) 6 new beaches unlocked
+00001545.zip=(SURFING1.RP4) mini-replay
+00001563.zip=(SURFING1.SAV) bonus 'arctic beach/polarman'(see gallery)+all 10 beaches

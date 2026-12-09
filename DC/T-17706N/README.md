@@ -26,3 +26,4 @@ permalink: DC/T-17706N/
 | ![Evolution - The World of Sacred Device](icon0.png) | [00000606.zip](00000606.zip){: .btn .btn-purple } | `EVO_DATA.003` | 100% complete! |
 | ![Evolution - The World of Sacred Device](icon0.png) | [00000011.zip](00000011.zip){: .btn .btn-purple } | `EVO_DATA.001` | Perfect Save! All Open! |
 | ![Evolution - The World of Sacred Device](icon0.png) | [evolujp.zip](evolujp.zip){: .btn .btn-purple } | `EVO_DATA.001` | Good save for Evolution! (Jap) |
+| ![Evolution - The World of Sacred Device](icon0.png) | [00001071.zip](00001071.zip){: .btn .btn-purple } | `EVO_DATA.001` | Has Mag, Chain, Level 44-46,& Saved A Little Before Last Boss In Case You Want To Level Up |

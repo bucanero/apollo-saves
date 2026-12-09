@@ -4,3 +4,5 @@ v15769.zip=(BUZZ2000.000) 8 fases completadas
 v18060.zip=(BUZZ2000.000) este juego esta bacan, completo!
 v30491.zip=(BUZZ2000.000) almost done with game
 v65591.zip=(BUZZ2000.000) First, second, and third completed.
+00000997.zip=(BUZZ2000.000) mission 1 - 11 (PAL)
+00002870.zip=(BUZZ2000.000) all missions (1 - 14) unlocked

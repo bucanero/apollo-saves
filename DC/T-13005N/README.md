@@ -22,3 +22,5 @@ permalink: DC/T-13005N/
 | ![Mat Hoffman's Pro BMX](icon0.png) | [v70903.zip](v70903.zip){: .btn .btn-purple } | `MHPROBMX.G24` | This save is ok. 6 persons completed and secret character. |
 | ![Mat Hoffman's Pro BMX](icon0.png) | [v21346.zip](v21346.zip){: .btn .btn-purple } | `MHPROBMX.G1T` | All but 1 cover with Matt, and just started a new one with somebody else. Have 13covers and one gold with him. |
 | ![Mat Hoffman's Pro BMX](icon0.png) | [v5914.zip](v5914.zip){: .btn .btn-purple } | `MHPROBMX.G6T` | This save is ok. I beat it with one guy ,got 3 new bikes , and the secret character. |
+| ![Mat Hoffman's Pro BMX](icon0.png) | [00001240.zip](00001240.zip){: .btn .btn-purple } | `MHPROBMX.G1T` | npougeÐ½o noÐ» uÐ³pÑ by zaero |
+| ![Mat Hoffman's Pro BMX](icon0.png) | [00002177.zip](00002177.zip){: .btn .btn-purple } | `MHPROBMX.GGP` | todos abiertos byraul |

@@ -23,3 +23,6 @@ permalink: DC/T-12502N/
 | ![MDK2](icon0.png) | [v35819.zip](v35819.zip){: .btn .btn-purple } | `MDK2SAVE.SAV` | to level 7-A |
 | ![MDK2](icon0.png) | [v71379.zip](v71379.zip){: .btn .btn-purple } | `MDK2SAVE.SAV` | I've finished the game. |
 | ![MDK2](icon0.png) | [00001154.zip](00001154.zip){: .btn .btn-purple } | `MDK2SAVE.SAV` | i am up to stage 4 |
+| ![MDK2](icon0.png) | [00000467.zip](00000467.zip){: .btn .btn-purple } | `MDK2SAVE.SAV` | varias fases |
+| ![MDK2](icon0.png) | [00001089.zip](00001089.zip){: .btn .btn-purple } | `MDK2SAVE.SAV` | All Checkpoints Open |
+| ![MDK2](icon0.png) | [00001565.zip](00001565.zip){: .btn .btn-purple } | `MDK2SAVE.SAV` | all stages unlocked shortymac |

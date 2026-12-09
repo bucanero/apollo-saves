@@ -26,3 +26,7 @@ permalink: DC/T-1213N/
 | ![Street Fighter III - 3rd Strike](icon0.png) | [v37955.zip](v37955.zip){: .btn .btn-purple } | `STF3_3RD.SYS` | ALL SECRETS OPEN & CHARACTERS. THIS FILE ONLY FOR U.S.A. |
 | ![Street Fighter III - 3rd Strike](icon0.png) | [v30505.zip](v30505.zip){: .btn .btn-purple } | `STF3_3RD.SYS` | ALL SECRETS & BEST SCORE. Extra option(L or R for next page), Secrets Fighters: GILL(Jun + Up), AKUMA EX(Start & L). New Color (Hold Start and Any Botton in your Fighters Favorite). More Animation in SF3 (Level 8 & Damage 4). |
 | ![Street Fighter III - 3rd Strike](icon0.png) | [sf33rd.zip](sf33rd.zip){: .btn .btn-purple } | `STF3_3RD.SYS` | Cool save for SF3 3rd Strike! |
+| ![Street Fighter III - 3rd Strike](icon0.png) | [00000679.zip](00000679.zip){: .btn .btn-purple } | `STF3_3RD.SYS` | GILL unlocked. |
+| ![Street Fighter III - 3rd Strike](icon0.png) | [00002005.zip](00002005.zip){: .btn .btn-purple } | `STF3_3RD.SYS` | No description |
+| ![Street Fighter III - 3rd Strike](icon0.png) | [00002165.zip](00002165.zip){: .btn .btn-purple } | `STF3_3RD.SYS` | All unlocked : GILL (boss), extra option and color wear. By ALGERIAN. |
+| ![Street Fighter III - 3rd Strike](icon0.png) | [00002630.zip](00002630.zip){: .btn .btn-purple } | `STF3_3RD.SYS` | Otana Save SF3 System |

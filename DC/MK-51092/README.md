@@ -28,3 +28,9 @@ permalink: DC/MK-51092/
 | ![Samba de Amigo](icon0.png) | [MUSIC007.zip](MUSIC007.zip){: .btn .btn-purple } | `SAMBAUS1.D07` | Track 07 Samba De Amigo |
 | ![Samba de Amigo](icon0.png) | [MUSIC008.zip](MUSIC008.zip){: .btn .btn-purple } | `SAMBAUS1.D08` | Track 08 Samba De Amigo |
 | ![Samba de Amigo](icon0.png) | [MUSIC009.zip](MUSIC009.zip){: .btn .btn-purple } | `SAMBAUS1.D09` | Track 09 Samba De Amigo |
+| ![Samba de Amigo](icon0.png) | [00000182.zip](00000182.zip){: .btn .btn-purple } | `SAMBAUS1.D13` | Aucune description |
+| ![Samba de Amigo](icon0.png) | [00000183.zip](00000183.zip){: .btn .btn-purple } | `SAMBAUS1.D12` | Aucune description |
+| ![Samba de Amigo](icon0.png) | [00000184.zip](00000184.zip){: .btn .btn-purple } | `SAMBAUS1.D11` | Aucune description |
+| ![Samba de Amigo](icon0.png) | [00000185.zip](00000185.zip){: .btn .btn-purple } | `SAMBAUS1.D10` | Aucune description |
+| ![Samba de Amigo](icon0.png) | [00000339.zip](00000339.zip){: .btn .btn-purple } | `SAMBAUS1.SYS` | High Scores&All Music Open |
+| ![Samba de Amigo](icon0.png) | [00001708.zip](00001708.zip){: .btn .btn-purple } | `SAMBAEU1.SYS` | Luth's system save, hopefully with PAL download songs? |

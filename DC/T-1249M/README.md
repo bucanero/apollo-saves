@@ -33,3 +33,13 @@ permalink: DC/T-1249M/
 | ![Capcom vs. SNK 2 - Millionaire Fighting 2001](icon0.png) | [v43895.zip](v43895.zip){: .btn .btn-purple } | `CVS.S2___SYS` | estos datos son para el juego capcom vs.snk2,todo sacado lo que hay que hacer es jugar ok! |
 | ![Capcom vs. SNK 2 - Millionaire Fighting 2001](icon0.png) | [v59287.zip](v59287.zip){: .btn .btn-purple } | `CVS.S2___SYS` | this is the first file of capcom vs. snk 2.it has all open from -characters [g.rugal&s.akuma] to special options. |
 | ![Capcom vs. SNK 2 - Millionaire Fighting 2001](icon0.png) | [v46252.zip](v46252.zip){: .btn .btn-purple } | `CVS.S2___SYS` | Tudo aberto |
+| ![Capcom vs. SNK 2 - Millionaire Fighting 2001](icon0.png) | [00000386.zip](00000386.zip){: .btn .btn-purple } | `CVS.S2___SYS` | Shin akuma and god Rugal playable.               by:BrazilBoy |
+| ![Capcom vs. SNK 2 - Millionaire Fighting 2001](icon0.png) | [00001650.zip](00001650.zip){: .btn .btn-purple } | `CVS.S2___SYS` | Shin Gouki, God Rugal e Groove Edit Mode habilitados. SEUD TRAJANO BOA VISTA - RR |
+| ![Capcom vs. SNK 2 - Millionaire Fighting 2001](icon0.png) | [00001679.zip](00001679.zip){: .btn .btn-purple } | `CVS.S2___SYS` | Good save, you need this save... it's a complete game save for Capcom Vs SNK version Jap. By $w_DanielCast |
+| ![Capcom vs. SNK 2 - Millionaire Fighting 2001](icon0.png) | [00002234.zip](00002234.zip){: .btn .btn-purple } | `CVS.S2___RD0` | Batl. |
+| ![Capcom vs. SNK 2 - Millionaire Fighting 2001](icon0.png) | [00002239.zip](00002239.zip){: .btn .btn-purple } | `CVS.S2___RD0` | batl 2 |
+| ![Capcom vs. SNK 2 - Millionaire Fighting 2001](icon0.png) | [00002242.zip](00002242.zip){: .btn .btn-purple } | `CVS.S2___RD0` | batl |
+| ![Capcom vs. SNK 2 - Millionaire Fighting 2001](icon0.png) | [00002469.zip](00002469.zip){: .btn .btn-purple } | `CVS.S2___SYS` | No description |
+| ![Capcom vs. SNK 2 - Millionaire Fighting 2001](icon0.png) | [00002627.zip](00002627.zip){: .btn .btn-purple } | `CVS.S2___SYS` | Otana Save Capcom Vs SNK 2 System |
+| ![Capcom vs. SNK 2 - Millionaire Fighting 2001](icon0.png) | [00002725.zip](00002725.zip){: .btn .btn-purple } | `CVS.S2___SYS` | tentem qubrar meu record...nao e nada impossivel.... |
+| ![Capcom vs. SNK 2 - Millionaire Fighting 2001](icon0.png) | [00002747.zip](00002747.zip){: .btn .btn-purple } | `CVS.S2___RD0` | alguns combos basicos com terry por Thales SP S2 Suelen |

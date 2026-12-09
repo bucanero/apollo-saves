@@ -27,3 +27,6 @@ permalink: DC/HDR-0131/
 | ![Samba de Amigo Ver. 2000](icon0.png) | [MUSIC_13.zip](MUSIC_13.zip){: .btn .btn-purple } | `SAMBAV2K.D13` | Track 13 Samba de Amigo ver. 2000 |
 | ![Samba de Amigo Ver. 2000](icon0.png) | [MUSIC_14.zip](MUSIC_14.zip){: .btn .btn-purple } | `SAMBAV2K.D14` | Track 14 Samba de Amigo ver. 2000 |
 | ![Samba de Amigo Ver. 2000](icon0.png) | [MUSIC_15.zip](MUSIC_15.zip){: .btn .btn-purple } | `SAMBAV2K.D15` | Track 15 Samba de Amigo ver. 2000 |
+| ![Samba de Amigo Ver. 2000](icon0.png) | [00000211.zip](00000211.zip){: .btn .btn-purple } | `SAMBAV2K.SYS` | story 5-2 |
+| ![Samba de Amigo Ver. 2000](icon0.png) | [00001906.zip](00001906.zip){: .btn .btn-purple } | `SAMBAV2K.SYS` | samba mmmmmmm |
+| ![Samba de Amigo Ver. 2000](icon0.png) | [00002887.zip](00002887.zip){: .btn .btn-purple } | `SAMBAV2K.SYS` | angelo falta 3 pra zera |

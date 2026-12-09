@@ -15,3 +15,4 @@ v67990.zip=(P_STONE2_DAT) Every single thing unlocked all three extra boards all
 v59109.zip=(P_STONE2_DAT) Everything unlocked except for one item.
 v56529.zip=(P_STONE2_DAT) All characters, all stages, and alot of items
 PSTONE2.zip=(P_STONE2_DAT) Perfect Save! All secret open!
+00000691.zip=(P_STONE2_DAT) All itens.

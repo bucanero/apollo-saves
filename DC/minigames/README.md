@@ -77,3 +77,18 @@ permalink: DC/minigames/
 | ![VMU Mini Games](icon0.png) | [PQ_NTSC.zip](PQ_NTSC.zip){: .btn .btn-purple } | `S.ARCADIA_VM` | Skies of Arcadia Pinta's Quest (NTSC). Map 100% open, level 1. |
 | ![VMU Mini Games](icon0.png) | [PQ_PAL.zip](PQ_PAL.zip){: .btn .btn-purple } | `S.ARCADIA_VM` | Skies of Arcadia Pinta's Quest (PAL). Map 20% open, level 1. |
 | ![VMU Mini Games](icon0.png) | [SOAMINI.zip](SOAMINI.zip){: .btn .btn-purple } | `S.ARCADIA_VM` | Skies of Arcadia mini game Pinta's Quest by SEGA |
+| ![VMU Mini Games](icon0.png) | [00000366.zip](00000366.zip){: .btn .btn-purple } | `VMUVPLAY__VM` | PSO VM Animation, Submitted by Andrew B |
+| ![VMU Mini Games](icon0.png) | [00002579.zip](00002579.zip){: .btn .btn-purple } | `DC_ANIM.EXE` | Computer has an error. Guy shoots computer. |
+| ![VMU Mini Games](icon0.png) | [00002580.zip](00002580.zip){: .btn .btn-purple } | `DC_ANIM.EXE` | Skaterboard kickflip 50-50 then ran into wall and gets killed. |
+| ![VMU Mini Games](icon0.png) | [00002779.zip](00002779.zip){: .btn .btn-purple } | `DC_ANIM.EXE` | VMU Animation from Sega Saturn game - Nights into Dreams. Maked by Rolly - www.sega.prv.p |
+| ![VMU Mini Games](icon0.png) | [00002782.zip](00002782.zip){: .btn .btn-purple } | `DC_ANIM.EXE` | Ulala - VMU Animation from Space Channel 5. [Rolly - www.sega.prv.pl] |
+| ![VMU Mini Games](icon0.png) | [00002812.zip](00002812.zip){: .btn .btn-purple } | `Susan` | Vmu LCD animaion - Susan Ward. [Rolly - www.sega.prv.pl] |
+| ![VMU Mini Games](icon0.png) | [00002909.zip](00002909.zip){: .btn .btn-purple } | `K_KREUK` | Vmu LCD animation - K. Kreuk from Smallville. [Rolly - www.sega.prv.pl] |
+| ![VMU Mini Games](icon0.png) | [00002809.zip](00002809.zip){: .btn .btn-purple } | `DC_ANIM.EXE` | Play the time crisis mini-game |
+| ![VMU Mini Games](icon0.png) | [00002506.zip](00002506.zip){: .btn .btn-purple } | `ASONDEKID_VM` | Kanipan VMU Game (lim. Edition VMU), Language: Japanese , lo |
+| ![VMU Mini Games](icon0.png) | [00002578.zip](00002578.zip){: .btn .btn-purple } | `VMU_ALLSTARS` | All Star have 13 games i do u do, sketch, snaky, minesweep, vision, vmu gong, Swampy, slidepuzzl, logic, 4wins, fatrain, tetris, paper, spacerinvader |
+| ![VMU Mini Games](icon0.png) | [00002821.zip](00002821.zip){: .btn .btn-purple } | `GIANT_VM` | Mini Vmu game from great Dreamcast wrestling Giant Gram. [Rolly - www.sega.prv.pl] |
+| ![VMU Mini Games](icon0.png) | [00002858.zip](00002858.zip){: .btn .btn-purple } | `PATAPIES__VM` | VMU mini game from Pata Pies. [Rolly - www.sega.prv.pl] |
+| ![VMU Mini Games](icon0.png) | [00002860.zip](00002860.zip){: .btn .btn-purple } | `ONSEN_URA_VM` | Mini VMU game from Guru Guru Onsen. [Rolly - www.sega.prv.pl] |
+| ![VMU Mini Games](icon0.png) | [00002871.zip](00002871.zip){: .btn .btn-purple } | `BASSRUSH._VM` | One of best Vmu mini game! Bass Rush Mini - is a nice fishing game, you can also upload your points to the game. [Rolly - www.sega.prv.pl] |
+| ![VMU Mini Games](icon0.png) | [00002879.zip](00002879.zip){: .btn .btn-purple } | `MARICOMP__VM` | Mini VMU game from Marionette Company. [Rolly - www.sega.prv.pl] |

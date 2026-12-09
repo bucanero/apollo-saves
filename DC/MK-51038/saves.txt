@@ -3,3 +3,6 @@ v91226.zip=(ZOMBIE_U_001) TUDO LIBERADO
 v26491.zip=(ZOMBIE_U_001) Everything unlocked
 v97447.zip=(ZOMBIE_U_001) Unlimited continues & Infinite life, as well as red blood. Change blood color & # of continues in the options mode. The infinite life is for Original Mode only.
 ZOMBIERE.zip=(ZOMBIE_U_SYS) Best Save! Everything Unlocked!
+00000302.zip=(ZOMBIE_E_BBB) code tirÃ© du site officiel!il faut mettre ce dossier avec la save ppale.
+00000303.zip=(ZOMBIE_E_CCC) autre code tirÃ© du site officiel du jeu!il faut mettre ce fichier sur le mÃªme VM que la save du jeu.
+00000304.zip=(ZOMBIE_E_DDD) encore 1 autre code!et devinez d'oÃ¹ il vient?du site officiel du jeu (lol)!je crois que celui-lÃ , C continue infini en mode original.

@@ -15,3 +15,5 @@ permalink: DC/T-8102N/
 | ![TrickStyle](icon0.png) | [v87808.zip](v87808.zip){: .btn .btn-purple } | `TRICKSTY.001` | Perfect save, everything is open and unlocked. |
 | ![TrickStyle](icon0.png) | [v38795.zip](v38795.zip){: .btn .btn-purple } | `TRICKSTY.000` | PLAY AS SEPHEROTH |
 | ![TrickStyle](icon0.png) | [00000168.zip](00000168.zip){: .btn .btn-purple } | `TRICKSTY.001` | Game completed, All boards and tricks and all tracks unlocked. |
+| ![TrickStyle](icon0.png) | [00000259.zip](00000259.zip){: .btn .btn-purple } | `TRICKSTY.002` | Toutes les planches et tous les cheats |
+| ![TrickStyle](icon0.png) | [00001384.zip](00001384.zip){: .btn .btn-purple } | `TRICKSTY.000` | Pochti vse proydeno! Inferno |

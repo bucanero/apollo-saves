@@ -3,3 +3,6 @@ v61627.zip=(SSHUFFLE.DAT) All hidden characters in VS Mode
 v98575.zip=(SONICSHUFFLE) All characters unlocked.
 v20598.zip=(SSHUFFLE.DAT) ALL the goodies open
 SONICEX.zip=(SSHUFFLE.DAT) Sonic Shuffle Best Save
+00003129.zip=(SSHUFFLE.DAT) ultimate save file, all 8 characters unlocked, all plushie dolls unlocked, Soundtest and Laptop unlocked, Toy Box unlocked with all 49/49 mini-games, 30/31 mini-events
+00003164.zip=(SSHUFFLE.DAT) Complete Sonic Shuffle save with an edited save icon, Dreamcast logo.
+00003165.zip=(SSHUFFLE.DAT) Complete Sonic Shuffle save with an edited save icon, SA2 Kart.

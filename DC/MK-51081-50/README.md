@@ -17,3 +17,6 @@ permalink: DC/MK-51081-50/
 | ![Sega Extreme Sports (Europe)](icon0.png) | [EXTS2.zip](EXTS2.zip){: .btn .btn-purple } | `EXTREMES.SYS` | Xtreme Sports save. |
 | ![Sega Extreme Sports (Europe)](icon0.png) | [EXTS3.zip](EXTS3.zip){: .btn .btn-purple } | `EXTREMES.SYS` | Xtreme Sports save. |
 | ![Sega Extreme Sports (Europe)](icon0.png) | [EXTS4.zip](EXTS4.zip){: .btn .btn-purple } | `EXTREMES.SYS` | Xtreme Sports save. |
+| ![Sega Extreme Sports (Europe)](icon0.png) | [00000996.zip](00000996.zip){: .btn .btn-purple } | `EXTREMES.SYS` | all tracks unlocked (PAL) |
+| ![Sega Extreme Sports (Europe)](icon0.png) | [00001332.zip](00001332.zip){: .btn .btn-purple } | `EXTREMES.SYS` | todos os modos abertos.(le da rua dos mineiros)the best |
+| ![Sega Extreme Sports (Europe)](icon0.png) | [00001741.zip](00001741.zip){: .btn .btn-purple } | `EXTREMES.R04` | Replay: Kilimanjaro extreme. (press 'down' for chara change) |

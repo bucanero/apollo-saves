@@ -26,3 +26,12 @@ permalink: DC/HDR-0039/
 | ![Chu-Chu Rocket!](icon0.png) | [YASUMURA.zip](YASUMURA.zip){: .btn .btn-purple } | `CHU_CHU__C00` | ChuChu Rocket! Character File. This download will change the KapuKapus into UFOs and the ChuChus into cows. |
 | ![Chu-Chu Rocket!](icon0.png) | [00016477.zip](00016477.zip){: .btn .btn-purple } | `CHU_CHU__C00` | ChuChu Rocket Character Download. This download gives your ChuChus and KapuKapus a new, cartoony look. |
 | ![Chu-Chu Rocket!](icon0.png) | [00016486.zip](00016486.zip){: .btn .btn-purple } | `CHU_CHU__D00` | Direct from Sonic Team, it's a pack of all-new ChuChu Rocket puzzles! This is a 75-block file that unpacks into 25 separate three-block puzzle files. |
+| ![Chu-Chu Rocket!](icon0.png) | [00000141.zip](00000141.zip){: .btn .btn-purple } | `CHU_CHU_RCT.` | tous les puzzles en 1 player complÃ©tÃ©s et tous les challenges en 1-2 players complÃ©tÃ©s. Les souris "extra" sont disponibles |
+| ![Chu-Chu Rocket!](icon0.png) | [00000992.zip](00000992.zip){: .btn .btn-purple } | `CHU_CHU__C00` | Play Chu Chu with funny cows! |
+| ![Chu-Chu Rocket!](icon0.png) | [00002150.zip](00002150.zip){: .btn .btn-purple } | `CHU_CHU__E01` | KAPTA C KABKA3A |
+| ![Chu-Chu Rocket!](icon0.png) | [00002657.zip](00002657.zip){: .btn .btn-purple } | `CHU_CHU__E01` | Club DBP Present 1 |
+| ![Chu-Chu Rocket!](icon0.png) | [00002658.zip](00002658.zip){: .btn .btn-purple } | `CHU_CHU__E02` | Club DBP Present 2 |
+| ![Chu-Chu Rocket!](icon0.png) | [00002659.zip](00002659.zip){: .btn .btn-purple } | `CHU_CHU__E03` | Club DBP Present 3 |
+| ![Chu-Chu Rocket!](icon0.png) | [00002660.zip](00002660.zip){: .btn .btn-purple } | `CHU_CHU__E04` | Club DBP Present 4 |
+| ![Chu-Chu Rocket!](icon0.png) | [00002661.zip](00002661.zip){: .btn .btn-purple } | `CHU_CHU__E05` | Club DBP Present 5 |
+| ![Chu-Chu Rocket!](icon0.png) | [00002662.zip](00002662.zip){: .btn .btn-purple } | `CHU_CHU__E06` | Club DBP Present 6 |

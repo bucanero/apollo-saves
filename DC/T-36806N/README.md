@@ -24,3 +24,9 @@ permalink: DC/T-36806N/
 | ![Tomb Raider - The Last Revelation](icon0.png) | [v99644.zip](v99644.zip){: .btn .btn-purple } | `TOMBRAID.001` | STARS AT THE TOMB AT THE SETH WITH ALL WEAPONS, AMMOR, ETC. |
 | ![Tomb Raider - The Last Revelation](icon0.png) | [00000001.zip](00000001.zip){: .btn .btn-purple } | `TOMBRAID.000` | Perfect Save! Everything Unlocked! |
 | ![Tomb Raider - The Last Revelation](icon0.png) | [TOMBR4.zip](TOMBR4.zip){: .btn .btn-purple } | `TOMBRAID.000` | 225 Ammo, Guns, Med packs. |
+| ![Tomb Raider - The Last Revelation](icon0.png) | [00001533.zip](00001533.zip){: .btn .btn-purple } | `TOMBRAID.000` | No description |
+| ![Tomb Raider - The Last Revelation](icon0.png) | [00001739.zip](00001739.zip){: .btn .btn-purple } | `TOMBRAID.000` | Nc<CURRADOR ate que fim eu cheguei no final. esse save e o final do game.ok |
+| ![Tomb Raider - The Last Revelation](icon0.png) | [00001745.zip](00001745.zip){: .btn .btn-purple } | `TOMBRAID.000` | Tomb of Semerkhet |
+| ![Tomb Raider - The Last Revelation](icon0.png) | [00002244.zip](00002244.zip){: .btn .btn-purple } | `TOMBRAID.001` | at the catacombs |
+| ![Tomb Raider - The Last Revelation](icon0.png) | [00002245.zip](00002245.zip){: .btn .btn-purple } | `TOMBRAID.002` | in Alexandria |
+| ![Tomb Raider - The Last Revelation](icon0.png) | [00002998.zip](00002998.zip){: .btn .btn-purple } | `TOMBRAID.000` | 40 Level [Dmitry] |

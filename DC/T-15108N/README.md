@@ -24,3 +24,4 @@ permalink: DC/T-15108N/
 | ![Silver](icon0.png) | [v17633.zip](v17633.zip){: .btn .btn-purple } | `_SILVER_.003` | Battle with Silver. |
 | ![Silver](icon0.png) | [v259.zip](v259.zip){: .btn .btn-purple } | `_SILVER_.002` | Skip straight to the last battle with Apocolypse. |
 | ![Silver](icon0.png) | [v90565.zip](v90565.zip){: .btn .btn-purple } | `_SILVER_.001` | right after you kill fuge |
+| ![Silver](icon0.png) | [00001672.zip](00001672.zip){: .btn .btn-purple } | `_SILVER_.001` | START GAME WITH  MUCH GOLD. |

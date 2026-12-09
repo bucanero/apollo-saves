@@ -7,3 +7,7 @@ v37886.zip=(TOY_COMM.RAM) Everything beaten and all rooms open
 v29600.zip=(TOY_COMM.JAC) all is done. have fun in multiplayers!!!
 v33538.zip=(TOY_COMM.STE) all levels complete
 00000621.zip=(TOY_COMM.JAC) Completely Beaten
+00000258.zip=(TOY_COMM.THD) Tous les niveaux complÃ©tÃ©s
+00002050.zip=(TOY_COMM.POL) game finished.
+00002160.zip=(TOY_COMM.GOD) Ñ
+00002493.zip=(TOY_COMM.THD) Completed game. By SiZiOUS (http://sbibuilder.dc-france.com/)

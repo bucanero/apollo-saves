@@ -16,3 +16,5 @@ permalink: DC/T-9504N/
 | ![Nightmare Creatures II](icon0.png) | [v95301.zip](v95301.zip){: .btn .btn-purple } | `NCREATURESII` | Na terceira fase e a minha preferida, ai pessoal do Brasil me mandem email sou de Assu/RN. |
 | ![Nightmare Creatures II](icon0.png) | [v22798.zip](v22798.zip){: .btn .btn-purple } | `NCREATURESII` | Right before final. Battle-some weapons-29 spaces |
 | ![Nightmare Creatures II](icon0.png) | [v84442.zip](v84442.zip){: .btn .btn-purple } | `NCREATURESII` | nothing much, but e-mail for codes. |
+| ![Nightmare Creatures II](icon0.png) | [00001093.zip](00001093.zip){: .btn .btn-purple } | `NCREATURESII` | Start At First Save Point With 99 Continues! |
+| ![Nightmare Creatures II](icon0.png) | [00001094.zip](00001094.zip){: .btn .btn-purple } | `NCREATURESII` | Save Right Before End Of Game |

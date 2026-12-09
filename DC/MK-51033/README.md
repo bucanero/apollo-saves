@@ -24,3 +24,5 @@ permalink: DC/MK-51033/
 | ![Ecco the Dolphin - Defender of the Future](icon0.png) | [v21143.zip](v21143.zip){: .btn .btn-purple } | `ECCODOTF.NOT` | 4th level with 5 songs 2 gifs |
 | ![Ecco the Dolphin - Defender of the Future](icon0.png) | [v45125.zip](v45125.zip){: .btn .btn-purple } | `ECCODOTF.JUL` | finished game with all vitalities |
 | ![Ecco the Dolphin - Defender of the Future](icon0.png) | [ecco.zip](ecco.zip){: .btn .btn-purple } | `ECCODOTF.JEF` | Perfect Save |
+| ![Ecco the Dolphin - Defender of the Future](icon0.png) | [00002301.zip](00002301.zip){: .btn .btn-purple } | `ECCODOTF.ANG` | 100% complete |
+| ![Ecco the Dolphin - Defender of the Future](icon0.png) | [00002820.zip](00002820.zip){: .btn .btn-purple } | `ECCODOTF.CPT` | At Octopus level |

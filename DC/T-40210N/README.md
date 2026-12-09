@@ -22,3 +22,8 @@ permalink: DC/T-40210N/
 | ![AeroWings 2 - Airstrike](icon0.png) | [v90411.zip](v90411.zip){: .btn .btn-purple } | `AEROWIN2.001` | Carrier landing F-14 |
 | ![AeroWings 2 - Airstrike](icon0.png) | [v55157.zip](v55157.zip){: .btn .btn-purple } | `AEROWIN2.000` | F-18 carrier landing |
 | ![AeroWings 2 - Airstrike](icon0.png) | [v86752.zip](v86752.zip){: .btn .btn-purple } | `AEROWIN2.001` | Fighter Pilot mission complete, plus some pretty cool replays. |
+| ![AeroWings 2 - Airstrike](icon0.png) | [00000974.zip](00000974.zip){: .btn .btn-purple } | `AEROWIN2.SYS` | My system file |
+| ![AeroWings 2 - Airstrike](icon0.png) | [00000975.zip](00000975.zip){: .btn .btn-purple } | `AEROWIN2.000` | my saved1 |
+| ![AeroWings 2 - Airstrike](icon0.png) | [00000976.zip](00000976.zip){: .btn .btn-purple } | `AEROWIN2.001` | my saved2 |
+| ![AeroWings 2 - Airstrike](icon0.png) | [00001586.zip](00001586.zip){: .btn .btn-purple } | `AEROWIN2.003` | Do you think it's interesting(Imade it)? |
+| ![AeroWings 2 - Airstrike](icon0.png) | [00001587.zip](00001587.zip){: .btn .btn-purple } | `AEROWIN2.002` | Replay |

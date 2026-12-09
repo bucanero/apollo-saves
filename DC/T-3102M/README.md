@@ -17,3 +17,5 @@ permalink: DC/T-3102M/
 | ![The King of Fighters '99 - Evolution](icon0.png) | [v65162.zip](v65162.zip){: .btn .btn-purple } | `KOF99EVO.SYS` | All Strikers are in Level 3(MAX) with Daimon, Billy, Yamazaki, Kyo SP, Chizuru, Athena SP, Alfred, Fio, Gai and Syo! |
 | ![The King of Fighters '99 - Evolution](icon0.png) | [v70036.zip](v70036.zip){: .btn .btn-purple } | `KOF99EVO.SYS` | A score up to 800 and all strikers in justice and dark versions(also with gai and syo)!!! |
 | ![The King of Fighters '99 - Evolution](icon0.png) | [v75278.zip](v75278.zip){: .btn .btn-purple } | `KOF99EVO.SYS` | [Japanese] ALL SECRETS OPEN & SECRETS ENDING |
+| ![The King of Fighters '99 - Evolution](icon0.png) | [00000675.zip](00000675.zip){: .btn .btn-purple } | `KOF99EVO.SYS` | All strikers. |
+| ![The King of Fighters '99 - Evolution](icon0.png) | [00002380.zip](00002380.zip){: .btn .btn-purple } | `KOF99EVO.SYS` | dc |

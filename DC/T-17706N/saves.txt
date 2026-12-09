@@ -14,3 +14,4 @@ v99264.zip=(EVO_DATA.001) the second dungeon is completed and everyone on level 
 00000606.zip=(EVO_DATA.003) 100% complete!
 00000011.zip=(EVO_DATA.001) Perfect Save! All Open!
 evolujp.zip=(EVO_DATA.001) Good save for Evolution! (Jap)
+00001071.zip=(EVO_DATA.001) Has Mag, Chain, Level 44-46,& Saved A Little Before Last Boss In Case You Want To Level Up

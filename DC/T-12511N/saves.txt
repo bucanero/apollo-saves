@@ -9,3 +9,7 @@ v62262.zip=(SUPER_RB.SY0) All vehicles all courses unlocked including the BIM ca
 v58936.zip=(SUPER_RB.SY0) Everything unlocked.
 SUPERRBT.zip=(SUPER_RB.SY0) All unlocked. (Jap/USA)
 v41776.zip=(SUPER_RB.SY2) All missions open and secret emblem found in normal mode.
+00000995.zip=(SUPER_RB.SY1) normal mode: all     missions+tank (PAL)
+00001335.zip=(SUPER_RB.SY0) vse otkryto tank,f1.svinya,avtobus!!!
+00002784.zip=(RUNABOUU._VM) Mini game for VMU - Runabout. [Rolly - www.sega.prv.pl]
+00003108.zip=(SUPER_RB.SY2) hard mode: all missions

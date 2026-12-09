@@ -19,3 +19,5 @@ permalink: DC/T-1201N/
 | ![Power Stone](icon0.png) | [v72823.zip](v72823.zip){: .btn .btn-purple } | `POWSTONE_DAT` | Perfect Save Press L to taunt Energy re-fill between battles: off |
 | ![Power Stone](icon0.png) | [00000033.zip](00000033.zip){: .btn .btn-purple } | `POWSTONE_DAT` | Everything complete, all pages opened. |
 | ![Power Stone](icon0.png) | [PSTONE1.zip](PSTONE1.zip){: .btn .btn-purple } | `POWSTONE_DAT` | Perfect Save! All secret open! |
+| ![Power Stone](icon0.png) | [00000241.zip](00000241.zip){: .btn .btn-purple } | `POWSTONE_DAT` | Toutes les arÃ¨nes (ainsi que les 3 mini-jeux) |
+| ![Power Stone](icon0.png) | [00002526.zip](00002526.zip){: .btn .btn-purple } | `POWSTONE_DAT` | MosMost things unlocked..EEM |

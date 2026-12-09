@@ -68,3 +68,18 @@ permalink: DC/MK-51053/
 | ![Sega GT](icon0.png) | [v47207.zip](v47207.zip){: .btn .btn-purple } | `SEGAGT__.R01` | This save has alot of good cars in it so take advantage of it. |
 | ![Sega GT](icon0.png) | [v8810.zip](v8810.zip){: .btn .btn-purple } | `SEGAGT__.SYS` | IMPORT VERSION ONLY! YOU HAVE TO BE USING A GAMESHARK! All licenses, all tracks, 176 million dollars. I found the world's best Sega GT(import)save at www.newmanfamily.freeserve.co.uk/dc/This guy has EVERY car. |
 | ![Sega GT](icon0.png) | [segagt01.zip](segagt01.zip){: .btn .btn-purple } | `SEGAGT__.SYS` | Perfect Save |
+| ![Sega GT](icon0.png) | [00000005.zip](00000005.zip){: .btn .btn-purple } | `SEGAGT__.SYS` | Save vers le debut (environ 6 courses gagnÃ©es) |
+| ![Sega GT](icon0.png) | [00000495.zip](00000495.zip){: .btn .btn-purple } | `SEGAGT__.SYS` | completo             divoncir@pop.com.br |
+| ![Sega GT](icon0.png) | [00000608.zip](00000608.zip){: .btn .btn-purple } | `SEGAGT__.SYS` | vers le dÃ©but, pas grand chose de dÃ©bloquÃ© |
+| ![Sega GT](icon0.png) | [00000694.zip](00000694.zip){: .btn .btn-purple } | `SEGAGT__.SYS` | Very cars and japonese bodys. |
+| ![Sega GT](icon0.png) | [00000936.zip](00000936.zip){: .btn .btn-purple } | `SEGAGT__.R00` | Replay for Jap ver. See me blow it! Submitted: 26/1/04 By: Andrew B |
+| ![Sega GT](icon0.png) | [00001115.zip](00001115.zip){: .btn .btn-purple } | `SEGAGT__.SYS` | All Cars, Tracks, & Movies Unlocked |
+| ![Sega GT](icon0.png) | [00001208.zip](00001208.zip){: .btn .btn-purple } | `SEGAGT__.SYS` | No description |
+| ![Sega GT](icon0.png) | [00001386.zip](00001386.zip){: .btn .btn-purple } | `SEGAGT__.SYS` | Kucha deneg i samye luchshie tachki. http://dreamnet.ru |
+| ![Sega GT](icon0.png) | [00001459.zip](00001459.zip){: .btn .btn-purple } | `SEGAGT__.SYS` | All game complete,2.000000 cr.,CARS!!! |
+| ![Sega GT](icon0.png) | [00001955.zip](00001955.zip){: .btn .btn-purple } | `SEGAGT__.SYS` | super mnogo deneg more mashin |
+| ![Sega GT](icon0.png) | [00001999.zip](00001999.zip){: .btn .btn-purple } | `SEGAGT__.SYS` | alguns carros Sn<L!NK |
+| ![Sega GT](icon0.png) | [00002072.zip](00002072.zip){: .btn .btn-purple } | `SEGAGT__.SYS` | about 50% |
+| ![Sega GT](icon0.png) | [00002634.zip](00002634.zip){: .btn .btn-purple } | `SEGAGT__.SYS` | Otana Save SGT System |
+| ![Sega GT](icon0.png) | [00002977.zip](00002977.zip){: .btn .btn-purple } | `SEGAGT__.SYS` | Sega GT Beginning career |
+| ![Sega GT](icon0.png) | [00003050.zip](00003050.zip){: .btn .btn-purple } | `SEGAGT__.SYS` | games forever brasil-backup |

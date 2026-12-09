@@ -29,3 +29,28 @@ permalink: DC/MK-51012/
 | ![MSR - Metropolis Street Racer](icon0.png) | [v84436.zip](v84436.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | [IMPORT] Hacked file better than the other guys save here trust me I downloded it !! Mines is better everything unlokced plus all the best cars won in challenge more ( Nissan GTR SkyLine, Audi TT Roadster loved that car in Mission Imposible:2 |
 | ![MSR - Metropolis Street Racer](icon0.png) | [v6728.zip](v6728.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | todos os carros e pistas. |
 | ![MSR - Metropolis Street Racer](icon0.png) | [v74970.zip](v74970.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | 95% do game completo. otimo save!!!! |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00000049.zip](00000049.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | toutes les voitures, pistes dispo (version 60hertz) |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00000271.zip](00000271.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | all open full save |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00000492.zip](00000492.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | completo             divoncir@pop.com.br |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00000726.zip](00000726.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | 50% GAME |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00001270.zip](00001270.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | Metropolis Street Racer [SILANTIY] |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00001296.zip](00001296.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | 100%(60 Herz) |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00001298.zip](00001298.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | MSR cousin game:) |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00001312.zip](00001312.zip){: .btn .btn-purple } | `MSRGHOST.169` | Ghost car |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00001401.zip](00001401.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | 55%games |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00001956.zip](00001956.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | kucha kudos vozmozhny novye tachki |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00002067.zip](00002067.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | completed |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00002079.zip](00002079.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | 25% |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00002113.zip](00002113.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | metade do jogo ass:gregory |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00002241.zip](00002241.zip){: .btn .btn-purple } | `MSRGHOST.088` | e5rytert  ret ert erte rr |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00002322.zip](00002322.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | The best cars ready to run away of the guys |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00002340.zip](00002340.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | 60HZ SAVE 50%/chapter 12 check: matchingservice.dcarena.de by rafraf july 2006 |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00002347.zip](00002347.zip){: .btn .btn-purple } | `MSRGHOST.084` | 60hz/ghost car More times on: http://matchingservice.dcarena.de by.rafraf |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00002348.zip](00002348.zip){: .btn .btn-purple } | `MSRGHOST.085` | 60hz/ghost car More times on: http://matchingservice.dcarena.de by.rafraf |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00002359.zip](00002359.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | Complete save. http://matchingservice.dcarena.de @rafraf 2006 |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00002375.zip](00002375.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | 60HZ-Save All Cars,All Tracks(262) Join http://matchingservice.dcarena.de |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00002489.zip](00002489.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | Very advanced single player game (50Hz). By SiZiOUS (http://sbibuilder.dc-france.com/) |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00002577.zip](00002577.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | all clear pasei tudu eu sou bom feradogarfo@hotmail.com |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00002955.zip](00002955.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | MSR Single Save |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00003002.zip](00003002.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | MOE COXPAHEHNE !!! |
+| ![MSR - Metropolis Street Racer](icon0.png) | [00003003.zip](00003003.zip){: .btn .btn-purple } | `MSRSINGL.SAV` | Carros Abertos ate o Peugeout 306   Data: 28/06/08 por Sn<L!NK> |

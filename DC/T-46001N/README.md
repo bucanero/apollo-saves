@@ -25,3 +25,8 @@ permalink: DC/T-46001N/
 | ![Illbleed](icon0.png) | [v78583.zip](v78583.zip){: .btn .btn-purple } | `ILLBLEED.SAV` | half way through the first stage have a breath and injection. |
 | ![Illbleed](icon0.png) | [v18164.zip](v18164.zip){: .btn .btn-purple } | `ILLBLEED.SAV` | ALLMOST FINISHED WITH FIRST STAGE WITH LOTS OF NEAT STUFF LIKE THE HORROR MONITOR AND CALCULATOR |
 | ![Illbleed](icon0.png) | [illbldjp.zip](illbldjp.zip){: .btn .btn-purple } | `ILLBLEED.SAV` | Last save and the character is nude! |
+| ![Illbleed](icon0.png) | [00001648.zip](00001648.zip){: .btn .btn-purple } | `ILLBLEED.SAV` | ultimate Boss.Eriko Nude |
+| ![Illbleed](icon0.png) | [00001649.zip](00001649.zip){: .btn .btn-purple } | `ILLBLEED.OMK` | appendix,minigames bonus |
+| ![Illbleed](icon0.png) | [00001710.zip](00001710.zip){: .btn .btn-purple } | `ILLBLEED.SAV` | STAGES 1&2&3 FREE MANY ITEMS.CODE STAGE 3:9663 |
+| ![Illbleed](icon0.png) | [00001713.zip](00001713.zip){: .btn .btn-purple } | `ILLBLEED.SAV` | STAGES 4&5&6 FREE MANY ITEMS.CODE FOR CALCULATOR STAGE 4 FIRST:1863 SECOND:2161 |
+| ![Illbleed](icon0.png) | [00001729.zip](00001729.zip){: .btn .btn-purple } | `ILLBLEED.SAV` | STAGE 7 FREE MUCH MONEY |

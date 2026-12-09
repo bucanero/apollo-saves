@@ -25,3 +25,8 @@ permalink: DC/MK-51011/
 | ![Time Stalkers](icon0.png) | [v71802.zip](v71802.zip){: .btn .btn-purple } | `TIME_STK.001` | All characters. lots of items(59%)lot of money. see all endings bygoing to final cave and close book. hint: use with Joseph Lloyd save to get more money. go to vmu machine in monster house, purchase a lot of tokens. put a minigame in vmu and downlo |
 | ![Time Stalkers](icon0.png) | [00001001.zip](00001001.zip){: .btn .btn-purple } | `TIME_STK.001` | newer save has tons of money four heroes so far... |
 | ![Time Stalkers](icon0.png) | [tstalker.zip](tstalker.zip){: .btn .btn-purple } | `TIME_STK.002` | Perfect Save! Everything Unlocked! |
+| ![Time Stalkers](icon0.png) | [00001499.zip](00001499.zip){: .btn .btn-purple } | `TIME_STK.001` | Time Stalkers game save |
+| ![Time Stalkers](icon0.png) | [00002787.zip](00002787.zip){: .btn .btn-purple } | `TIME_STK.002` | Lots of money, 92% items, great skills for Nigel, captured dragon, game finished 1 time. [Rolly - www.sega.prv.pl] |
+| ![Time Stalkers](icon0.png) | [00002788.zip](00002788.zip){: .btn .btn-purple } | `GAME010U._VM` | One of Vmu Mini game - STUFF. [Rolly - www.sega.prv.pl] |
+| ![Time Stalkers](icon0.png) | [00002789.zip](00002789.zip){: .btn .btn-purple } | `TOPPARAU._VM` | Next Vmu Mini game - Moonlighter. [Rolly - www.sega.prv.pl] |
+| ![Time Stalkers](icon0.png) | [00002790.zip](00002790.zip){: .btn .btn-purple } | `TSUYU4U_._VM` | Next Vmu Mini game - Dungeon 4. [Rolly - www.sega.prv.pl] |

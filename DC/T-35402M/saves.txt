@@ -1,2 +1,4 @@
 TOKYOBUS.zip=(TOKYOBUS.001) JP Perfect Save! All Open!
 TOKYOBU2.zip=(TOKYOBUS.001) All tracks unlocked.
+00001500.zip=(TOKYOBUS.001) Tokyo Bus Guide game save
+00001501.zip=(TOKYOBUS.002) Tokyo Bus Guide Game Save (different)

@@ -18,3 +18,5 @@ permalink: DC/T-41402N/
 | ![Max Steel - Covert Missions](icon0.png) | [v34812.zip](v34812.zip){: .btn .btn-purple } | `MAXSTEEL.002` | Check out my favourite part of the game! |
 | ![Max Steel - Covert Missions](icon0.png) | [v18431.zip](v18431.zip){: .btn .btn-purple } | `MAXSTEEL.001` | level protox B |
 | ![Max Steel - Covert Missions](icon0.png) | [v33878.zip](v33878.zip){: .btn .btn-purple } | `MAXSTEEL.002` | preparate para pelear con tu ultimo enemigo |
+| ![Max Steel - Covert Missions](icon0.png) | [00001800.zip](00001800.zip){: .btn .btn-purple } | `MAXSTEEL.001` | Nc<CURRADOR! esse save e o ultimo estagio do game.Ass.Andinho e Raquel |
+| ![Max Steel - Covert Missions](icon0.png) | [00001801.zip](00001801.zip){: .btn .btn-purple } | `MAXSTEEL.OPT` | Nc<CURRADOR! save opcoes. Ass:Ander e Kel |

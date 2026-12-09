@@ -22,3 +22,9 @@ permalink: DC/MK-51037/
 | ![Daytona USA](icon0.png) | [v13379.zip](v13379.zip){: .btn .btn-purple } | `DAYTONA__CNF` | [Japanese] ALL UNLOCKED. |
 | ![Daytona USA](icon0.png) | [v77273.zip](v77273.zip){: .btn .btn-purple } | `DAYTONA__CNF` | [Japanese] Two news cars and a high score. |
 | ![Daytona USA](icon0.png) | [dusa2001.zip](dusa2001.zip){: .btn .btn-purple } | `DAYTONA__CNF` | Perfect Save |
+| ![Daytona USA](icon0.png) | [00000345.zip](00000345.zip){: .btn .btn-purple } | `DAYTONA__CNF` | All Cars Unlocked |
+| ![Daytona USA](icon0.png) | [00000462.zip](00000462.zip){: .btn .btn-purple } | `DAYTONA__R00` | Dinosaur cannion replay 4 laps. manual falcom |
+| ![Daytona USA](icon0.png) | [00000606.zip](00000606.zip){: .btn .btn-purple } | `DAYTONA__CNF` | All secret cars by:BrazilBoy |
+| ![Daytona USA](icon0.png) | [00001058.zip](00001058.zip){: .btn .btn-purple } | `DAYTONA__CNF` | 1st & 2nd Championship completed & 1 Extra Car Unlocked |
+| ![Daytona USA](icon0.png) | [00001881.zip](00001881.zip){: .btn .btn-purple } | `DAYTONA__CNF` | all cars and good scores by rafraf |
+| ![Daytona USA](icon0.png) | [00002057.zip](00002057.zip){: .btn .btn-purple } | `DAYTONA__CNF` | daytona |

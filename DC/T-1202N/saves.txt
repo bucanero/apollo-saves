@@ -7,3 +7,4 @@ v30334.zip=(MVLVSCAP_DAT) everything unlocked.
 v55825.zip=(MVLVSCAP_DAT) OPENING ALL SECRETS
 00000007.zip=(MVLVSCAP_DAT) Perfect Save. Onslaught Mode.
 00000008.zip=(MVLVSCAP_DAT) JP Perfect Save! All Open!
+00001087.zip=(MVLVSCAP_DAT) All hidden characters, Onslaught mode enabled
