@@ -104,9 +104,9 @@ permalink: DC/MK-51117/
 | ![Sonic Adventure 2](icon0.png) | [00006203.zip](00006203.zip){: .btn .btn-purple } | `SONIC2___T02` | Tails Theme File |
 | ![Sonic Adventure 2](icon0.png) | [00003085.zip](00003085.zip){: .btn .btn-purple } | `SONIC2___S01` | No description |
 | ![Sonic Adventure 2](icon0.png) | [00003088.zip](00003088.zip){: .btn .btn-purple } | `SONIC2___S02` | No description |
-| ![Sonic Adventure 2](icon0.png) | [00000092.zip](00000092.zip){: .btn .btn-purple } | `SONIC2___S01` | vers la fin avec l'Ã©quipe de sonic au dÃ©but avec l'Ã©quipe de shadow |
-| ![Sonic Adventure 2](icon0.png) | [00000112.zip](00000112.zip){: .btn .btn-purple } | `SONIC2___S01` | Save 3 ou 4 niveauxaprÃ¨s le dÃ©but du jeu. |
-| ![Sonic Adventure 2](icon0.png) | [00000269.zip](00000269.zip){: .btn .btn-purple } | `SONIC2___S01` | THE save qui tue. Tout les emblemes au rang A, et le clin d'oeil ultime au fans : Green Hill Zone modÃ©lisÃ© en 3D TwT |
+| ![Sonic Adventure 2](icon0.png) | [00000092.zip](00000092.zip){: .btn .btn-purple } | `SONIC2___S01` | vers la fin avec l'équipe de sonic au début avec l'équipe de shadow |
+| ![Sonic Adventure 2](icon0.png) | [00000112.zip](00000112.zip){: .btn .btn-purple } | `SONIC2___S01` | Save 3 ou 4 niveauxaprès le début du jeu. |
+| ![Sonic Adventure 2](icon0.png) | [00000269.zip](00000269.zip){: .btn .btn-purple } | `SONIC2___S01` | THE save qui tue. Tout les emblemes au rang A, et le clin d'oeil ultime au fans : Green Hill Zone modélisé en 3D TwT |
 | ![Sonic Adventure 2](icon0.png) | [00000432.zip](00000432.zip){: .btn .btn-purple } | `SONIC2___S01` | sauvegarde de jeux |
 | ![Sonic Adventure 2](icon0.png) | [00000817.zip](00000817.zip){: .btn .btn-purple } | `SONIC2___S01` | Aucune description |
 | ![Sonic Adventure 2](icon0.png) | [00000840.zip](00000840.zip){: .btn .btn-purple } | `SONIC2___ALF` | Aucune description |
@@ -121,9 +121,9 @@ permalink: DC/MK-51117/
 | ![Sonic Adventure 2](icon0.png) | [00002103.zip](00002103.zip){: .btn .btn-purple } | `SONIC2____VM` | Super Sonic Chao/Max Stats/Fast runner. By rafraf www.konsolenportal.de |
 | ![Sonic Adventure 2](icon0.png) | [00002104.zip](00002104.zip){: .btn .btn-purple } | `SONIC2___S01` | bom save |
 | ![Sonic Adventure 2](icon0.png) | [00002156.zip](00002156.zip){: .btn .btn-purple } | `SONIC2___S01` | all episodes avaliable |
-| ![Sonic Adventure 2](icon0.png) | [00002238.zip](00002238.zip){: .btn .btn-purple } | `SONIC2___S01` | SchlÃ¤gt irgendjemand die Punkte und zeit auf City Escape? Ansonsten alles A und alle Embleme. |
+| ![Sonic Adventure 2](icon0.png) | [00002238.zip](00002238.zip){: .btn .btn-purple } | `SONIC2___S01` | Schlägt irgendjemand die Punkte und zeit auf City Escape? Ansonsten alles A und alle Embleme. |
 | ![Sonic Adventure 2](icon0.png) | [00002298.zip](00002298.zip){: .btn .btn-purple } | `SONIC2___S01` | finished, unlocked all levels |
-| ![Sonic Adventure 2](icon0.png) | [00002343.zip](00002343.zip){: .btn .btn-purple } | `SONIC2___S01` | 180 emblÃ¨mes, tous les nvx dÃ©bloquÃ©s (green hill aussi), rangs A. jeu fini Ã  100% sinon plus ;) |
+| ![Sonic Adventure 2](icon0.png) | [00002343.zip](00002343.zip){: .btn .btn-purple } | `SONIC2___S01` | 180 emblèmes, tous les nvx débloqués (green hill aussi), rangs A. jeu fini à 100% sinon plus ;) |
 | ![Sonic Adventure 2](icon0.png) | [00002351.zip](00002351.zip){: .btn .btn-purple } | `SONIC2___S01` | Everything but not super sonic |
 | ![Sonic Adventure 2](icon0.png) | [00002424.zip](00002424.zip){: .btn .btn-purple } | `SONIC2___ALF` | Otimo save... Criados por mim, esses chaos sao o maximos e sao lindos de morrer .... Melhor save ja habilitado sem game shar ou code breaker.... pegue esse save e estara contente... qualquer coisa conta-te me anthony.sales@imtv.com.br MSN:valkyrie_anthony@hotmail.com Orkut:anthony rafael sales Tel: 0xx21 27086224 anthony |
 | ![Sonic Adventure 2](icon0.png) | [00002427.zip](00002427.zip){: .btn .btn-purple } | `SONIC2___ALF` | save com um sonic um knuckles e um seff chao.... |

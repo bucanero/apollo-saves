@@ -25,7 +25,7 @@ permalink: DC/T-23001N/
 | ![Star Wars - Episode I - Racer](icon0.png) | [v25373.zip](v25373.zip){: .btn .btn-purple } | `SW_EP1_RACER` | Everything open. |
 | ![Star Wars - Episode I - Racer](icon0.png) | [00001044.zip](00001044.zip){: .btn .btn-purple } | `SW_EP1_RACER` | Fully loaded vehicle, most courses unlocked. (Hacked) |
 | ![Star Wars - Episode I - Racer](icon0.png) | [00000044.zip](00000044.zip){: .btn .btn-purple } | `SW_EP1_RACER` | jeu fini a 100% |
-| ![Star Wars - Episode I - Racer](icon0.png) | [00000257.zip](00000257.zip){: .btn .btn-purple } | `SW_EP1_RACER` | Toutes les courses et tous les vÃ©hicules |
+| ![Star Wars - Episode I - Racer](icon0.png) | [00000257.zip](00000257.zip){: .btn .btn-purple } | `SW_EP1_RACER` | Toutes les courses et tous les véhicules |
 | ![Star Wars - Episode I - Racer](icon0.png) | [00001686.zip](00001686.zip){: .btn .btn-purple } | `SW_EP1_RACER` | Everything Complete! Great Save File. By $w_DanielCast |
 | ![Star Wars - Episode I - Racer](icon0.png) | [00001803.zip](00001803.zip){: .btn .btn-purple } | `SW_EP1_RACER` | Nc<CURRADOR! tudo aberto.Ass:Andinho e Raquel |
 | ![Star Wars - Episode I - Racer](icon0.png) | [00001948.zip](00001948.zip){: .btn .btn-purple } | `SW_EP1_RACER` | lc |

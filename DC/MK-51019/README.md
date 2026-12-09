@@ -18,5 +18,5 @@ permalink: DC/MK-51019/
 | ![Sega Rally 2](icon0.png) | [SGRALLY2.zip](SGRALLY2.zip){: .btn .btn-purple } | `SGRALLY2I0VD` | All unlocked. (USA) |
 | ![Sega Rally 2](icon0.png) | [00000254.zip](00000254.zip){: .btn .btn-purple } | `SGRALLY2I0VD` | Toutes les voitures et tous les circuits |
 | ![Sega Rally 2](icon0.png) | [00000367.zip](00000367.zip){: .btn .btn-purple } | `SGRALLY2I000` | Sega rally 2 replay Peugeot 306/riviera time trial/diegolivo |
-| ![Sega Rally 2](icon0.png) | [00000459.zip](00000459.zip){: .btn .btn-purple } | `SGRALLY2I0VD` | Fini Ã  fond. J'avais eu cette sauvegarde sur vmucenter.co.uk Ã  l'Ã©poque, Je l'ai amÃ©liorÃ©e de mes records :-D |
+| ![Sega Rally 2](icon0.png) | [00000459.zip](00000459.zip){: .btn .btn-purple } | `SGRALLY2I0VD` | Fini à fond. J'avais eu cette sauvegarde sur vmucenter.co.uk à l'époque, Je l'ai améliorée de mes records :-D |
 | ![Sega Rally 2](icon0.png) | [00002075.zip](00002075.zip){: .btn .btn-purple } | `SGRALLY2I0VD` | about 30% |

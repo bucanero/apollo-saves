@@ -37,7 +37,7 @@ permalink: DC/T-9710N/
 | ![Gauntlet Legends](icon0.png) | [v61508.zip](v61508.zip){: .btn .btn-purple } | `GAUNTLET.001` | Somewhat advanced game file. Exact status unknown however it does start or leave you off in the blue realm. A good mystery save for those interested. |
 | ![Gauntlet Legends](icon0.png) | [v22810.zip](v22810.zip){: .btn .btn-purple } | `GAUNTLET.002` | Reasonably advanced Blue Knight @level 60. Skorn's Alter is left to complete. 83     Health3000+  Gold700+   Armor and Strength500+   Speed |
 | ![Gauntlet Legends](icon0.png) | [v58132.zip](v58132.zip){: .btn .btn-purple } | `GAUNTLET.001` | Blue Wizard with all stats maxed out, Level 71, Has beaten game, all rune stones and oblisques have been found, also has the upgraded staff and flying dragon! |
-| ![Gauntlet Legends](icon0.png) | [00000014.zip](00000014.zip){: .btn .btn-purple } | `GAUNTLET.001` | tous les niveaux sont dÃ©vÃ©rouilles avec le guerrier il ne reste que le dernier stage a finir bon jeu ciao gagoune |
+| ![Gauntlet Legends](icon0.png) | [00000014.zip](00000014.zip){: .btn .btn-purple } | `GAUNTLET.001` | tous les niveaux sont dévérouilles avec le guerrier il ne reste que le dernier stage a finir bon jeu ciao gagoune |
 | ![Gauntlet Legends](icon0.png) | [00002437.zip](00002437.zip){: .btn .btn-purple } | `GAUNTLET.002` | Mago lvl 80 e nem sei quanto huahuahahu por Sn<L!NK> |
 | ![Gauntlet Legends](icon0.png) | [00002438.zip](00002438.zip){: .btn .btn-purple } | `GAUNTLET.005` | Arqueira lvl 50 e alguma coisa por IVY-Br |
 | ![Gauntlet Legends](icon0.png) | [00002524.zip](00002524.zip){: .btn .btn-purple } | `GAUNTLET.001` | High level character.  EEM |

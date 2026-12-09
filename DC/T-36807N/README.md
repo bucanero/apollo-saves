@@ -22,7 +22,7 @@ permalink: DC/T-36807N/
 | ![Omikron - The Nomad Soul](icon0.png) | [v12315.zip](v12315.zip){: .btn .btn-purple } | `THENOMADSOUL` | start of game. descent bank and firepower |
 | ![Omikron - The Nomad Soul](icon0.png) | [OMIKRON.zip](OMIKRON.zip){: .btn .btn-purple } | `THENOMADSOUL` | Multi save, half of game. |
 | ![Omikron - The Nomad Soul](icon0.png) | [00000398.zip](00000398.zip){: .btn .btn-purple } | `THENOMADSOUL` | juste apres le combat contre le demon sur le toit |
-| ![Omikron - The Nomad Soul](icon0.png) | [00000424.zip](00000424.zip){: .btn .btn-purple } | `THENOMADSOUL` | save aprÃ¨s avoir piraT l'antenne. |
+| ![Omikron - The Nomad Soul](icon0.png) | [00000424.zip](00000424.zip){: .btn .btn-purple } | `THENOMADSOUL` | save après avoir piraT l'antenne. |
 | ![Omikron - The Nomad Soul](icon0.png) | [00000999.zip](00000999.zip){: .btn .btn-purple } | `THENOMADSOUL` | last file: before the'bomb'-mission in Jaunpur (PAL) |
 | ![Omikron - The Nomad Soul](icon0.png) | [00001196.zip](00001196.zip){: .btn .btn-purple } | `THENOMADSOUL` | my save... is about 11 hours of play |
 | ![Omikron - The Nomad Soul](icon0.png) | [00001376.zip](00001376.zip){: .btn .btn-purple } | `THENOMADSOUL` | Missija po zaminirovaniju zavoda,zaparilsja ne mogu projti,popadaju pod poezd.HELP!Projdite,zapishites srazu,SEreGA jrpgmaniak@yandex.ru |

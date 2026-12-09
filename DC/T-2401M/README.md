@@ -23,4 +23,4 @@ permalink: DC/T-2401M/
 | ![Guilty Gear X](icon0.png) | [v40444.zip](v40444.zip){: .btn .btn-purple } | `DCGUILTY.DAT` | [Japanese] New colors, characters, voices and GG Mode opened. A great hi-score. |
 | ![Guilty Gear X](icon0.png) | [v66277.zip](v66277.zip){: .btn .btn-purple } | `DCGUILTY.DAT` | [Japanese] New colors. Dizzy and Testament avaliable. |
 | ![Guilty Gear X](icon0.png) | [guiltyx.zip](guiltyx.zip){: .btn .btn-purple } | `DCGUILTY.DAT` | Perfect save! all secret open! |
-| ![Guilty Gear X](icon0.png) | [00000455.zip](00000455.zip){: .btn .btn-purple } | `DCGUILTY.DAT` | Testament et Dizzy dÃ©bloquÃ©s. |
+| ![Guilty Gear X](icon0.png) | [00000455.zip](00000455.zip){: .btn .btn-purple } | `DCGUILTY.DAT` | Testament et Dizzy débloqués. |

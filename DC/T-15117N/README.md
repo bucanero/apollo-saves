@@ -29,4 +29,4 @@ permalink: DC/T-15117N/
 | ![Alone in the Dark - The New Nightmare](icon0.png) | [00001230.zip](00001230.zip){: .btn .btn-purple } | `_Alone4_.002` | disc 2: final boss (PAL) |
 | ![Alone in the Dark - The New Nightmare](icon0.png) | [00002604.zip](00002604.zip){: .btn .btn-purple } | `_Alone4_.000` | Alone in the Dark - A new nightmare. |
 | ![Alone in the Dark - The New Nightmare](icon0.png) | [00002677.zip](00002677.zip){: .btn .btn-purple } | `_Alone4_.000` | Aline Cedra, no final do jogo...com bastante armas e itens... At the end on the game, with a lot of weapons nd itens... http://forumdreampower.net Visite para mais duvidas sobre o dreamcast O dreamcast pode muito mais - Anthony me mande um e-mail...tony1993@oi.com.br |
-| ![Alone in the Dark - The New Nightmare](icon0.png) | [00002755.zip](00002755.zip){: .btn .btn-purple } | `_Alone4_.000` | Ð¡ ÐÑÐ°Ð·Ð´Ð½Ð¸ÑÐºoÐ¼!!! |
+| ![Alone in the Dark - The New Nightmare](icon0.png) | [00002755.zip](00002755.zip){: .btn .btn-purple } | `_Alone4_.000` | С Праздничкoм!!! |

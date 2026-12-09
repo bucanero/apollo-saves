@@ -267,7 +267,7 @@ permalink: DC/T-18804M/
 | ![Fire Pro Wrestling D](icon0.png) | [W99E.zip](W99E.zip){: .btn .btn-purple } | `FIREPROD.W99` | Deja Vu (English renamed move) |
 | ![Fire Pro Wrestling D](icon0.png) | [00000027.zip](00000027.zip){: .btn .btn-purple } | `FIREPROD.E02` | aucune description |
 | ![Fire Pro Wrestling D](icon0.png) | [00000268.zip](00000268.zip){: .btn .btn-purple } | `FIREPROD.REN` | Convert Names Into English |
-| ![Fire Pro Wrestling D](icon0.png) | [00001505.zip](00001505.zip){: .btn .btn-purple } | `FIREPROD.SYS` | Toutes les ligues terminÃ©es :) |
+| ![Fire Pro Wrestling D](icon0.png) | [00001505.zip](00001505.zip){: .btn .btn-purple } | `FIREPROD.SYS` | Toutes les ligues terminées :) |
 | ![Fire Pro Wrestling D](icon0.png) | [00001973.zip](00001973.zip){: .btn .btn-purple } | `FIREPROD.E03` | All real Spike edits plus 4 edits from FFPW |
 | ![Fire Pro Wrestling D](icon0.png) | [00001978.zip](00001978.zip){: .btn .btn-purple } | `FIREPROD.SYS` | Download both files. |
 | ![Fire Pro Wrestling D](icon0.png) | [00002045.zip](00002045.zip){: .btn .btn-purple } | `FIREPROD.E03` | FPG edits |

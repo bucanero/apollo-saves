@@ -37,7 +37,7 @@ permalink: DC/T-40218N/
 | ![Record of Lodoss War](icon0.png) | [00001539.zip](00001539.zip){: .btn .btn-purple } | `LODOSS__.002` | vll unlocked FLAME |
 | ![Record of Lodoss War](icon0.png) | [00001554.zip](00001554.zip){: .btn .btn-purple } | `LODOSS__.001` | super |
 | ![Record of Lodoss War](icon0.png) | [00001696.zip](00001696.zip){: .btn .btn-purple } | `LODOSS__.001` | tudo aberto,ja foi salvo uma vez. |
-| ![Record of Lodoss War](icon0.png) | [00001924.zip](00001924.zip){: .btn .btn-purple } | `LODOSS__.001` | Perso quasi Ã  fond - fin du jeu + pas mal d'items FranÃ§ais ;) |
+| ![Record of Lodoss War](icon0.png) | [00001924.zip](00001924.zip){: .btn .btn-purple } | `LODOSS__.001` | Perso quasi à fond - fin du jeu + pas mal d'items Français ;) |
 | ![Record of Lodoss War](icon0.png) | [00002219.zip](00002219.zip){: .btn .btn-purple } | `LODOSS__.001` | All Accessories in  Ttreasures +127, all Stuff free... all runes free to    grind. Very strong Man :) PS Just load this    file down an play it to end.  :) |
 | ![Record of Lodoss War](icon0.png) | [00002224.zip](00002224.zip){: .btn .btn-purple } | `LODOSS__.002` | All stuff Lv. 5 Hercules Demon Armor and    Windblade Full Boxes, Full      glass cupboards many Runes          engraved |
 | ![Record of Lodoss War](icon0.png) | [00002319.zip](00002319.zip){: .btn .btn-purple } | `LODOSS__.001` | rebeka |

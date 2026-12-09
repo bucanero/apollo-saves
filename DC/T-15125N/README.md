@@ -36,7 +36,7 @@ permalink: DC/T-15125N/
 | ![Unreal Tournament](icon0.png) | [UNREAL01.zip](UNREAL01.zip){: .btn .btn-purple } | `UNREALTO.SYS` | Perfect Save! All Open! |
 | ![Unreal Tournament](icon0.png) | [UNREALT.zip](UNREALT.zip){: .btn .btn-purple } | `UNREALTO.SYS` | All arenas. Not Sega.Net. (USA) |
 | ![Unreal Tournament](icon0.png) | [v43804.zip](v43804.zip){: .btn .btn-purple } | `UNREALTO.SYS` | Tiene ganados deathmach, capture the flag y domination en inhuman mode y no voice mode checalo. |
-| ![Unreal Tournament](icon0.png) | [00000045.zip](00000045.zip){: .btn .btn-purple } | `UNREALTO.SYS` | jeu terminÃ© en normal et hard |
+| ![Unreal Tournament](icon0.png) | [00000045.zip](00000045.zip){: .btn .btn-purple } | `UNREALTO.SYS` | jeu terminé en normal et hard |
 | ![Unreal Tournament](icon0.png) | [00000134.zip](00000134.zip){: .btn .btn-purple } | `UNREALTO.SYS` | aaa |
 | ![Unreal Tournament](icon0.png) | [00000369.zip](00000369.zip){: .btn .btn-purple } | `UNREALTO.SYS` | all arens |
 | ![Unreal Tournament](icon0.png) | [00000388.zip](00000388.zip){: .btn .btn-purple } | `UNREALTO.SYS` | All maps opened.              by:BrasilBoy |

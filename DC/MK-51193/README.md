@@ -42,7 +42,7 @@ permalink: DC/MK-51193/
 | ![Phantasy Star Online Ver. 2](icon0.png) | [00002930.zip](00002930.zip){: .btn .btn-purple } | `PSO______GCD` | My PSO guild card file. |
 | ![Phantasy Star Online Ver. 2](icon0.png) | [00002988.zip](00002988.zip){: .btn .btn-purple } | `PSO______099` | experimental 3/3 |
 | ![Phantasy Star Online Ver. 2](icon0.png) | [00003096.zip](00003096.zip){: .btn .btn-purple } | `PSO______GCD` | Radkin and Hobofreak on PSO in front of the big 21 |
-| ![Phantasy Star Online Ver. 2](icon0.png) | [00000403.zip](00000403.zip){: .btn .btn-purple } | `PSO______2GC` | Ma liste de Guild-Cards... si Ã§a intÃ©resse quelqu'un :-S ... |
+| ![Phantasy Star Online Ver. 2](icon0.png) | [00000403.zip](00000403.zip){: .btn .btn-purple } | `PSO______2GC` | Ma liste de Guild-Cards... si ça intéresse quelqu'un :-S ... |
 | ![Phantasy Star Online Ver. 2](icon0.png) | [00001200.zip](00001200.zip){: .btn .btn-purple } | `PSO______2GC` | vitaly/sonic:analogichno muchitel^no dolgo upgrejdivalsja:hotja vrjad li naverno pojdjot etot fail u vas......xstati moj email druzja po pristavke: dreamcast@bk.ru |
 | ![Phantasy Star Online Ver. 2](icon0.png) | [00001209.zip](00001209.zip){: .btn .btn-purple } | `PSO______2GC` | arthur2004@mail333.com |
 | ![Phantasy Star Online Ver. 2](icon0.png) | [00001503.zip](00001503.zip){: .btn .btn-purple } | `PSO______SYS` | PSO khm game save |
@@ -66,7 +66,7 @@ permalink: DC/MK-51193/
 | ![Phantasy Star Online Ver. 2](icon0.png) | [00002162.zip](00002162.zip){: .btn .btn-purple } | `PSO______IMG` | online screencap 7-2-06 |
 | ![Phantasy Star Online Ver. 2](icon0.png) | [00002346.zip](00002346.zip){: .btn .btn-purple } | `PSO______2GC` | kanistra-gc |
 | ![Phantasy Star Online Ver. 2](icon0.png) | [00002349.zip](00002349.zip){: .btn .btn-purple } | `PSO______2GC` | cheat codigos de code breaker p/jogar PHANTASY STAR 2 usa |
-| ![Phantasy Star Online Ver. 2](icon0.png) | [00002449.zip](00002449.zip){: .btn .btn-purple } | `PSO______2GC` | charã¢ã¤jjkhã³ |
+| ![Phantasy Star Online Ver. 2](icon0.png) | [00002449.zip](00002449.zip){: .btn .btn-purple } | `PSO______2GC` | charアイjjkhン |
 | ![Phantasy Star Online Ver. 2](icon0.png) | [00002477.zip](00002477.zip){: .btn .btn-purple } | `PSO______SYS` | KOLIBRY Level :152 Type  :HUmar ID    :VIRIDIA Time  :0937'08" My original and first character since the beginning of PSO europe. Forgery and contreband stuff oO |
 | ![Phantasy Star Online Ver. 2](icon0.png) | [00002621.zip](00002621.zip){: .btn .btn-purple } | `PSO______2GC` | Otana Save PSOv2 Guild Card File |
 | ![Phantasy Star Online Ver. 2](icon0.png) | [00002622.zip](00002622.zip){: .btn .btn-purple } | `PSO______SYS` | Otana Save PSOv2 <>tanya Lv134 |

@@ -2,4 +2,4 @@ v63274.zip=(SCALIBUR_MBE) This is the complete ending of the game, all character
 v82858.zip=(SCALIBUR_MBE) [European Version] Secret characters.
 SOULCEU.zip=(SCALIBUR_MBE) Cool save for Soul Calibur!
 SCALIBUR.zip=(SCALIBUR_MBE) All unlocked.
-00000250.zip=(SCALIBUR_MBE) Toutes les missions dÃ©bloquÃ©es et complÃ©tÃ©es. Tous les modes de jeu disponibles. Toutes les images dans le mode "Art Gallery". Tous les personnages jouables
+00000250.zip=(SCALIBUR_MBE) Toutes les missions débloquées et complétées. Tous les modes de jeu disponibles. Toutes les images dans le mode "Art Gallery". Tous les personnages jouables

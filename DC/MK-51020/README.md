@@ -19,7 +19,7 @@ permalink: DC/MK-51020/
 | ![Toy Commander](icon0.png) | [v29600.zip](v29600.zip){: .btn .btn-purple } | `TOY_COMM.JAC` | all is done. have fun in multiplayers!!! |
 | ![Toy Commander](icon0.png) | [v33538.zip](v33538.zip){: .btn .btn-purple } | `TOY_COMM.STE` | all levels complete |
 | ![Toy Commander](icon0.png) | [00000621.zip](00000621.zip){: .btn .btn-purple } | `TOY_COMM.JAC` | Completely Beaten |
-| ![Toy Commander](icon0.png) | [00000258.zip](00000258.zip){: .btn .btn-purple } | `TOY_COMM.THD` | Tous les niveaux complÃ©tÃ©s |
+| ![Toy Commander](icon0.png) | [00000258.zip](00000258.zip){: .btn .btn-purple } | `TOY_COMM.THD` | Tous les niveaux complétés |
 | ![Toy Commander](icon0.png) | [00002050.zip](00002050.zip){: .btn .btn-purple } | `TOY_COMM.POL` | game finished. |
-| ![Toy Commander](icon0.png) | [00002160.zip](00002160.zip){: .btn .btn-purple } | `TOY_COMM.GOD` | Ñ |
+| ![Toy Commander](icon0.png) | [00002160.zip](00002160.zip){: .btn .btn-purple } | `TOY_COMM.GOD` | хороший сейв.открыта спальня |
 | ![Toy Commander](icon0.png) | [00002493.zip](00002493.zip){: .btn .btn-purple } | `TOY_COMM.THD` | Completed game. By SiZiOUS (http://sbibuilder.dc-france.com/) |

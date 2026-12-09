@@ -36,7 +36,7 @@ permalink: DC/MK-51035/
 | ![Crazy Taxi](icon0.png) | [00003087.zip](00003087.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | No description |
 | ![Crazy Taxi](icon0.png) | [00000004.zip](00000004.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | tout est debloquer |
 | ![Crazy Taxi](icon0.png) | [00000018.zip](00000018.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | sauvegarde parfaite (scullder) |
-| ![Crazy Taxi](icon0.png) | [00000142.zip](00000142.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | tout le mode "crazy box" complÃ©tÃ© y compris les Special Stages. Nouveau vehicule disponible |
+| ![Crazy Taxi](icon0.png) | [00000142.zip](00000142.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | tout le mode "crazy box" complété y compris les Special Stages. Nouveau vehicule disponible |
 | ![Crazy Taxi](icon0.png) | [00000314.zip](00000314.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | Aucune description |
 | ![Crazy Taxi](icon0.png) | [00000935.zip](00000935.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | Aucune description |
 | ![Crazy Taxi](icon0.png) | [00001680.zip](00001680.zip){: .btn .btn-purple } | `CRAZYTAXI_DC` | Complete game of the CT. crazy box with Crazy Records(DNL). By $w_DanielCast |

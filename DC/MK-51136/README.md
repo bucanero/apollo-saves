@@ -35,9 +35,9 @@ permalink: DC/MK-51136/
 | ![Crazy Taxi 2](icon0.png) | [00003086.zip](00003086.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | No description |
 | ![Crazy Taxi 2](icon0.png) | [00000001.zip](00000001.zip){: .btn .btn-purple } | `C_TAXI02.R00` | crazy jump (replay) |
 | ![Crazy Taxi 2](icon0.png) | [00000010.zip](00000010.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | TOUT DEBLOQUE! |
-| ![Crazy Taxi 2](icon0.png) | [00000123.zip](00000123.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | fini les Ã©tages 4 et 5 de la crazy pyramid |
-| ![Crazy Taxi 2](icon0.png) | [00001567.zip](00001567.zip){: .btn .btn-purple } | `C_TAXI02.R00` | Replay Crazy Pyramid NÂ°1 Yoann007 |
-| ![Crazy Taxi 2](icon0.png) | [00001568.zip](00001568.zip){: .btn .btn-purple } | `C_TAXI02.R01` | Replay Crazy Pyramid NÂ°2 Yoann007 |
+| ![Crazy Taxi 2](icon0.png) | [00000123.zip](00000123.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | fini les étages 4 et 5 de la crazy pyramid |
+| ![Crazy Taxi 2](icon0.png) | [00001567.zip](00001567.zip){: .btn .btn-purple } | `C_TAXI02.R00` | Replay Crazy Pyramid N°1 Yoann007 |
+| ![Crazy Taxi 2](icon0.png) | [00001568.zip](00001568.zip){: .btn .btn-purple } | `C_TAXI02.R01` | Replay Crazy Pyramid N°2 Yoann007 |
 | ![Crazy Taxi 2](icon0.png) | [00001621.zip](00001621.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | try beat the records half of piramid |
 | ![Crazy Taxi 2](icon0.png) | [00001682.zip](00001682.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | work's in all versions. All complete. By $w_DanielCast |
 | ![Crazy Taxi 2](icon0.png) | [00001798.zip](00001798.zip){: .btn .btn-purple } | `C_TAXI02.SYS` | C_TAXI02.SYS |

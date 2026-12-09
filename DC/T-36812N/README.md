@@ -29,7 +29,7 @@ permalink: DC/T-36812N/
 | ![Tomb Raider Chronicles](icon0.png) | [v89369.zip](v89369.zip){: .btn .btn-purple } | `TOMBCHRN.000` | Here is the 2nd to 7th level. Try my favorites so far=The Colosseum and The submarine. Check out my site to allsega.com/ Thanks! |
 | ![Tomb Raider Chronicles](icon0.png) | [TOMBR5.zip](TOMBR5.zip){: .btn .btn-purple } | `TOMBCHRN.000` | Unlimited Uzi, Large Med packs. |
 | ![Tomb Raider Chronicles](icon0.png) | [v60748.zip](v60748.zip){: .btn .btn-purple } | `TOMBCHRN.001` | 3rd stage almost completed |
-| ![Tomb Raider Chronicles](icon0.png) | [00000136.zip](00000136.zip){: .btn .btn-purple } | `TOMBCHRN.000` | l'Ã©tage maudit (dernier chapitre) |
-| ![Tomb Raider Chronicles](icon0.png) | [00000137.zip](00000137.zip){: .btn .btn-purple } | `TOMBCHRN.SYS` | system data pour utiliser la sauvegarde de l'Ã©tage maudit |
+| ![Tomb Raider Chronicles](icon0.png) | [00000136.zip](00000136.zip){: .btn .btn-purple } | `TOMBCHRN.000` | l'étage maudit (dernier chapitre) |
+| ![Tomb Raider Chronicles](icon0.png) | [00000137.zip](00000137.zip){: .btn .btn-purple } | `TOMBCHRN.SYS` | system data pour utiliser la sauvegarde de l'étage maudit |
 | ![Tomb Raider Chronicles](icon0.png) | [00001224.zip](00001224.zip){: .btn .btn-purple } | `TOMBCHRN.000` | good ok |
 | ![Tomb Raider Chronicles](icon0.png) | [00001257.zip](00001257.zip){: .btn .btn-purple } | `TOMBCHRN.001` | begin to the old mill!!!good save!!! PeDePaToBRASIL |

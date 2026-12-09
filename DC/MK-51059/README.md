@@ -77,7 +77,7 @@ permalink: DC/MK-51059/
 | ![Shenmue](icon0.png) | [v76160.zip](v76160.zip){: .btn .btn-purple } | `SHENMUE1_000` | este esta bueno |
 | ![Shenmue](icon0.png) | [00000128.zip](00000128.zip){: .btn .btn-purple } | `SHENMUE1_000` | (us) save 1: cd2 save 2: cd2 save 3: cleared game file |
 | ![Shenmue](icon0.png) | [00000229.zip](00000229.zip){: .btn .btn-purple } | `SHENMUE1_000` | (euro) save 1: cd2 save 2: cd2 save 3: cleared game file |
-| ![Shenmue](icon0.png) | [00000236.zip](00000236.zip){: .btn .btn-purple } | `SHENMUE1_000` | Sauvegarde terminÃ©e + partie en cours |
+| ![Shenmue](icon0.png) | [00000236.zip](00000236.zip){: .btn .btn-purple } | `SHENMUE1_000` | Sauvegarde terminée + partie en cours |
 | ![Shenmue](icon0.png) | [00000513.zip](00000513.zip){: .btn .btn-purple } | `SHENMUE1_000` | voldemar. |
 | ![Shenmue](icon0.png) | [00000518.zip](00000518.zip){: .btn .btn-purple } | `SHENMUE1_000` | This is the last save on disk 3 ready to use in the SHENMUE 2(PAL Version) for start new game. Voldemar. |
 | ![Shenmue](icon0.png) | [00000854.zip](00000854.zip){: .btn .btn-purple } | `SHENMUE1_000` | Game Cleared, All Items&Attacks |
@@ -129,7 +129,7 @@ permalink: DC/MK-51059/
 | ![Shenmue](icon0.png) | [00002952.zip](00002952.zip){: .btn .btn-purple } | `SHENMUE1_000` | It's a NTSC cleared file, with about 40000 yens, every scrolls, lots of toy capsules, and some stuffs... |
 | ![Shenmue](icon0.png) | [00002979.zip](00002979.zip){: .btn .btn-purple } | `SHENMUE1_000` | chance'sfileforconversion on teh computer |
 | ![Shenmue](icon0.png) | [00002980.zip](00002980.zip){: .btn .btn-purple } | `SHENMUE1_000` | garretsshenmuefileforconverting on teh computer for shenmue 2 |
-| ![Shenmue](icon0.png) | [00002994.zip](00002994.zip){: .btn .btn-purple } | `SHENMUE1_000` | AR53Â´s cleared file. max cash, all moves masteres, collection etc. Need convert to pal, but i dont know how. can anyone help me with that? |
+| ![Shenmue](icon0.png) | [00002994.zip](00002994.zip){: .btn .btn-purple } | `SHENMUE1_000` | AR53´s cleared file. max cash, all moves masteres, collection etc. Need convert to pal, but i dont know how. can anyone help me with that? |
 | ![Shenmue](icon0.png) | [00003008.zip](00003008.zip){: .btn .btn-purple } | `SHENMUE1_000` | My high-grade save a file (one cleared a file), all collection, all movements (certainly not all are filled completely if who knows as them to fill write in ICQ 496873484), all subjects in stock. |
 | ![Shenmue](icon0.png) | [00003023.zip](00003023.zip){: .btn .btn-purple } | `SHENMUE1_000` | gf save |
 | ![Shenmue](icon0.png) | [00003047.zip](00003047.zip){: .btn .btn-purple } | `SHENMUE1_000` | DFL - 11/08/2008 - Finished |

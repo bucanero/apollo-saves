@@ -42,7 +42,7 @@ permalink: DC/T-1204N/
 | ![Resident Evil - Code - Veronica](icon0.png) | [v81176.zip](v81176.zip){: .btn .btn-purple } | `RE_CV000.SYS` | PERFECT BATTLE MODE |
 | ![Resident Evil - Code - Veronica](icon0.png) | [00000886.zip](00000886.zip){: .btn .btn-purple } | `RE_CV000.001` | End of the game. When you get to Alexia, hold UP when close to her and hit her SIX times with the G.Launcher, she'll die, I guarentee! |
 | ![Resident Evil - Code - Veronica](icon0.png) | [v12022.zip](v12022.zip){: .btn .btn-purple } | `RE_CV000.SYS` | Save for start of game. You have special gun and infinite ammo. |
-| ![Resident Evil - Code - Veronica](icon0.png) | [00000245.zip](00000245.zip){: .btn .btn-purple } | `RE_CV001.SYS` | Au dÃ©but du jeu avec tous les objets dans la malle ainsi que toutes les armes avec munitions infinies et des herbes qu'on peut utiliser Ã  l'infini |
+| ![Resident Evil - Code - Veronica](icon0.png) | [00000245.zip](00000245.zip){: .btn .btn-purple } | `RE_CV001.SYS` | Au début du jeu avec tous les objets dans la malle ainsi que toutes les armes avec munitions infinies et des herbes qu'on peut utiliser à l'infini |
 | ![Resident Evil - Code - Veronica](icon0.png) | [00000457.zip](00000457.zip){: .btn .btn-purple } | `RE_CV000.001` | RE_CV/CLAIRE/N/DISC2 Starting |
 | ![Resident Evil - Code - Veronica](icon0.png) | [00000487.zip](00000487.zip){: .btn .btn-purple } | `RE_CV000.001` | :-(aaaaa |
 | ![Resident Evil - Code - Veronica](icon0.png) | [00000806.zip](00000806.zip){: .btn .btn-purple } | `RE_CV000.SYS` | Aucune description |

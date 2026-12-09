@@ -30,7 +30,7 @@ permalink: DC/T-1205N/
 | ![Resident Evil 2](icon0.png) | [v8790.zip](v8790.zip){: .btn .btn-purple } | `RESEVIL2.O11` | first stuff found like 3d images and draws |
 | ![Resident Evil 2](icon0.png) | [v82929.zip](v82929.zip){: .btn .btn-purple } | `RESEVIL2.A03` | many weapons |
 | ![Resident Evil 2](icon0.png) | [00000485.zip](00000485.zip){: .btn .btn-purple } | `RESEVIL2.O01` | :-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-(:-( |
-| ![Resident Evil 2](icon0.png) | [00000528.zip](00000528.zip){: .btn .btn-purple } | `RESEVIL2.A01` | juste avant piece cavalier pour ouvrir porte Ã  trouver |
+| ![Resident Evil 2](icon0.png) | [00000528.zip](00000528.zip){: .btn .btn-purple } | `RESEVIL2.A01` | juste avant piece cavalier pour ouvrir porte à trouver |
 | ![Resident Evil 2](icon0.png) | [00000695.zip](00000695.zip){: .btn .btn-purple } | `RESEVIL2.O01` | Claire in 2nd scenario. |
 | ![Resident Evil 2](icon0.png) | [00000696.zip](00000696.zip){: .btn .btn-purple } | `RESEVIL2.O02` | Leon in 2nd scenario. |
 | ![Resident Evil 2](icon0.png) | [00001268.zip](00001268.zip){: .btn .btn-purple } | `RESEVIL2.O01` | 2 SCENARIY Leon |

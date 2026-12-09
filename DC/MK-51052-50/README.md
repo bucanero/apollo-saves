@@ -22,7 +22,7 @@ permalink: DC/MK-51052-50/
 | ![Skies of Arcadia (Europe)](icon0.png) | [DC38B.zip](DC38B.zip){: .btn .btn-purple } | `ARCADIA_ED02` | Offical Download Save (Sega Europe / PAL version) |
 | ![Skies of Arcadia (Europe)](icon0.png) | [DC38C.zip](DC38C.zip){: .btn .btn-purple } | `ARCADIA_ED03` | Offical Download Save (Sega Europe / PAL version) |
 | ![Skies of Arcadia (Europe)](icon0.png) | [v12702.zip](v12702.zip){: .btn .btn-purple } | `ARCADIA_E001` | estou indo para a ultima dugeom do game |
-| ![Skies of Arcadia (Europe)](icon0.png) | [00000090.zip](00000090.zip){: .btn .btn-purple } | `ARCADIA_E004` | Aika et Fina au port de Nasrad. Vyse Ã©chouÃ© sur l'ile dÃ©serte |
+| ![Skies of Arcadia (Europe)](icon0.png) | [00000090.zip](00000090.zip){: .btn .btn-purple } | `ARCADIA_E004` | Aika et Fina au port de Nasrad. Vyse échoué sur l'ile déserte |
 | ![Skies of Arcadia (Europe)](icon0.png) | [00000387.zip](00000387.zip){: .btn .btn-purple } | `ARCADIA_E002` | On draggal island             by:BrazilBoy |
 | ![Skies of Arcadia (Europe)](icon0.png) | [00000597.zip](00000597.zip){: .btn .btn-purple } | `ARCADIA_E004` | disk2 start by: h0Zt[DL] |
 | ![Skies of Arcadia (Europe)](icon0.png) | [00000671.zip](00000671.zip){: .btn .btn-purple } | `ARCADIA_E004` | vot i vse, dalee moj disk zavisaet. |
@@ -47,7 +47,7 @@ permalink: DC/MK-51052-50/
 | ![Skies of Arcadia (Europe)](icon0.png) | [00002307.zip](00002307.zip){: .btn .btn-purple } | `ARCADIA_E002` | Soltis |
 | ![Skies of Arcadia (Europe)](icon0.png) | [00002308.zip](00002308.zip){: .btn .btn-purple } | `ARCADIA_E004` | Engine ship of Galcian |
 | ![Skies of Arcadia (Europe)](icon0.png) | [00002320.zip](00002320.zip){: .btn .btn-purple } | `ARCADIA_E001` | rebeka end |
-| ![Skies of Arcadia (Europe)](icon0.png) | [00002423.zip](00002423.zip){: .btn .btn-purple } | `ARCADIA_E001` | First save point with De Loco Armor, Tuna Cutlass, Swirlmerang and Final Cupil in inventory (not equipped). Premier point de sauvegarde avec l'armure De Loco, le Sabre Thon, le Tourbirang et Ultime Cupil dans l'inventaire (pas Ã©quipÃ©s). |
+| ![Skies of Arcadia (Europe)](icon0.png) | [00002423.zip](00002423.zip){: .btn .btn-purple } | `ARCADIA_E001` | First save point with De Loco Armor, Tuna Cutlass, Swirlmerang and Final Cupil in inventory (not equipped). Premier point de sauvegarde avec l'armure De Loco, le Sabre Thon, le Tourbirang et Ultime Cupil dans l'inventaire (pas équipés). |
 | ![Skies of Arcadia (Europe)](icon0.png) | [00002768.zip](00002768.zip){: .btn .btn-purple } | `ARCADIA_E001` | apres temple de lune |
 | ![Skies of Arcadia (Europe)](icon0.png) | [00002916.zip](00002916.zip){: .btn .btn-purple } | `ARCADIA_E001` | Ultima Batalha Last Batle Por Sn<L!NK>BR |
 | ![Skies of Arcadia (Europe)](icon0.png) | [00002959.zip](00002959.zip){: .btn .btn-purple } | `ARCADIA_E001` | Skies of Arcadia file |

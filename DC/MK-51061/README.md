@@ -48,7 +48,7 @@ permalink: DC/MK-51061/
 | ![Quake III - Arena](icon0.png) | [v75767.zip](v75767.zip){: .btn .btn-purple } | `QUAKE3_ARENA` | TODOS OS MACETES LIBERAODOS (ARMOR, POWER UPS, AMMO, HEALTH, WEAPONS) |
 | ![Quake III - Arena](icon0.png) | [00000943.zip](00000943.zip){: .btn .btn-purple } | `QUAKE3_ARENA` | cleared nightmare in single player mode |
 | ![Quake III - Arena](icon0.png) | [00000965.zip](00000965.zip){: .btn .btn-purple } | `QUAKE3_ARENA` | all single arenas    free |
-| ![Quake III - Arena](icon0.png) | [00001029.zip](00001029.zip){: .btn .btn-purple } | `QUAKE3_ARENA` | Bect ceÐ¹Ð² for game |
+| ![Quake III - Arena](icon0.png) | [00001029.zip](00001029.zip){: .btn .btn-purple } | `QUAKE3_ARENA` | Bect ceйв for game |
 | ![Quake III - Arena](icon0.png) | [00001102.zip](00001102.zip){: .btn .btn-purple } | `QUAKE3_ARENA` | All Levels & Cheat Mode Unlocked |
 | ![Quake III - Arena](icon0.png) | [00001133.zip](00001133.zip){: .btn .btn-purple } | `QUAKE3_ARENA` | Auteur: Alex Niveau: 5 Map_20 (Hell's gate)Boss: Xaero Level: battez-vous |
 | ![Quake III - Arena](icon0.png) | [00001134.zip](00001134.zip){: .btn .btn-purple } | `QUAKE3_APEHA` | Russian save for q3a.3 levels completed,passwords are not allawed.My e-mail:valentine_v@mail.ru |

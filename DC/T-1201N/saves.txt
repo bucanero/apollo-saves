@@ -7,5 +7,5 @@ v79451.zip=(POWSTONE_DAT) Every secret and every character with everything else.
 v72823.zip=(POWSTONE_DAT) Perfect Save Press L to taunt Energy re-fill between battles: off
 00000033.zip=(POWSTONE_DAT) Everything complete, all pages opened.
 PSTONE1.zip=(POWSTONE_DAT) Perfect Save! All secret open!
-00000241.zip=(POWSTONE_DAT) Toutes les arÃ¨nes (ainsi que les 3 mini-jeux)
+00000241.zip=(POWSTONE_DAT) Toutes les arènes (ainsi que les 3 mini-jeux)
 00002526.zip=(POWSTONE_DAT) MosMost things unlocked..EEM

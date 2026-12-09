@@ -13,7 +13,7 @@ permalink: DC/xploder/
 | ![Code Breaker / Xploder DC](icon0.png) | [XPLODER.zip](XPLODER.zip){: .btn .btn-purple } | `FCDCHEATS` | Code Breaker - Xploder DC code save for 30 games. |
 | ![Code Breaker / Xploder DC](icon0.png) | [00001203.zip](00001203.zip){: .btn .btn-purple } | `FCDCHEATS` | phantasy star online codes Tdc-k99 |
 | ![Code Breaker / Xploder DC](icon0.png) | [00001392.zip](00001392.zip){: .btn .btn-purple } | `FCDCHEATS` | server codes for PSO v2 EU & US SCHTHACK server DREAM ON server OXO-Legit server + enable codes |
-| ![Code Breaker / Xploder DC](icon0.png) | [00001422.zip](00001422.zip){: .btn .btn-purple } | `FCDCHEATS` | kiche team codes pso vers2:serveur privÃ© et serveur oxo.ATTENTION : ne pas selectionner les 2 serveurs. |
+| ![Code Breaker / Xploder DC](icon0.png) | [00001422.zip](00001422.zip){: .btn .btn-purple } | `FCDCHEATS` | kiche team codes pso vers2:serveur privé et serveur oxo.ATTENTION : ne pas selectionner les 2 serveurs. |
 | ![Code Breaker / Xploder DC](icon0.png) | [00001468.zip](00001468.zip){: .btn .btn-purple } | `FCDCHEATS` | Super pso codes |
 | ![Code Breaker / Xploder DC](icon0.png) | [00001495.zip](00001495.zip){: .btn .btn-purple } | `FCDCHEATS` | Phantasy Star Online Codes |
 | ![Code Breaker / Xploder DC](icon0.png) | [00001520.zip](00001520.zip){: .btn .btn-purple } | `FCDCHEATS` | cheat file |

@@ -14,12 +14,12 @@ permalink: DC/halflife/
 | ![Half-Life](icon0.png) | [HLDC_000.zip](HLDC_000.zip){: .btn .btn-purple } | `HALFLIFE.000` | Good Half-Life save! |
 | ![Half-Life](icon0.png) | [00000364.zip](00000364.zip){: .btn .btn-purple } | `HALFLIFE.000` | Start level with many guns |
 | ![Half-Life](icon0.png) | [00000512.zip](00000512.zip){: .btn .btn-purple } | `halflife.cfg` | Halflife cfg file. |
-| ![Half-Life](icon0.png) | [00000607.zip](00000607.zip){: .btn .btn-purple } | `HALFLIFE.000` | un peu aprÃ¨s l'accident |
+| ![Half-Life](icon0.png) | [00000607.zip](00000607.zip){: .btn .btn-purple } | `HALFLIFE.000` | un peu après l'accident |
 | ![Half-Life](icon0.png) | [00000708.zip](00000708.zip){: .btn .btn-purple } | `HALFLIFE.000` | level 2 |
 | ![Half-Life](icon0.png) | [00000709.zip](00000709.zip){: .btn .btn-purple } | `HALFLIFE.001` | level 3 |
-| ![Half-Life](icon0.png) | [00000710.zip](00000710.zip){: .btn .btn-purple } | `HALFLIFE.000` | DÃ©but de "blast pit" (level 4) |
-| ![Half-Life](icon0.png) | [00000711.zip](00000711.zip){: .btn .btn-purple } | `HALFLIFE.001` | ma derniÃ¨re save! G bien avanC ds blast pit! :) |
-| ![Half-Life](icon0.png) | [00001189.zip](00001189.zip){: .btn .btn-purple } | `HALFLIFE.001` | fin du niveau blast pit. Il vous reste plus qu'Ã  monter sur les tuyaux. ;) |
+| ![Half-Life](icon0.png) | [00000710.zip](00000710.zip){: .btn .btn-purple } | `HALFLIFE.000` | Début de "blast pit" (level 4) |
+| ![Half-Life](icon0.png) | [00000711.zip](00000711.zip){: .btn .btn-purple } | `HALFLIFE.001` | ma dernière save! G bien avanC ds blast pit! :) |
+| ![Half-Life](icon0.png) | [00001189.zip](00001189.zip){: .btn .btn-purple } | `HALFLIFE.001` | fin du niveau blast pit. Il vous reste plus qu'à monter sur les tuyaux. ;) |
 | ![Half-Life](icon0.png) | [00001358.zip](00001358.zip){: .btn .btn-purple } | `HALFLIFE.000` | superrrrr |
 | ![Half-Life](icon0.png) | [00001408.zip](00001408.zip){: .btn .btn-purple } | `HALFLIFE.001` | serdina igra normal mode |
 | ![Half-Life](icon0.png) | [00001596.zip](00001596.zip){: .btn .btn-purple } | `HALFLIFE.001` | gonarh |

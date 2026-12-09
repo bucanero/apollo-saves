@@ -21,4 +21,4 @@ permalink: DC/T-13002N/
 | ![Vigilante 8 - 2nd Offense](icon0.png) | [v50580.zip](v50580.zip){: .btn .btn-purple } | `V8SECOND.000` | all cars at max., old levels, all quests done |
 | ![Vigilante 8 - 2nd Offense](icon0.png) | [v22250.zip](v22250.zip){: .btn .btn-purple } | `V8SECOND.000` | Every quest beat, every car with good upgrades and all the levels from the original! |
 | ![Vigilante 8 - 2nd Offense](icon0.png) | [00000307.zip](00000307.zip){: .btn .btn-purple } | `V8SECOND.000` | Lots of cars upgraded , all coyotes quests beat!! |
-| ![Vigilante 8 - 2nd Offense](icon0.png) | [00001194.zip](00001194.zip){: .btn .btn-purple } | `V8SECOND.001` | npougeÐ½Ñ gÐ²Ð° kÐ²Ðµcma |
+| ![Vigilante 8 - 2nd Offense](icon0.png) | [00001194.zip](00001194.zip){: .btn .btn-purple } | `V8SECOND.001` | npougeны gва kвеcma |
