@@ -2,11 +2,11 @@
 layout: default
 title: "Aqua GT"
 parent: DC Saves
-permalink: DC/aqua_gt/
+permalink: DC/T-40509D-50/
 ---
 # Aqua GT
 
-## DC Saves - aqua_gt
+## DC Saves - T-40509D-50
 
 | Icon | Filename | VMU File | Description |
 |------|----------|----------|-------------|

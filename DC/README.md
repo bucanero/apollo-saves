@@ -25,7 +25,7 @@ has_toc: false
 | [AirForce Delta](T-9501N/) | T-9501N |
 | [Alone in the Dark - The New Nightmare](T-15117N/) | T-15117N |
 | [Angel Present](T-20107M/) | T-20107M |
-| [Aqua GT](aqua_gt/) | aqua_gt |
+| [Aqua GT](T-40509D-50/) | T-40509D-50 |
 | [Armada](T-40301N/) | T-40301N |
 | [Army Men - Sarge's Heroes](T-9715N/) | T-9715N |
 | [Atari Anniversary Edition](T-15130N/) | T-15130N |
